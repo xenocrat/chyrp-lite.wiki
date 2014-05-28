@@ -1,6 +1,6 @@
 Chyrp allows you to extend your blog with powerful themes that can radically alter its presentation and behaviour, using a purpose-built template engine named __Twig__. Themes are added to Chyrp by copying them into the _themes_ directory in the Chyrp installation, where each theme should be located in its own subdirectory. A fresh install of Chyrp Lite comes with the default theme, Blossom.
 
-# Theme Structure
+## Theme Structure
 
 These are the minimum required items for a Chyrp theme:
 
@@ -165,7 +165,7 @@ _extends: layouts/default.twig_
 
 This twig allows a registered user to change various details, including their password.
 
-# Twig variables
+## Twig variables
 
 Twig exposes many variables that can be included in a theme's twig files. Upon rendering, the Twig variable will be replaced with the corresponding value.
 
