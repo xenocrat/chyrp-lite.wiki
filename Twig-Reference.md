@@ -1,9 +1,5 @@
 Twig is Chyrp's template engine. It was created by [Armin Ronacher](https://github.com/mitsuhiko), who was generous enough to purpose-build it for Chyrp. The syntax in general is “similar to the Genshi text templates which in turn were inspired by Django which also inspired Jinja (all three of them python template engines) which inspired the Twig runtime environment.”
 
-## Purpose
-
-A language-independent and simple template engine is useful for applications that use code written in more than one programming language. Good Examples are portal systems which use a blog written in Ruby, a forum software written in PHP and a planet system written in Python. Because Twig is so easy to learn, it can also be leveraged by theme authors without programming experience.
-
 ## Nomenclature
 
 Files written for the Twig template engine are known as __twigs__ and use a ".twig" file extension.
@@ -47,7 +43,7 @@ Here’s a an example of the syntax used by Twig for performing various function
 
 ## Variables and Attributes
 
-To simply output the value of a variable using Twig, prefix it with a `$` dollar sign, for example `$foo`. Use a `.` period to access attributes of that variable or call a function of that name, for example `$foo.bar`. Be careful when using a variable at the end of a sentence where a period occurs. In that case, you may want to wrap the variable in filtering syntax, “such as in this `${ example }`.”
+To simply output the value of a variable using Twig, prefix it with a `$` dollar sign, for example `$foo`. Use a `.` (period) to access attributes of that variable or call a function of that name, for example `$foo.bar`. Be careful when using a variable at the end of a sentence where a period occurs. In that case, you may want to wrap the variable in filtering syntax, “such as in this `${ example }`.”
 
 ### Variable Origin
 Variables are passed as a context array upon loading the template file. A list of common context variables can be found in the article [Anatomy of a Theme](https://chyrphelp.tenderapp.com/kb/extend/anatomy-of-a-theme).
