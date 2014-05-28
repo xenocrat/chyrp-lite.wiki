@@ -26,9 +26,9 @@ An extension that can radically alter the presentation and behaviour of your blo
 
 Chyrp’s template engine, used to build themes. Read the [Twig Reference](https://chyrphelp.tenderapp.com/kb/extend/twig-reference) to learn all about Twig.
 
-### Administration Area
+### Administration Panel
 
-A special area of your Chyrp website only accessible by certain groups of users. The admin area allows you to change the configuration of your blog, manage posts, install extensions, and change your blog theme.
+A special area of your Chyrp website only accessible by certain groups of users. The admin panel can be reached at the url _/admin/_ or via a navigation link in your chosen blog theme. The admin panel allows you to change the configuration of your blog, manage posts, install extensions, and change your blog theme.
 
 ### Group
 
