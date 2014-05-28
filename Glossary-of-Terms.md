@@ -1,0 +1,70 @@
+### Post
+
+An entry into your blog. Posts can include various media such as text, images, audio etc. and all posts conform to a particular Feather type.
+
+### Page
+
+A static page added to your blog. Pages are similar to posts made with the text Feather, but they are kept separate from posts. Pages can have infinite parents and children.
+
+### Extensions
+
+Add features that change the presentation or behaviour of your blog. There are four types of extension: Feathers, Modules, Themes, and translations.
+
+### Module
+
+A package that extends the functionality of your Chyrp install.
+
+### Feather
+
+An extension that enables Chyrp to support different types of content in blog posts. A feather can make it easier for you to add a certain content type to your blog posts and make it possible for your theme to render the posts in a way tailored to the content.
+
+### Theme
+
+An extension that can radically alter the presentation and behaviour of your blog. Themes use a purpose-built template engine named Twig.
+
+### Twig
+
+Chyrp’s template engine, used to build themes. Read the [Twig Reference](https://chyrphelp.tenderapp.com/kb/extend/twig-reference) to learn all about Twig.
+
+### Administration Area
+
+A special area of your Chyrp website only accessible by certain groups of users. The admin area allows you to change the configuration of your blog, manage posts, install extensions, and change your blog theme.
+
+### Group
+
+Registered users of your blog can be categorised into different groups, with corresponding permissions.
+
+### Permissions
+
+Things a group of users can do, such as adding or editing posts, adding drafts, etc.
+
+### Web server
+A computer connected to the internet that serves web pages to visitors on request, using [HTTP](http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol). The term "web server" can refer to the computer hardware or to the software that is responsible for serving the web pages.
+
+### Linux
+
+A Unix-like computer operating system. [Linux](http://www.linux.org/) is commonly used as a platform for hosting web server software.
+
+### Apache
+
+A very popular and widely available flavour of web server software. [Apache](http://httpd.apache.org/) is usually deployed on a Linux OS.
+
+### PHP
+
+A widely used server-side scripting language. Chyrp was written in [PHP](http://www.php.net).
+
+### MySQL
+
+A database format. [MySQL](http://www.mysql.com) is one of three database formats supported by Chyrp.
+
+### Routes
+
+The logic that analyses the URL requested by a visitor, and takes them to the page where it thinks they want to go. Interlinked with the Controller.
+
+### Controller
+
+Handler for the URL. The two “default” controllers are Main ("/") and Admin ("/admin").
+
+### XML-RPC
+
+The interface Chyrp uses for interacting with the outside world to perform functions such as managing posts.
