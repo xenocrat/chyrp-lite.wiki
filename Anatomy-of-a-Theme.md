@@ -47,7 +47,7 @@ These are the minimum required items for a Chyrp theme:
 
 ### `info.yaml`
 
-This file contains attribution and version information that Chyrp will display in the administration console.
+This file contains attribution and version information that Chyrp will display in the administration panel.
 
 ### `screenshot.png`
 
