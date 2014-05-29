@@ -1,10 +1,10 @@
 Chyrp isn't complete without activating a few extensions. Several useful extensions come bundled with Chyrp Lite, and you can also find extensions for Chyrp made by the Chyrp community at [http://chyrp.net/extend](http://chyrp.net/extend).
 
 ##Installing Extensions
-To install extensions, you have to determine what type of extension it is. It can be a *module*, a *feather*, a *theme*, or a *localization*. There's a different setup process for each type.
+To install extensions, you have to determine what type of extension it is. It can be a __module__, a __feather__, a __theme__, or a __localization__. There's a different setup process for each type.
 
 ### Feathers
-Feathers add new *post types* to Chyrp. Post types determine what kind of media you can display in your blog.
+Feathers add new post types to Chyrp. Post types determine what kind of media you can display in your blog.
 
 1. Download and unzip the feather
 2. Upload the feather to the `feathers/` folder.
@@ -22,7 +22,7 @@ Installing modules is quick, easy, and painless with Chyrp. They add extra funct
 3. Open your web browser and navigate to your Chyrp administration panel.
 4. Click on the *Extend* tab and drag it from the Disabled pane to the Enabled pane.
 
-The module is now installed and is ready for action. Keep in mind that some modules may conflict with each other if they do similar tasks. They are marked with red lines between them on the Modules page.
+The module is now installed and is ready for action. Keep in mind that some modules may conflict with each other if they do similar tasks. Any conflicts with enabled modules will be indicated on the Modules page of the admin panel.
 
 ### Themes
 Chyrp makes applying themes to your blog easy. With a single click you can change the look of your blog.
