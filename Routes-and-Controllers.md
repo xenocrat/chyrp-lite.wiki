@@ -12,7 +12,7 @@ _tag_ | List of posts tagged with...
 _search_ | Results page for searches
 _archive_ | The blog archive pages
 _feed_ | Redirects to the RSS feed
-_category_ | All posts in a particular category
+_category_ | All posts in the category...
 
 ## How do routes work?
 
