@@ -28,7 +28,7 @@ Once a solution returns `true` the route will stop trying alternatives. It is th
 
 ## Custom Routes
 
-Custom routes are just ways of mapping a certain URL (relative to your install) to a particular action, so when visitors view that URL it is interpreted as whatever you set it to. Custom routes are defined in the file `config.yaml.php` which can be found in the *includes* folder of your Chyrp installation. Modules can also define custom routes, in order to add special features and different viewing modes to your blog. To define custom routes, open the file `config.yaml.php` in a text editor and add your routes, one per line, beneath the word "routes:" in the file. For example:
+Custom routes are just ways of mapping a certain URL (relative to your install) to a particular action, so when visitors view that URL it is interpreted as whatever you set it to. Custom routes are defined in the file `config.yaml.php` which can be found in the "includes" folder of your Chyrp installation. Modules can also define custom routes, in order to add special features and different viewing modes to your blog. To define custom routes, open the file `config.yaml.php` in a text editor and add your routes, one per line, beneath the word "routes:" in the file. For example:
 
     routes:
       blog: index
