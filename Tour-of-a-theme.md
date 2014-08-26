@@ -88,7 +88,7 @@ In this case the twig is telling Chyrp to inject the suitable twig for the Feath
         * `post.twig`
             * `text.twig`
 
-After the _include_ statement, `view.twig` adds some content to the page only if Chyrp's __commenting__ module is enabled. If you are making your own theme and you don't want comments on your blog, you can safely leave out all this stuff.
+After the _include_ statement, `view.twig` adds some content to the page only if Chyrp's commenting module is enabled. If you are making your own theme and you don't want comments on your blog, you can safely leave out all this stuff.
 
 ### pages/index.twig
 
@@ -131,4 +131,4 @@ You don't need to wrap your scripts in PHP if you don't want to, but it can be u
 
 ## Further Reading
 
-Here our tour ends. You haven't seen everything that's needed to build a Chyrp theme, but you've seen enough to figure out the rest on your own. If you want more technical detail about Chyrp themes, read the article [Anatomy of a Theme](https://chyrphelp.tenderapp.com/kb/extend/anatomy-of-a-theme) and if you want to learn more about Twig read the [Twig Reference](https://chyrphelp.tenderapp.com/kb/extend/twig-reference).
+Here our tour ends. You haven't seen everything that's needed to build a Chyrp theme, but you've seen enough to figure out the rest on your own. If you want more technical detail about Chyrp themes, read the article [Anatomy of a Theme](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-a-Theme) and if you want to learn more about Twig read the [Twig Reference](https://github.com/xenocrat/chyrp-lite/wiki/Twig-Reference).
