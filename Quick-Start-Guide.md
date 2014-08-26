@@ -75,7 +75,7 @@ Since we're on the __Write__ page, let's write a blog post.
 
 Let's return to the admin console and add some features to your blog. Visit the __Extend__ page of the admin console. Chyrp can easily be enhanced with [four kinds](https://github.com/xenocrat/chyrp-lite/wiki/Extensions) of powerful extension: themes, Modules, Feathers, and translations. A bundle of Modules and Feathers are included with Chyrp by default, and we'll enable two of these modules now.
 
-On the __Extend__ page, ensure you are viewing the __Modules__ tab. The page is divided into two areas, a green area on the left and a red area on the right. The green area lists the active modules and the red area lists modules that are installed but not active. We will activate the Tagginator and the Cacher modules.
+On the __Extend__ page, ensure you are viewing the __Modules__ tab. The page is divided into two areas: on the left is a list of the active modules and on the right is a list of modules that are installed but not active. We will activate the Tagginator and the Cacher modules.
 
 1. Locate the Tagginator module in the list of disabled modules.
 2. Click the __Install__ button inside the Tagginator module to activate it.
