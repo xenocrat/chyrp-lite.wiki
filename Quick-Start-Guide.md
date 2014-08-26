@@ -1,4 +1,4 @@
-This article will guide you through the process of installation and first log-in to your Chyrp blog. We'll be installing Chyrp Lite on the classic LAMP environment - Linux, Apache, MySQL, PHP.
+This article will guide you through the process of installing Chyrp Lite on your server, logging in to your blog for the first time and making your first blog post. We'll be installing Chyrp Lite on the classic LAMP environment - Linux, Apache, MySQL, PHP.
 
 ## Building Your Blog
 
@@ -10,7 +10,17 @@ Chyrp can be installed in your server's [web root directory](http://httpd.apache
 
 1. Via FTP or your preferred method, Create a _chyrp_ directory in your server's web root directory.
 2. Upload the contents of the _chyrp_ folder on your computer to the _chyrp_ directory on your server.
-3. Delete the files _COPYING_ and _README.markdown_, they are for information only and are not needed.
+3. Delete the following files, which are not needed:
+  * COPYING
+  * AUTHORS
+  * README.markdown
+  * gettext.rb
+  * sanitize.py
+  * setuptx.py
+  * tester.rb
+  * triggers.rb
+  * triggers_list
+  * update_gettext
 
 ### Create a Database
 
