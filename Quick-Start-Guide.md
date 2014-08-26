@@ -87,4 +87,4 @@ If you switch to the __Feathers__ tab you'll see a similar interface to the one 
 
 ### Explore
 
-Here ends this article. There are several sections of the admin console we haven't explored, and you should investigate them now to become familiar and confident working with Chyrp and creating content for your blog.
+Here ends this article. There are several more sections of the admin console we haven't explored, and you should investigate them now to become familiar and confident working with Chyrp and creating content for your blog.
