@@ -1,6 +1,6 @@
 ## What is Chyrp Lite?
 
-Chyrp Lite is an ultra-lightweight fork of the Chyrp blogging engine. Chyrp Lite is a personal project tailored to my specific needs, but you are very welcome to use it too! If you are looking for more features than you see here, you may want to consider [Chyrp](http://chyrp.net/) instead.
+Chyrp Lite is an ultra-lightweight fork of the Chyrp blogging engine. If you are looking for more features than you see here, you may want to consider [Chyrp](http://chyrp.net/) instead.
 
 ## What can Chyrp Lite do for me?
 With Chyrp Lite you can run your own blog on your own web server with minimal fuss. You can have a traditional blog, a tumbleblog, or add oodles of customisation and build a fully-featured web publishing platform. With the addition of the bundled Homepage module you can use Chyrp Lite as the CMS for a static website, with blogging features on the side. Chyrp Lite provides a beautiful unobtrusive blog theme and a friendly administration environment – both fully compatible with desktop computers and mobile devices, thanks to the power of responsive HTML5.
