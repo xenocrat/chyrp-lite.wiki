@@ -5,6 +5,7 @@
 
 ## Learn More:
 * [Twig Reference](https://github.com/xenocrat/chyrp-lite/wiki/Twig-Reference)
+* [Twig Variables](https://github.com/xenocrat/chyrp-lite/wiki/Twig-Variables)
 * [Routes and Controllers](https://github.com/xenocrat/chyrp-lite/wiki/Routes-and-Controllers)
 * [Tour of a Theme](https://github.com/xenocrat/chyrp-lite/wiki/Tour-of-a-theme)
 
