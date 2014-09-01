@@ -1,9 +1,9 @@
 ## Getting Started:
 * [Quick Start Guide](https://github.com/xenocrat/chyrp-lite/wiki/Quick-Start-Guide)
 * [Glossary of Terms](https://github.com/xenocrat/chyrp-lite/wiki/Glossary-of-Terms)
+* [Extensions](https://github.com/xenocrat/chyrp-lite/wiki/Extensions)
 
 ## Learn More:
-* [Extensions](https://github.com/xenocrat/chyrp-lite/wiki/Extensions)
 * [Twig Reference](https://github.com/xenocrat/chyrp-lite/wiki/Twig-Reference)
 * [Routes and Controllers](https://github.com/xenocrat/chyrp-lite/wiki/Routes-and-Controllers)
 * [Tour of a Theme](https://github.com/xenocrat/chyrp-lite/wiki/Tour-of-a-theme)
