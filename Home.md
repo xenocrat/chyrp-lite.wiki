@@ -44,7 +44,7 @@ Specifically, Chyrp Lite deviates from Chyrp as follows:
   - Homepage (replace the blog index with a homepage).
 
 ## Requirements
-Chyrp will thrive on virtually any server setup, but we guarantee Chyrp to run on no less than:
+These are the earliest versions of the services with which Chyrp Lite has been tested:
 
 * PHP 5 >= 5.3.2
 * MySQL:
@@ -52,8 +52,6 @@ Chyrp will thrive on virtually any server setup, but we guarantee Chyrp to run o
 * SQLite:
   - SQLite 3+
   - PDO
-
-These requirements are more of guidelines, as these are the earliest versions of the services that we have tested Chyrp on. If you are successfully running Chyrp on an earlier version of these services, let us know.
 
 ## Installation
 You can install Chyrp Lite in four steps:
