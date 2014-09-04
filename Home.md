@@ -3,7 +3,10 @@
 Chyrp Lite is an ultra-lightweight fork of the [Chyrp](http://chyrp.net/) blogging engine.
 
 ## What can Chyrp Lite do for me?
-With Chyrp Lite you can run your own blog on your own web server with minimal fuss. You can have a traditional blog, a tumbleblog, or add oodles of customisation and build a fully-featured web publishing platform. With the addition of the bundled Homepage module you can use Chyrp Lite as the CMS for a static website, with blogging features on the side. Chyrp Lite provides a beautiful unobtrusive blog theme and a friendly administration environment – both fully compatible with desktop computers and mobile devices, thanks to the power of responsive HTML5.
+With Chyrp Lite you can run your own blog on your own web server with minimal fuss. You can have a traditional blog, a tumbleblog, or add oodles of customisation and build a fully-featured web publishing platform. With the addition of the bundled Homepage module you can use Chyrp Lite as the CMS for a static website, with blogging features on the side.
+
+Chyrp Lite provides a beautiful unobtrusive blog theme and a friendly administration environment – both fully compatible with desktop computers and mobile devices, thanks to the power of responsive HTML5. Chyrp Lite is compatible with Chyrp. If you have a Chyrp blog, you can switch to Chyrp Lite.
+
 
 Specifically, Chyrp Lite offers the following "out of the box" features:
 
@@ -39,8 +42,6 @@ Specifically, Chyrp Lite offers the following "out of the box" features:
 * Sitemap: index your blog for search engines.
 * Rights: set attribution and content licence per post.
 * Homepage: replace the blog index with a homepage.
-
-Chyrp Lite is compatible with Chyrp. If you have a Chyrp blog, you can switch to Chyrp Lite.
 
 ## How is Chyrp Lite different from Chyrp?
 Chyrp Lite is intended to minimise complexity and client-side footprint for users, and to maximise reliability and ease of maintenance for administrators. Modifications to the engine and extensions strive for clean separation of content, style, and behaviour. Wherever possible, [Block, Element, Modifier](http://api.yandex.com/bem/) methodology has been enforced. JavaScripts deemed unduly complex or maintenance-heavy have been removed, as have modules and feathers deemed non-essential. Accessibility is aided by semantic markup, comprehensive alt text and ARIA labels.
