@@ -2,7 +2,7 @@ This article will guide you through the process of installing Chyrp Lite on your
 
 ## Building Your Blog
 
-Download the latest [stable release of Chyrp Lite](https://github.com/xenocrat/chyrp-lite/releases). Once the download is complete expand the ZIP archive. You'll find a new folder named _chyrp_ on your computer. Before we proceed, open the folder and read the files _COPYING_ and _README.markdown_ (both are plain text files) to ensure you understand the software licence and that your web server meets the minimum requirements for Chyrp Lite.
+Download the latest [stable release of Chyrp Lite](https://github.com/xenocrat/chyrp-lite/releases). Once the download is complete expand the ZIP archive. You'll find a new folder named _chyrp-lite_ on your computer. Before we proceed, open the folder and read the files _COPYING_ and _README.markdown_ (both are plain text files) to ensure you understand the software licence and that your web server meets the minimum requirements for Chyrp Lite.
 
 ### Upload the Files
 
