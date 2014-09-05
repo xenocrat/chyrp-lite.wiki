@@ -6,7 +6,7 @@ Download the latest [stable release of Chyrp Lite](https://github.com/xenocrat/c
 
 ### Upload the Files
 
-Chyrp can be installed in your server's [web root directory](http://httpd.apache.org/docs/current/mod/core.html#documentroot) or in a subdirectory of your choice. The web root is the directory containing the HTML file your server will display if a visitor goes to "http://www.yourdomain.com/" in a web browser. We'll be installing Chyrp in a subdirectory named _chyrp_.
+Chyrp can be installed in your server's [web root directory](http://httpd.apache.org/docs/current/mod/core.html#documentroot) or in a subdirectory of your choice. The web root is the directory containing the HTML file your server will display if a visitor goes to `http://www.yourdomain.com/` in a web browser. We'll be installing Chyrp in a subdirectory named _chyrp_.
 
 1. Via FTP or your preferred method, Create a _chyrp_ directory in your server's web root directory.
 2. Upload the contents of the _chyrp_ folder on your computer to the _chyrp_ directory on your server.
