@@ -1,10 +1,10 @@
 ### Post
 
-An entry in your weblog. Each blog post is a discrete piece of content and can be viewed as part of the blog index or in isolation. Posts can include various media such as text, images, audio etc. and all posts conform to a particular Feather type.
+An entry in your weblog. Each blog post is a discrete piece of content and can be viewed as part of the blog index or in isolation. Posts can include various media such as text, images, audio etc.
 
 ### Page
 
-A static page added to your blog. Pages are similar to posts made with the text Feather, but they are kept separate from posts. Pages can have infinite parents and children.
+A static page added to your blog. Pages are similar to textual blog posts, but they are kept separate from posts. Pages can be organised in a hierarchy – each page can have a "parent" page and multiple "children".
 
 ### Extensions
 
