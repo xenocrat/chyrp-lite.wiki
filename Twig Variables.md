@@ -10,12 +10,10 @@ Variable | Description
 `$site.timezone` | Local timezone of the site.
 `$site.can_register` | `true` if visitors can register as users.
 `$site.comments_per_page` | Number of comments per page.
-`$now` | the current time measured in seconds since the Unix Epoch.
 `$theme.url` | Absolute URL to the theme directory.
 `$theme.recent_posts` | An array of the 5 most recent blog posts.
 `$theme.pages_list` | An array of the site's pages.
 `$theme.archives_list` | An array of links to the monthly blog archives.
-`$route.action` | The current route action, e.g. "index" or "login".
 `$theme.feeds` | Generates a `<link>` for each of your blog's RSS feeds.
 `$theme.stylesheets` | Generates a `<link>` for every file in the _stylesheets_ directory.
 `$theme.javascripts` | Generates a `<link>` for every file in the _javascripts_ directory.
@@ -29,6 +27,8 @@ Variable | Description
 `$post.title` | Title of a blog post.
 `$post.previous.url` | Generates `<a>` tag for the previous post in chronological order.
 `$post.next.url` | Generates `<a>` tag for the next post in chronological order.
+`$route.action` | The current route action, e.g. "index" or "login".
+`$now` | the current time measured in seconds since the Unix Epoch.
 `$GET` | The HTTP GET parameters sent by the browser when the page was requested.
 `$POST` | The HTTP POST parameters sent by the browser when the page was requested.
 `$sql_queries`| A list of the SQL database queries made by Chyrp during this operation.
