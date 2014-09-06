@@ -40,8 +40,10 @@ Specifically, Chyrp Lite offers the following "out of the box" features:
 * Cascade: ajax-powered infinite scrolling for your blog.
 * Lightbox: on-page image viewer with image protection.
 * Sitemap: index your blog for search engines.
-* Rights: set attribution and content licence per post.
 * Homepage: replace the blog index with a homepage.
 
 ## How is Chyrp Lite different from Chyrp?
 Chyrp Lite is intended to minimise complexity and client-side footprint for users, and to maximise reliability and ease of maintenance for administrators. Modifications to the engine and extensions strive for clean separation of content, style, and behaviour. Wherever possible, [Block, Element, Modifier](http://api.yandex.com/bem/) methodology has been enforced. JavaScripts deemed unduly complex or maintenance-heavy have been removed, as have modules and feathers deemed non-essential. Accessibility is aided by semantic markup, comprehensive alt text and ARIA labels.
+
+## How do I get Started?
+Make sure your server setup meets the minimum [requirements](https://github.com/xenocrat/chyrp-lite/wiki/Requirements-and-Procedures) and then read the [Quick Start Guide](https://github.com/xenocrat/chyrp-lite/wiki/Quick-Start-Guide).
