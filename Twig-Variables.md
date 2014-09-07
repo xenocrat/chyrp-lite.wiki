@@ -1,5 +1,7 @@
 Twig exposes many variables that can be included in a theme's twig files. Upon rendering, the Twig variable will be replaced with the corresponding value or object. In addition to the variables listed below, [extensions](https://github.com/xenocrat/chyrp-lite/wiki/Extensions) may expose their own variables.
 
+You can use Twig's [filter functions](https://github.com/xenocrat/chyrp-lite/wiki/Twig-Reference#default-filters) to explore, transform, and format these variables.
+
 Variable | Description
 -------- | -----------
 `$site.url` | Absolute URL to the blog.
