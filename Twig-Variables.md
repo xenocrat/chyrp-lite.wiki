@@ -29,8 +29,8 @@ Variable | Description
 `$post.title` | Title of a blog post.
 `$post.previous.url` | Generates `<a>` tag for the previous post in chronological order.
 `$post.next.url` | Generates `<a>` tag for the next post in chronological order.
-`$route.action` | The current route action, e.g. "index" or "login".
-`$now` | The current time on the web server measured in seconds since the Unix Epoch.
-`$GET` | The HTTP GET parameters sent by the browser when the page was requested.
-`$POST` | The HTTP POST parameters sent by the browser when the page was requested.
-`$sql_queries`| A list of the SQL database queries made by Chyrp during this operation.
+`$route.action` | Current route action, e.g. "index" or "login".
+`$now` | Local time on the web server measured in seconds since the Unix Epoch.
+`$GET` | GET parameters sent by the web browser when the page was requested.
+`$POST` | POST parameters sent by the web browser when the page was requested.
+`$sql_queries`| List of the SQL database queries made by Chyrp during this request.
