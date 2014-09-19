@@ -18,3 +18,4 @@
 * [Anatomy of a Feather](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-a-Feather)
 * [Anatomy of a Module](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-a-Module)
 * [Anatomy of a Theme](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-a-Theme)
+* [Triggers](https://github.com/xenocrat/chyrp-lite/wiki/Triggers)
