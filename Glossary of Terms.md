@@ -12,11 +12,11 @@ Add features that change the presentation or behaviour of your blog. There are f
 
 ### Module
 
-A package that extends the functionality of your Chyrp install.
+A package that extends the functionality of your Chyrp Lite install.
 
 ### Feather
 
-An extension that enables Chyrp to support different types of content in blog posts. A feather can make it easier for you to add a certain content type to your blog posts and make it possible for your theme to render the posts in a way tailored to the content.
+An extension that enables Chyrp Lite to support different types of content in blog posts. A feather can make it easier for you to add a certain content type to your blog posts and make it possible for your theme to render the posts in a way tailored to the content.
 
 ### Theme
 
@@ -24,11 +24,11 @@ An extension that can radically alter the presentation and behaviour of your blo
 
 ### Twig
 
-Chyrp’s template engine, used to build themes. Read the [Twig Reference](https://chyrphelp.tenderapp.com/kb/extend/twig-reference) to learn all about Twig.
+Chyrp Lites’s template engine, used to build themes. Read the [Twig Reference](https://chyrphelp.tenderapp.com/kb/extend/twig-reference) to learn all about Twig.
 
 ### Administration Console
 
-A special area of your Chyrp website only accessible by certain groups of privileged users. The admin console can be reached at the url _/admin/_ or via a navigation link in your chosen blog theme. The admin console allows you to change the configuration of your blog, manage posts, install extensions, and change your blog theme.
+A special area of your Chyrp Lite website only accessible by certain groups of privileged users. The admin console can be reached at the url _/admin/_ or via a navigation link in your chosen blog theme. The admin console allows you to change the configuration of your blog, manage posts, install extensions, and change your blog theme.
 
 ### Group
 
@@ -51,11 +51,11 @@ A very popular and widely available flavour of web server software. [Apache](htt
 
 ### PHP
 
-A widely used server-side scripting language. Chyrp was written in [PHP](http://www.php.net).
+A widely used server-side scripting language. Chyrp Lite is written in [PHP](http://www.php.net).
 
 ### MySQL
 
-A database format. [MySQL](http://www.mysql.com) is one of three database formats supported by Chyrp.
+A database format. [MySQL](http://www.mysql.com) is one of three database formats supported by Chyrp Lite.
 
 ### Routes
 
@@ -71,4 +71,4 @@ A trigger is a function invoked by Chyrp Lite at a certain point in time. Trigge
 
 ### XML-RPC
 
-The interface Chyrp uses for interacting with the outside world to perform functions such as managing posts.
+The interface Chyrp Lite uses for interacting with the outside world to perform functions such as managing posts.
