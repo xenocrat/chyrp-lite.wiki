@@ -1,4 +1,4 @@
-Twig exposes many variables that can be included in a theme's twig files. Upon rendering, the Twig variable will be replaced with the corresponding value or object. In addition to the variables listed below, [extensions](https://github.com/xenocrat/chyrp-lite/wiki/Extensions) may expose their own variables.
+Twig exposes many variables that can be used in twig files. You can have Twig display these variables on your web pages, and you can also reference them in your Twig code. In addition to the variables listed below, [extensions](https://github.com/xenocrat/chyrp-lite/wiki/Extensions) may expose their own variables.
 
 You can use Twig's [filter functions](https://github.com/xenocrat/chyrp-lite/wiki/Twig-Reference#default-filters) to explore, transform, and format these variables.
 
@@ -33,4 +33,4 @@ Variable | Description
 `$now` | Local time on the web server measured in seconds since the Unix Epoch.
 `$GET` | GET parameters sent by the web browser when the page was requested.
 `$POST` | POST parameters sent by the web browser when the page was requested.
-`$sql_queries`| List of the SQL database queries made by Chyrp during this request.
+`$sql_queries`| List of the SQL database queries made by Chyrp Lite during this request.
