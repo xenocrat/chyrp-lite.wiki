@@ -1,8 +1,8 @@
-Chyrp allows you to extend your blog with powerful themes that can radically alter its presentation and behaviour, using a purpose-built template engine named __Twig__. Themes are added to Chyrp by copying them into the _themes_ directory in the Chyrp installation, where each theme should be located in its own subdirectory. A fresh install of Chyrp Lite comes with the default theme, Blossom.
+Chyrp Lite allows you to extend your blog with powerful themes that can radically alter its presentation and behaviour, using a purpose-built template engine named __Twig__. Themes are added to Chyrp Lite by copying them into the _themes_ directory in the Chyrp Lite installation, where each theme should be located in its own subdirectory. A fresh install of Chyrp Lite comes with the default theme, Blossom.
 
 ## Theme Structure
 
-These are the minimum required items for a Chyrp theme:
+These are the minimum required items for a Chyrp Lite theme:
 
 * _name of theme_
     * `info.yaml`
@@ -60,13 +60,13 @@ The "locale" directory contains translations of text elements in the theme, prov
 
 ## Layouts
 
-The "layouts" directory contains `default.twig` that provides the container for every blog page rendered by Chyrp.
+The "layouts" directory contains `default.twig` that provides the container for every blog page rendered by Chyrp Lite.
 
 ## Metadata
 
 ##### `info.yaml`
 
-This file contains attribution and version information that Chyrp will display in the administration panel.
+This file contains attribution and version information that Chyrp Lite will display in the administration console.
 
 ---
 
@@ -94,7 +94,7 @@ This stylesheet will be used by any web browser that identifies its display medi
 
 ##### `post.twig`
 
-This twig renders blog posts. It is extended by __Feathers__ that enable Chyrp to support different content types.
+This twig renders blog posts. It is extended by __Feathers__ that enable Chyrp Lite to support different content types.
 
 ---
 
@@ -161,56 +161,56 @@ This twig is the template for a 404 (resource not found) error page.
 
 ## Feathers
 
-The "feathers" directory contains twigs dedicated to various __Feathers__. Feathers are extensions that enable Chyrp to support different content types in blog posts.
+The "feathers" directory contains twigs dedicated to various __Feathers__. Feathers are extensions that enable Chyrp Lite to support different content types in blog posts.
 
 ---
 
 ##### `text.twig`
 _extends: content/post.twig_
 
-This twig allows Chyrp to render plain text blog posts handled by the text Feather.
+This twig allows Chyrp Lite to render plain text blog posts handled by the text Feather.
 
 ---
 
 ##### `audio.twig`
 _extends: content/post.twig_
 
-This twig allows Chyrp to render audio posts handled by the audio Feather.
+This twig allows Chyrp Lite to render audio posts handled by the audio Feather.
 
 ---
 
 ##### `video.twig`
 _extends: content/post.twig_
 
-This twig allows Chyrp to render video posts handled by the video Feather.
+This twig allows Chyrp Lite to render video posts handled by the video Feather.
 
 ---
 
 ##### `link.twig`
 _extends: content/post.twig_
 
-This twig allows Chyrp to render link posts handled by the link Feather.
+This twig allows Chyrp Lite to render link posts handled by the link Feather.
 
 ---
 
 ##### `photo.twig`
 _extends: content/post.twig_
 
-This twig allows Chyrp to render photo posts handled by the photo Feather.
+This twig allows Chyrp Lite to render photo posts handled by the photo Feather.
 
 ---
 
 ##### `quote.twig`
 _extends: content/post.twig_
 
-This twig allows Chyrp to render quoted text blog posts handled by the quote Feather.
+This twig allows Chyrp Lite to render quoted text blog posts handled by the quote Feather.
 
 ---
 
 ##### `uploader.twig`
 _extends: content/post.twig_
 
-This twig allows Chyrp to render blog posts with attached files handled by the uploader Feather.
+This twig allows Chyrp Lite to render blog posts with attached files handled by the uploader Feather.
 
 ---
 
