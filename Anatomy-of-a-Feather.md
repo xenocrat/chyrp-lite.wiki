@@ -1,4 +1,4 @@
-Feathers enable Chyrp to render different types of content in blog posts. Much like [Modules](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-a-Module), Feathers are simply a class that extends the `Feathers` class. Feathers also implement the `Feather` interface, to ensure that all Feathers provide the correct structure.
+Feathers enable Chyrp Lite to render different types of content in blog posts. Much like [Modules](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-a-Module), Feathers are simply a class that extends the `Feathers` class. Feathers also implement the `Feather` interface, to ensure that all Feathers provide the correct structure.
 
 ## Feather Functions
 `__init(),` `__install()`, and `__uninstall()` are optional, but the rest are required.
