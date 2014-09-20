@@ -1,4 +1,4 @@
-Twig is Chyrp's template engine. It was created by [Armin Ronacher](https://github.com/mitsuhiko), who was generous enough to purpose-build it for Chyrp. The syntax in general is “similar to the Genshi text templates which in turn were inspired by Django which also inspired Jinja (all three of them python template engines) which inspired the Twig runtime environment.”
+Twig is Chyrp Lite's template engine, created for Chyrp by [Armin Ronacher](https://github.com/mitsuhiko). The syntax in general is “similar to the Genshi text templates which in turn were inspired by Django which also inspired Jinja (all three of them python template engines) which inspired the Twig runtime environment.”
 
 ## Nomenclature
 
