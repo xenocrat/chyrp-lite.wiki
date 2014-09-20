@@ -32,9 +32,9 @@ Custom routes are just ways of mapping a certain URL (relative to your install) 
 
     routes:
       blog: index
-      stuff: tag;name=stuff
+      stuff: tag;name=foo
 
-This would map `http://yourdomain.net/blog` to `http://yourdomain.net/index`. It would also map `http://yourdomain.net/stuff` to the *view tag* page, with “stuff” selected as the tag to be viewed.
+This would map `http://yourdomain.net/blog` to the blog index, and `http://yourdomain.net/stuff` to a page showing posts tagged with “foo”.
 
 ## Targeting Actions
 
