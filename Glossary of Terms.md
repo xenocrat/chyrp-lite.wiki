@@ -65,6 +65,10 @@ The logic that analyses the URL requested by a visitor, and takes them to the pa
 
 Handler for the URL. The two “default” controllers are Main ("/") and Admin ("/admin").
 
+### Trigger
+
+A trigger is a function invoked by Chyrp Lite at a certain point in time. Triggers come in two flavours, calls and filters.
+
 ### XML-RPC
 
 The interface Chyrp uses for interacting with the outside world to perform functions such as managing posts.
