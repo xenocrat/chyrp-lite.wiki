@@ -1,4 +1,4 @@
-A route is the logic that analyses the URL requested by a visitor, and takes them to the page where it thinks they want to go. Routes are handled by controllers. In a standard Chyrp installation, there are two controllers: __main__ and __admin__. The main controller handles all the actions a visitor to your blog might want to take, such as viewing pages and doing searches, whilst the admin controller handles all the actions a logged-in administrator might want to take. Below is a list of actions handled by the main controller.
+A route is the logic that analyses the URL requested by a visitor, and takes them to the page where it thinks they want to go. Routes are handled by controllers. In a standard Chyrp Lite installation, there are two controllers: __main__ and __admin__. The main controller handles all the actions a visitor to your blog might want to take, such as viewing pages and doing searches, whilst the admin controller handles all the actions a logged-in administrator might want to take. Below is a list of actions handled by the main controller.
 
 Action | Description
 --------|--------------
@@ -16,7 +16,7 @@ _category_ | All posts in the category...
 
 ## How do routes work?
 
-Routes determine what you want to do or where you want to go by analysing the URL you have requested. Often a URL will be ambiguous, it will not be clear what you want to do or where you want to go. It's the job of the controller to parse the URL and figure out what to do by trying actions that “look like” the URL should go to them. Here is the workflow Chyrp uses when you request a URL:
+Routes determine what you want to do or where you want to go by analysing the URL you have requested. Often a URL will be ambiguous, it will not be clear what you want to do or where you want to go. It's the job of the controller to parse the URL and figure out what to do by trying actions that “look like” the URL should go to them. Here is the workflow Chyrp Lite uses when you request a URL:
 
 1. Receive URL request.
 * Controller is prepared.
@@ -28,13 +28,13 @@ Once a solution returns `true` the route will stop trying alternatives. It is th
 
 ## Custom Routes
 
-Custom routes are just ways of mapping a certain URL (relative to your install) to a particular action, so when visitors view that URL it is interpreted as whatever you set it to. Custom routes are defined in the file `config.yaml.php` which can be found in the "includes" folder of your Chyrp installation. Modules can also define custom routes, in order to add special features and different viewing modes to your blog. To define custom routes, open the file `config.yaml.php` in a text editor and add your routes, one per line, beneath the word "routes:" in the file. For example:
+Custom routes are just ways of mapping a certain URL (relative to your install) to a particular action, so when visitors view that URL it is interpreted as whatever you set it to. Custom routes are defined in the file `config.yaml.php` which can be found in the "includes" folder of your Chyrp Lite installation. Modules can also define custom routes, in order to add special features and different viewing modes to your blog. To define custom routes, open the file `config.yaml.php` in a text editor and add your routes, one per line, beneath the word "routes:" in the file. For example:
 
     routes:
       blog: index
       stuff: tag;name=stuff
 
-This would map http://chyrp.net/blog to http://chyrp.net/index. It would also map http://chyrp.net/stuff to the *view tag* page, with “stuff” selected as the tag to be viewed.
+This would map `http://yourdomain.net/blog` to `http://yourdomain.net/index`. It would also map `http://yourdomain.net/stuff` to the *view tag* page, with “stuff” selected as the tag to be viewed.
 
 ## Targeting Actions
 
