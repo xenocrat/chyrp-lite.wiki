@@ -5,6 +5,7 @@ Action | Description
 _index_ | The blog index (also default action)
 _view_ | Viewing an individual blog post
 _login_ | Log-in page for registered users
+_logout_ | Log-out the current user
 _register_ | User registration page
 _lost_password_ | Password recovery page
 _tags_ | Page containing a tag cloud
