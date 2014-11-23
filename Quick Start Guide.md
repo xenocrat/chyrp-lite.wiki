@@ -33,7 +33,7 @@ The process of creating a new database is different depending on your administra
 
 ### Install Chyrp Lite
 
-Open your favourite web browser and visit  "http://www.yourdomain.com/chyrp/". You'll be greeted with Chyrp Lite's Install page. If Chyrp Lite discovers any problems that will prevent installation, error messages will be displayed at the top of this page. For each problem, Chyrp Lite will usually suggest a remedy; perform the actions and then reload this web page in your browser until Chyrp Lite has no more complaints.
+Open your favourite web browser and visit  `http://www.yourdomain.com/chyrp/`. You'll be greeted with Chyrp Lite's Install page. If Chyrp Lite discovers any problems that will prevent installation, error messages will be displayed at the top of this page. For each problem, Chyrp Lite will usually suggest a remedy; perform the actions and then reload this web page in your browser until Chyrp Lite has no more complaints.
 
 For example, you might be asked to create a [`.htaccess`](http://httpd.apache.org/docs/current/howto/htaccess.html) file in your _chyrp_ directory containing some specific content; this is literally a plain text file named ".htaccess" that the Apache software will discover and use to configure certain aspects of your website. If you are asked to [`CHMOD`](http://en.wikipedia.org/wiki/Chmod) a directory, this means you must adjust the permissions for that directory. Often you'll be asked to set the permissions so that all users have full permission to read, write, and execute.
 
