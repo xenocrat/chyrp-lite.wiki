@@ -19,6 +19,7 @@ Variable | Description
 `$theme.feeds` | Generates a `<link>` for each of your blog's RSS feeds.
 `$theme.stylesheets` | Generates a `<link>` for every file in the _stylesheets_ directory.
 `$theme.javascripts` | Generates a `<link>` for every file in the _javascripts_ directory.
+`$theme.load_time` | Total server load time to complete this page request.
 `$posts.prev_link` | Generates `<a>` tag for earlier posts in the index.
 `$posts.next_link` | Generates `<a>` tag for newer posts in the index.
 `$posts.paginated` | Object containing the posts for this page of the index.
@@ -33,4 +34,5 @@ Variable | Description
 `$now` | Local time on the web server measured in seconds since the Unix Epoch.
 `$GET` | GET parameters sent by the web browser when the page was requested.
 `$POST` | POST parameters sent by the web browser when the page was requested.
-`$sql_queries`| List of the SQL database queries made by Chyrp Lite during this request.
+`$sql_queries`| Total number of SQL database queries to complete this page request.
+`$sql_debug`| Array of the SQL database queries made during this page request.
