@@ -56,7 +56,7 @@ The "javascripts" directory contains JavaScript files that will be loaded by the
 
 ## Locale
 
-The "locale" directory contains translations of text elements in the theme, providing themes with an easily extensible method to support multiple languages. Translation definition files are named using the [RFC 1766](http://tools.ietf.org/html/rfc1766) naming convention.
+The "locale" directory contains [localized](https://github.com/xenocrat/chyrp-lite/wiki/Extensions#localization) translations of text elements in the theme, providing themes with an easily extensible method to support multiple languages.
 
 ## Layouts
 
