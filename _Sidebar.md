@@ -5,7 +5,7 @@
 ## Getting Started:
 * [Quick Start Guide](https://github.com/xenocrat/chyrp-lite/wiki/Quick-Start-Guide)
 * [Glossary of Terms](https://github.com/xenocrat/chyrp-lite/wiki/Glossary-of-Terms)
-* [Extensions](https://github.com/xenocrat/chyrp-lite/wiki/Extensions)
+* [About Extensions](https://github.com/xenocrat/chyrp-lite/wiki/Extensions)
 
 ## Learn More:
 * [Twig Reference](https://github.com/xenocrat/chyrp-lite/wiki/Twig-Reference)
