@@ -14,7 +14,7 @@ Specifically, Chyrp Lite offers the following "out of the box" features:
 * Universal support for plain text, Markdown, Textile, or raw HTML.
 * One-click markup/markdown previews for posts and pages.
 * Send and receive trackbacks and pingbacks on your blog posts.
-* Personalise your blog using a powerful extensions framework.
+* Personalise your blog using powerful extensions.
 * Semantic markup makes it easy to customise themes or write your own.
 * A comprehensive rights model for managing your users and visitors.
 * Fully internationalized, with `getttext` localization support.
