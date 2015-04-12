@@ -40,3 +40,5 @@ Chyrp Lite is multilingual! If your first language isn't English, you can apply 
 1. Upload the `.mo` file to the `includes/locale/` folder. You don't need anything else for the translation to work.
 1. Open your web browser and navigate to your Chyrp Lite administration console.
 1. Click on the __Settings__ tab, and change the __Language__ option to the language you just uploaded.
+
+If you would like to create a translation for Chyrp Lite, you can use the template files provided in each release of Chyrp Lite to do a [translation](http://en.wikipedia.org/wiki/Gettext#Translating) using a tool such as [Poedit](http://poedit.net).
