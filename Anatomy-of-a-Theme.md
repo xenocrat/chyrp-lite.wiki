@@ -5,7 +5,7 @@ Chyrp Lite allows you to extend your blog with powerful themes that can radicall
 These are the minimum required items for a Chyrp Lite theme:
 
 * _name of theme_
-    * `info.yaml`
+    * `info.php`
     * `screenshot.png`
 
     * content
@@ -64,7 +64,7 @@ The "layouts" directory contains `default.twig` that provides the container for 
 
 ## Metadata
 
-##### `info.yaml`
+##### `info.php`
 
 This file contains attribution and version information that Chyrp Lite will display in the administration console.
 
