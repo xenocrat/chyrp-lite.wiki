@@ -2,7 +2,7 @@ Themes, feathers, and modules must have an accompanying "info.php" file to provi
 
 Chyrp Lite will `include` the _info.php_ file will be when extensions are scanned and initialized. _info.php_ __must__ `return` an array containing the extension metadata. Extensions with _info.php_ files returning empty arrays or any other object type will be passed over by Chyrp Lite.
 
-At the discretion of the extension author, strings can be localised using the `__()` function. Chyrp Lite will attempt to load an appropriate translator from the extension's "locale" folder prior to scanning.
+At the discretion of the extension author, metadata strings can be localised using the `__()` function. Chyrp Lite will attempt to load an appropriate translator from the extension's "locale" folder prior to scanning.
 
 ## Modules
 
