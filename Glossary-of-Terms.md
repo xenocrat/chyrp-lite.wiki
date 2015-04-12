@@ -1,0 +1,78 @@
+### Administration Console
+
+A special area of your Chyrp Lite website only accessible by certain groups of privileged users. The admin console can be reached at the url _/admin/_ or via a navigation link in your chosen blog theme. The admin console allows you to change the configuration of your blog, manage posts, install extensions, and change your blog theme.
+
+### Apache
+
+A very popular and widely available flavour of web server software. [Apache](http://httpd.apache.org/) is usually deployed on a Linux OS.
+
+### Controller
+
+Handler for the URL. The two “default” controllers are Main ("/") and Admin ("/admin").
+
+### Extensions
+
+Add features that change the presentation or behaviour of your blog. There are four types of extension: Feathers, Modules, Themes, and translations.
+
+### Feather
+
+An extension that enables Chyrp Lite to support different types of content in blog posts. A feather can make it easier for you to add a certain content type to your blog posts and make it possible for your theme to render the posts in a way tailored to the content.
+
+### Group
+
+Registered users of your blog can be categorised into different groups, with corresponding permissions.
+
+### Linux
+
+A Unix-like computer operating system. [Linux](http://www.linux.org/) is commonly used as a platform for hosting web server software.
+
+### Module
+
+A package that extends the functionality of your Chyrp Lite install.
+
+### MySQL
+
+A database format. [MySQL](http://www.mysql.com) is one of three database formats supported by Chyrp Lite.
+
+### Page
+
+A static page added to your blog. Pages are similar to textual blog posts, but they are kept separate from posts. Pages can be organised in a hierarchy – each page can have a "parent" page and multiple "children".
+
+### Permissions
+
+Things a group of users can do, such as adding or editing posts, adding drafts, etc.
+
+### PHP
+
+A widely used server-side scripting language. Chyrp Lite is written in [PHP](http://www.php.net).
+
+### Post
+
+An entry in your weblog. Each blog post is a discrete piece of content and can be viewed as part of the blog index or in isolation. Posts can include various media such as text, images, audio etc.
+
+### Routes
+
+The logic that analyses the URL requested by a visitor, and takes them to the page where it thinks they want to go. Interlinked with the Controller.
+
+### Theme
+
+An extension that can radically alter the presentation and behaviour of your blog. Themes use a purpose-built template engine named Twig.
+
+### Translation
+
+Chyrp Lite is fully internationalized, meaning you can modify it to display everything text in your local language by placing a translation file in the "includes/locale" folder of your Chyrp installation and setting your preferred language in the administration console.
+
+### Trigger
+
+A trigger is a function invoked by Chyrp Lite at a certain point in time. Triggers come in two flavours, calls and filters.
+
+### Twig
+
+Chyrp Lites’s template engine, used to build themes. Read the [Twig Reference](https://chyrphelp.tenderapp.com/kb/extend/twig-reference) to learn all about Twig.
+
+### Web server
+A computer connected to the internet that serves web pages to visitors on request, using [HTTP](http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol). The term "web server" can refer to the computer hardware or to the software that is responsible for serving the web pages.
+
+### XML-RPC
+
+[XML-RPC](http://xmlrpc.scripting.com/default.html) allows you to do many blogging tasks remotely without having to visit your blog's website.
