@@ -28,7 +28,7 @@ All of these functions are optional.
 ---
 
 ##### `public static function __uninstall($confirm = false)`
-`__uninstall()` is called when the Module is disabled. There is one possible argument, and that’s if your Module has a _confirm_ [YAML setting](https://chyrphelp.tenderapp.com/kb/extend/anatomy-of-infoyaml-files); the argument will be a boolean of whether or not the user confirmed the dialogue.
+`__uninstall()` is called when the Module is disabled. There is one possible argument, and that’s if your Module has a _confirm_ [metadata item](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-info.php-Files#modules); the argument will be a boolean of whether or not the user confirmed the dialogue.
 
 In typical usage, `__uninstall()` drops any database tables (unless `$confirm` is `true`, but that’s up to you), removes configuration settings, and removes group permissions that the Module added.
 
