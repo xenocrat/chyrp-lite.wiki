@@ -26,6 +26,10 @@ An extension that enables Chyrp Lite to support different types of content in bl
 
 Registered users of your blog can be categorised into different groups, with corresponding permissions.
 
+### JSON
+
+A human-readable data serialization [format](http://www.json.org/) used by Chyrp Lite to store your blog's configuration.
+
 ### Linux
 
 A Unix-like computer operating system. [Linux](http://www.linux.org/) is commonly used as a platform for hosting web server software.
@@ -33,6 +37,10 @@ A Unix-like computer operating system. [Linux](http://www.linux.org/) is commonl
 ### Localization
 
 Chyrp Lite is fully internationalized, meaning you can modify it to display everything text in your local language by placing a translation file in the "includes/locale" folder of your Chyrp installation and setting your preferred language in the administration console.
+
+### Markdown
+
+A markup language designed to be easily readable as plain text.
 
 ### Module
 
@@ -62,6 +70,10 @@ An entry in your weblog. Each blog post is a discrete piece of content and can b
 
 The logic that analyses the URL requested by a visitor, and takes them to the page where it thinks they want to go. Interlinked with the Controller.
 
+### Textile
+
+A markup language originally developed for the [Textpattern](http://textpattern.com/) content management system.
+
 ### Theme
 
 An extension that can radically alter the presentation and behaviour of your blog. Themes use a purpose-built template engine named Twig.
@@ -84,3 +96,7 @@ A computer connected to the internet that serves web pages to visitors on reques
 ### XML-RPC
 
 [XML-RPC](http://xmlrpc.scripting.com/default.html) allows you to do many blogging tasks remotely without having to visit your blog's website.
+
+### YAML
+
+A human-readable data serialization [format](http://yaml.org/) used by Chyrp Lite for import and export of your blog content.
