@@ -16,7 +16,7 @@ Feathers enable Chyrp Lite to render different types of content in blog posts. M
 ---
 
 ##### `__uninstall($confirm = false)`
-`uninstall()` is called when the Feather is disabled. There is one possible argument, and that’s if your Feather has a _confirm_ [YAML setting](https://chyrphelp.tenderapp.com/kb/extend/anatomy-of-infoyaml-files); the argument will be a boolean of whether or not the user confirmed the dialogue.
+`uninstall()` is called when the Feather is disabled. There is one possible argument, and that’s if your Feather has a _confirm_ [metadata item](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-info.php-Files#feathers); the argument will be a boolean of whether or not the user confirmed the dialogue.
 
 ---
 
