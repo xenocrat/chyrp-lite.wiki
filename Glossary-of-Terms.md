@@ -12,7 +12,7 @@ Handler for the URL. The two “default” controllers are Main ("/") and Admin 
 
 ### Extensions
 
-Add features that change the presentation or behaviour of your blog. There are four types of extension: Feathers, Modules, Themes, and translations.
+Add features that change the presentation or behaviour of your blog. There are four types of extension: Feathers, Modules, Themes, and localization.
 
 ### Feather
 
@@ -25,6 +25,10 @@ Registered users of your blog can be categorised into different groups, with cor
 ### Linux
 
 A Unix-like computer operating system. [Linux](http://www.linux.org/) is commonly used as a platform for hosting web server software.
+
+### Localization
+
+Chyrp Lite is fully internationalized, meaning you can modify it to display everything text in your local language by placing a translation file in the "includes/locale" folder of your Chyrp installation and setting your preferred language in the administration console.
 
 ### Module
 
@@ -60,7 +64,7 @@ An extension that can radically alter the presentation and behaviour of your blo
 
 ### Translation
 
-Chyrp Lite is fully internationalized, meaning you can modify it to display everything text in your local language by placing a translation file in the "includes/locale" folder of your Chyrp installation and setting your preferred language in the administration console.
+See [localization](#localization).
 
 ### Trigger
 
