@@ -1,6 +1,6 @@
 Themes, feathers, and modules must have an accompanying "info.php" file to provide metadata about the extension. The file is used to store attribution, version, and other information that is presented to blog administrators.
 
-Chyrp Lite will `include` the _info.php_ file will be when extensions are scanned and initialized. _info.php_ __must__ `return` an array containing the extension metadata. Extensions with _info.php_ files returning empty arrays or any other object type will be passed over by Chyrp Lite.
+Chyrp Lite will `include` the _info.php_ file will when extensions are scanned and initialized. The file __must__ `return` an array containing the extension metadata. Extensions with _info.php_ files returning empty arrays or any other object type will be passed over by Chyrp Lite.
 
 At the discretion of the extension author, metadata strings can be localised using the `__()` function. Chyrp Lite will attempt to load an appropriate translator from the extension's "locale" folder prior to scanning.
 
@@ -20,12 +20,13 @@ At the discretion of the extension author, metadata strings can be localised usi
         "notifications" => array(
                            __("This message is shown when they enable my module.", "my_module"),
                            __("So is this.", "my_module")),
-        "confirm"		=> __("Do you want to delete all the whatnot that My Module created?", "my_module")
+        "confirm"		=> __("Do you want to delete all the whatnot that My Module created?", "my_module"),
+        "uploader"      => true
     );
 
-An example _info.php_ file for modules can be seen above. `notifications`, `conflicts`, and `confirm` are all optional.
+An example _info.php_ file for modules can be seen above. `notifications`, `conflicts`, `confirm`, and `uploader` are all optional.
 
-`conflicts` is an array of modules (based on their directory name) that this module conflicts with. The user will be warned on the Extend page about conflicts a module has with any enabled modules.
+`conflicts` is an array of modules (based on their directory name) that this module conflicts with. The user will be warned on the Extend page about conflicts a module has with any enabled modules. `uploader` tells Chyrp Lite this module offers some kind of file upload facility.
 
 ## Feathers
 
@@ -41,10 +42,11 @@ An example _info.php_ file for modules can be seen above. `notifications`, `conf
         "notifications" => array(
                            __("This message is shown when they enable my feather.", "my_feather"),
                            __("So is this.", "my_feather")),
-        "confirm"		=> __("Do you want to delete all the whatnot the Snufflupugus feather created?", "my_feather")
+        "confirm"		=> __("Do you want to delete all the whatnot the Snufflupugus feather created?", "my_feather"),
+        "uploader"      => true
     );
 
-An example _info.php_ file for feathers can be seen above. `notifications` and `confirm` are optional.
+An example _info.php_ file for feathers can be seen above. `notifications`, `confirm`, and `uploader` are optional. `uploader` tells Chyrp Lite this feather offers some kind of file upload facility.
 
 ## Themes
 
