@@ -23,7 +23,9 @@ At the discretion of the extension author, metadata strings can be localised usi
         "confirm"		=> __("Do you want to delete all the whatnot that My Module created?", "my_module")
     );
 
-An example _info.php_ file for modules can be seen above. `notifications`, `conflicts`, and `confirm` are all optional. `conflicts` is an array of modules (based on their directory name) that this module conflicts with. The user will be warned on the Extend page about conflicts a module has with any enabled modules.
+An example _info.php_ file for modules can be seen above. `notifications`, `conflicts`, and `confirm` are all optional.
+
+`conflicts` is an array of modules (based on their directory name) that this module conflicts with. The user will be warned on the Extend page about conflicts a module has with any enabled modules.
 
 ## Feathers
 
@@ -56,3 +58,5 @@ An example _info.php_ file for feathers can be seen above. `notifications` and `
             "name"    	=> "Anonymous Coward",
             "url"     	=> "http://myhomepage.com/")
     );
+
+An example _info.php_ file for feathers can be seen above.
