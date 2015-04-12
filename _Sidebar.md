@@ -1,7 +1,7 @@
 ## Introduction
-* [An introduction to Chyrp Lite](https://github.com/xenocrat/chyrp-lite/wiki)
-* [Requirements and Procedures](https://github.com/xenocrat/chyrp-lite/wiki/Requirements-and-Procedures)
-* [A Brief History of Chyrp Lite](https://github.com/xenocrat/chyrp-lite/wiki/A-Brief-History-of-Chyrp-Lite)
+* [Introduction to Chyrp Lite](https://github.com/xenocrat/chyrp-lite/wiki)
+* [Requirements / Procedures](https://github.com/xenocrat/chyrp-lite/wiki/Requirements-and-Procedures)
+* [A Brief History](https://github.com/xenocrat/chyrp-lite/wiki/A-Brief-History-of-Chyrp-Lite)
 
 ## Getting Started:
 * [Quick Start Guide](https://github.com/xenocrat/chyrp-lite/wiki/Quick-Start-Guide)
