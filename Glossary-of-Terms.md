@@ -4,7 +4,11 @@ A special area of your Chyrp Lite website only accessible by certain groups of p
 
 ### Apache
 
-A very popular and widely available flavour of web server software. [Apache](http://httpd.apache.org/) is usually deployed on a Linux OS.
+A very popular and widely available flavour of web server software. [Apache](http://httpd.apache.org/) is usually deployed on a [Linux OS](#linux).
+
+### AJAX
+
+The name for [several techniques](http://en.wikipedia.org/wiki/Ajax_(programming)) that when combined enable Chyrp Lite to provide features such as inline post editing and infinite scrolling.
 
 ### Controller
 
@@ -12,7 +16,7 @@ Handler for the URL. The two “default” controllers are Main ("/") and Admin 
 
 ### Extensions
 
-Add features that change the presentation or behaviour of your blog. There are four types of extension: Feathers, Modules, Themes, and localization.
+Add features that change the presentation or behaviour of your blog. There are four types of extension: [Feathers](#feather), [Modules](#module), [Themes](#theme), and [localization](#localization).
 
 ### Feather
 
@@ -36,7 +40,7 @@ A package that extends the functionality of your Chyrp Lite install.
 
 ### MySQL
 
-A database format. [MySQL](http://www.mysql.com) is one of three database formats supported by Chyrp Lite.
+A database format. [MySQL](http://www.mysql.com) is one of three database formats [supported](https://github.com/xenocrat/chyrp-lite/wiki/Requirements-and-Procedures#requirements) by Chyrp Lite.
 
 ### Page
 
