@@ -14,7 +14,7 @@
 * [Tour of a Theme](https://github.com/xenocrat/chyrp-lite/wiki/Tour-of-a-theme)
 
 ## Developer Resources:
-* [Anatomy of info.yaml Files](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-info.yaml-Files)
+* [Anatomy of info.php Files](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-info.php-Files)
 * [Anatomy of a Feather](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-a-Feather)
 * [Anatomy of a Module](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-a-Module)
 * [Anatomy of a Theme](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-a-Theme)
