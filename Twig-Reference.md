@@ -93,7 +93,7 @@ Name | Description
 `strip` | Trim leading and trailing whitespace.
 `lstrip` | Trim leading whitespace.
 `rstrip` | Trim trailing whitespace.
-`translate` | Translate the string using either the “theme” domain or the “chyrp” domain if in Admin.
+`translate` | Translate the string using either the “theme” domain or the “admin” domain if in Admin.
 `translate_plural` | Translate the (singular) string, or the plural string if the number passed is not 1.
 `normalize` | Convert all excessive whitespace (including linebreaks) into a single space.
 `truncate` | Truncate a string, providing ellipsis, if it is longer than the passed length. Keeps words in tact by default, but with a second boolean parameter will be strict.
@@ -119,6 +119,7 @@ Name | Description
 `selected` | If the first argument is the same as the value, output `class="selected"`, or `selected` if the second argument is `true`.
 `option_selected` | Same as `selected`, but outputs `selected="selected"`.
 `checked` | Same as selected, but outputs `checked="checked"`.
+`gravatar` | Retrieve an avatar image for the user, optionally with `<img>` tag.
 
 ## Operators
 
