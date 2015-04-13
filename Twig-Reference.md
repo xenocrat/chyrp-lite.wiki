@@ -119,7 +119,7 @@ Name | Description
 `selected` | If the first argument is the same as the value, output `class="selected"`, or `selected` if the second argument is `true`.
 `option_selected` | Same as `selected`, but outputs `selected="selected"`.
 `checked` | Same as selected, but outputs `checked="checked"`.
-`gravatar` | Retrieve an avatar image for the user, optionally with `<img>` tag.
+`gravatar` | Retrieve an avatar image for the user, optionally within an `<img>` tag.
 
 ## Operators
 
