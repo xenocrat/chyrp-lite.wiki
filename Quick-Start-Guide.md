@@ -59,7 +59,7 @@ You'll be taken back to the blog's index, but now things look a bit different. S
 
 The admin account is the first registered user of your blog, and has full access to make changes to the blog's content and settings. You can create additional user accounts later if you wish, and you can allow or disallow the option for visitors to register as well.
 
-### The Admin Console
+### The Administration Console
 
 Let's go to the admin console and take a look around. On the index page, you should see a hyperlink that appears only to admin users: __Admin__; click on this link to be taken to the admin console. The admin console is where you configure every aspect of your blog, and on arrival you'll be taken to the __Write__ page where you can write a new blog post.
 
