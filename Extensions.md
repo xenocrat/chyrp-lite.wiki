@@ -10,7 +10,7 @@ Feathers add new post types to Chyrp Lite. Post types determine what kind of med
 2. Upload the feather to the `feathers/` folder.
 3. Open your web browser and navigate to your Chyrp Lite administration console.
 4. Click on the *Extend* tab, and then the *Feathers* sub tab.
-5. Drag it from the Disabled pane to the Enabled pane.
+5. Find the Feather you wish to install and click the *Enable* button.
 
 You can now use the feather by navigating to the Write tab and choosing the feather you uploaded.
 
@@ -20,7 +20,8 @@ Installing modules is quick, easy, and painless with Chyrp Lite. They add extra 
 1. Download and unzip the module.
 2. Upload the module to the `modules/` folder.
 3. Open your web browser and navigate to your Chyrp Lite administration console.
-4. Click on the *Extend* tab and drag it from the Disabled pane to the Enabled pane.
+4. Click on the *Extend* tab.
+5. Find the Module you wish to install and click the *Enable* button.
 
 The module is now installed and is ready for action. Keep in mind that some modules may conflict with each other if they do similar tasks. Any conflicts with enabled modules will be indicated on the Modules page of the admin panel.
 
@@ -30,8 +31,8 @@ Chyrp Lite makes applying themes to your blog easy. With a single click you can 
 1. Download and unzip the theme.
 2. Upload the theme to the `themes/` folder. Make sure that it is contained in its own folder.
 3. Open your web browser and navigate to your Chyrp Lite administration console.
-4. Click on the __Extend__ tab, and then the __Themes__ sub tab.
-5. Click on the screenshot of the theme you just uploaded to apply it to your blog.
+4. Click on the *Extend* tab, and then the *Themes* sub tab.
+5. Find the theme you wish to select and click on the *Select* button.
 
 ### Localization
 Chyrp Lite is multilingual! If your first language isn't English, you can apply a new localization to Chyrp to make it speak your language.
