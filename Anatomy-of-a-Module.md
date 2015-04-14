@@ -1,4 +1,4 @@
-Modules are the most powerful and general-purpose of the three types of [extensions](https://github.com/xenocrat/chyrp-lite/wiki/Extensions). Modules are structurally very simple – they’re just a class named after the directory that contains the module components, camelized (a directory named "foo\_bar" or "foo-bar" would yield the class name "FooBar"), with functions corresponding to __Trigger__ calls and __filters__.
+Modules are the most powerful and general-purpose of the four types of [extensions](https://github.com/xenocrat/chyrp-lite/wiki/Extensions). Modules are structurally very simple – they’re just a class named after the directory that contains the module components, camelized (a directory named "foo\_bar" or "foo-bar" would yield the class name "FooBar"), with functions corresponding to __Trigger__ calls and __filters__.
 
     class CamelizedFolderName extends Modules {
         # Camelization accepts hyphens and underscores: foo-bar and foo_bar
