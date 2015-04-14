@@ -1,4 +1,4 @@
-Themes, feathers, and modules must have an accompanying `info.php` file in the extension's folder to provide metadata about the extension. The file is used to store attribution, version, and other information that is presented to blog administrators. Chyrp Lite will `include info.php` files when scanning and initializing extensions.
+Themes, feathers, and modules must have an accompanying `info.php` file present in the extension's folder to provide metadata about the extension. The file is used to store attribution, version, and other information that is presented to blog administrators. Chyrp Lite will `include info.php` files when scanning and initializing extensions.
 
 The return value is an array containing the extension metadata; returning empty arrays or any other object type will cause the extension to be passed over.
 
