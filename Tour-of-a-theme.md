@@ -1,4 +1,4 @@
-This article will take a tour of a Chyrp theme, to help you understand the things you'll need to know before developing a theme of your own or customising an existing theme. For this article, the theme we will be taking a tour of is _Blossom_, the default theme for Chyrp Lite, however many of the elements we will encounter are common to all Chyrp themes.
+This article will take a tour of a Chyrp theme, to help you understand the things you'll need to know before developing a theme of your own or customising an existing theme. For this article, the theme we will be taking a tour of is [_Blossom_](https://github.com/xenocrat/chyrp-lite/wiki/Theme-Gallery#blossom), the default theme for Chyrp Lite, however many of the elements we will encounter are common to all Chyrp themes.
 
 ## Twigs
 
