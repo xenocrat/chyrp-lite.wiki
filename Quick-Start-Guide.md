@@ -53,7 +53,7 @@ If all goes well, you have a blog! Next we'll visit your site and log in to the 
 
 ## Using Your Blog
 
-Click the button __Take me to my site!__ and your blog's index will load in the web browser. It's looking a little sparse right now. The default theme, _Blossom_ , provides a sidebar on the page with an __Admin__ option if the installer has been able to successfully log you in.
+Click the button __Take me to my site!__ and your blog's index will load in the web browser. It's looking a little sparse right now. The default theme, [_Blossom_](https://github.com/xenocrat/chyrp-lite/wiki/Theme-Gallery#blossom) , provides a sidebar on the page with an __Admin__ option if the installer has been able to successfully log you in.
 
 The admin account is the first registered user of your blog, and has full access to make changes to the blog's content and settings. You can create additional user accounts later if you wish, and you can allow or disallow the option for visitors to register as well.
 
