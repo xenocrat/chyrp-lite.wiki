@@ -33,7 +33,7 @@ The process of creating a new database is different depending on your administra
 
 ### Install Chyrp Lite
 
-Open your favourite web browser and visit  `http://www.yourdomain.com/chyrp/`. You'll be greeted with Chyrp Lite's super simple installer.
+Open your favourite web browser and visit `http://www.yourdomain.com/chyrp/` to get started. You'll be greeted with Chyrp Lite's super simple installer:
 
 [![Chyrp Lite's super simple installer](images/install_lo-res.png)](images/install_hi-res.png)
 
@@ -83,7 +83,7 @@ Well done, you've extended Chyrp Lite! That was easy, wasn't it? The Tagginator 
 
 If you switch to the __Feathers__ tab you'll see a similar interface to the one we just used. Feathers enable Chyrp Lite to support different types of content in blog posts. If you enable some of these Feathers and return to the __Write__ page, you'll notice a tab has been added for each type of blog post made possible by your newly activated Feathers.
 
-Some modules when enabled will add new pages to the admin console or add new permissions that you can enable or disable for your user groups.
+Some modules when enabled will add new pages to the admin console or add new permissions that you can configure for each of your user groups.
 
 ### Explore
 
