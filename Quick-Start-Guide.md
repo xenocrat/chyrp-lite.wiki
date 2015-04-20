@@ -35,7 +35,7 @@ The process of creating a new database is different depending on your administra
 
 Open your favourite web browser and visit  `http://www.yourdomain.com/chyrp/`. You'll be greeted with Chyrp Lite's super simple installer.
 
-[![Chyrp Lite's super simple installer](../images/install_lo-res.png)](../images/install_hi-res.png)
+[![Chyrp Lite's super simple installer](images/install_lo-res.png)](images/install_hi-res.png)
 
 If Chyrp Lite discovers any problems that will prevent installation, error messages will be displayed at the top of this page. For each problem, Chyrp Lite will usually suggest a remedy; perform the actions and then reload this web page in your browser until Chyrp Lite has no more complaints.
 
