@@ -1,7 +1,7 @@
 ## Requirements
 These are the earliest versions of the services with which Chyrp Lite has been tested:
 
-* PHP 5 >= 5.3.2
+* PHP 5.3.2+
 * MySQL:
   - MySQL 4.1+
 * SQLite:
@@ -22,9 +22,9 @@ That's it! Chyrp Lite will be up and running and ready for you to use.
 Chyrp Lite will tell you when a new version is available. You can update in eight steps:
 
 1. Download the latest version of Chyrp Lite.
-2. Copy your config file from `/includes/config.yaml.php` to somewhere safe.
+2. Copy your config file from `/includes/config.json.php` to somewhere safe.
 3. Disable any thrid-party Modules/Feathers that are installed.
-4. Overwrite your current Chyrp installation files with the new ones, making sure to retain your __uploads__ folder.
+4. Overwrite your current Chyrp installation files with the new ones, making sure to retain your `uploads` folder.
 5. Restore your config file to `/includes/`.
 6. Run the upgrade process by navigating to __upgrade.php__.
 7. Re-enable your Modules/Feathers.
