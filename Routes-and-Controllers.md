@@ -29,9 +29,9 @@ Once a solution returns `true` the route will stop trying alternatives. It is th
 
 ## Custom Routes
 
-Custom routes are just ways of mapping a certain URL (relative to your install) to a particular action, so when visitors view that URL it is interpreted as whatever you set it to. Custom routes are defined in the file `config.json.php` which can be found in the `includes` folder of your Chyrp Lite installation. Modules can also define custom routes, in order to add special features and different viewing modes to your blog.
+Custom routes are just ways of mapping a certain URL (relative to your install) to a particular action, so when visitors view that URL it is interpreted as whatever you set it to. Custom routes are defined in the file `config.json.php` which can be found in the `includes` folder of your Chyrp Lite installation.
 
-### Adding Custom Routes Manually
+#### Adding Custom Routes Manually
 
 To define a custom route manually, open the file `config.json.php` in a text editor and add your routes to the "routes" array in the file. For example, this would map `http://yourdomain.com/blog` to the blog index:
 
@@ -46,9 +46,9 @@ This additional line would map `http://yourdomain.com/stuff` to a page showing p
         "stuff": "tag;name=foo"
     },
 
-### Adding Custom Routes Programatically
+#### Adding Custom Routes Programatically
 
-Modules can add routes programatically. This is best done in the module's `__install()` function using the following method:
+Modules can define custom routes, in order to add special features and different viewing modes to your blog. This is best done in the [`__install()`](Anatomy-of-a-Module#public-static-function-__install) function using the following method:
 
     Route::current()->add("blog", "index");
 
@@ -59,11 +59,13 @@ Modules that add routes should also implement a `parse_urls($urls)` function hel
         return $urls;
     }
 
+Your module can also respond to an action using a [trigger](Introduction-to-Triggers) function. As part of the routing process, the route will search for corresponding trigger functions, and your module will be able to respond if it has a function named after the corresponding action. For example, the Likes module uses a `route_like()` trigger function to respond when a visitor clicks on a "Like!" link with the URL `/?action=like`. This method should be used only for actions that do not display content, because it does not allow for clean to dirty URL translation.
+
 ## Targeting Actions
 
 When you browse your blog, route actions will appear in your web browser's address bar as part of the URL path. Your blog themes and modules can inspect the action and respond differently to different actions.
 
-### Actions in Twig
+#### Actions in Twig
 
 The following statement will evaluate to `true` only if the current page is the blog index:
 
@@ -73,7 +75,7 @@ You can also use Twig statements to insert the correct URL for a particular acti
 
     {% url "archive" %}
 
-### Actions in PHP
+#### Actions in PHP
 
 The following statement will evaluate to `true` only if the current page is the blog index:
 
