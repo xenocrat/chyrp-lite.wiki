@@ -35,7 +35,7 @@ The process of creating a new database is different depending on your administra
 
 Open your favourite desktop or mobile web browser and visit `http://www.yourdomain.com/chyrp/` to get started. You'll be greeted with Chyrp Lite's super simple installer:
 
-[![Chyrp Lite's super simple installer](images/install_lo-res.png)](images/install_hi-res.png)
+[![A screenshot of Chyrp Lite's super simple installer](images/install_lo-res.png)](images/install_hi-res.png)
 
 If Chyrp Lite discovers any problems that will prevent installation, error messages will be displayed at the top of this page. For each problem, Chyrp Lite will usually suggest a remedy; perform the actions and then reload this web page in your browser until Chyrp Lite has no more complaints.
 
@@ -63,7 +63,7 @@ Let's go to the admin console and take a look around. On the index page, you sho
 
 ### Write
 
-[![Chyrp Lite's Write page](images/write_desktop_lo-res.jpg)](images/write_desktop_hi-res.jpg)
+[![A screenshot of the Write page](images/write_desktop_lo-res.jpg)](images/write_desktop_hi-res.jpg)
 
 Since we're on the __Write__ page, let's write a blog post.
 
@@ -74,6 +74,8 @@ Since we're on the __Write__ page, let's write a blog post.
 ### Extend
 
 Let's return to the admin console and add some features to your blog. Visit the __Extend__ page of the admin console. Chyrp Lite can easily be enhanced with [four kinds](https://github.com/xenocrat/chyrp-lite/wiki/Extensions) of powerful extension: themes, Modules, Feathers, and translations. A bunch of Modules and Feathers are included with Chyrp Lite by default, and we'll enable two of these modules now.
+
+[![A screenshot of the Modules page](images/modules_desktop_lo-res.jpg)](images/modules_desktop_hi-res.jpg)
 
 On the __Extend__ page, ensure you are viewing the __Modules__ tab. The page is divided into two areas: on the left is a list of the active modules and on the right is a list of modules that are installed but not active. We will activate the Tagginator and the Cacher modules.
 
