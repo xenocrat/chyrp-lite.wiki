@@ -1,4 +1,4 @@
-Feathers enable Chyrp Lite to render different types of content in blog posts. Much like [Modules](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-a-Module), Feathers are simply a class that extends the `Feathers` class. Feathers also implement the `Feather` interface, to ensure that all Feathers provide the correct structure.
+Feathers enable Chyrp Lite to render different types of content in blog posts. Much like [Modules](Anatomy-of-a-Module), Feathers are simply a class that extends the `Feathers` class. Feathers also implement the `Feather` interface, to ensure that all Feathers provide the correct structure.
 
 ## Feather Functions
 `__init(),` `__install()`, and `__uninstall()` are optional, but the rest are required.
@@ -16,7 +16,7 @@ Feathers enable Chyrp Lite to render different types of content in blog posts. M
 ---
 
 ##### `__uninstall($confirm = false)`
-`uninstall()` is called when the Feather is disabled. There is one possible argument, and that’s if your Feather has a _confirm_ [metadata item](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-info.php-Files#feathers); the argument will be a boolean of whether or not the user confirmed the dialogue.
+`uninstall()` is called when the Feather is disabled. There is one possible argument, and that’s if your Feather has a _confirm_ [metadata item](Anatomy-of-info.php-Files#feathers); the argument will be a boolean of whether or not the user confirmed the dialogue.
 
 ---
 
