@@ -53,7 +53,7 @@ If all goes well, you have a blog! Next we'll visit your site and log in to the 
 
 ## Using Your Blog
 
-Click the button __Take me to my site!__ and your blog's index will load in the web browser. It's looking a little sparse right now. The default theme, [_Blossom_](https://github.com/xenocrat/chyrp-lite/wiki/Theme-Gallery#blossom) , provides a sidebar on the page with an __Admin__ option if the installer has been able to successfully log you in.
+Click the button __Take me to my site!__ and your blog's index will load in the web browser. It's looking a little sparse right now. The default theme, [_Blossom_](Theme-Gallery#blossom) , provides a sidebar on the page with an __Admin__ option if the installer has been able to successfully log you in.
 
 The admin account is the first registered user of your blog, and has full access to make changes to the blog's content and settings. You can create additional user accounts later if you wish, and you can allow or disallow the option for visitors to register as well.
 
@@ -73,7 +73,7 @@ Since we're on the __Write__ page, let's write a blog post.
 
 ### Extend
 
-Let's return to the admin console and add some features to your blog. Visit the __Extend__ page of the admin console. Chyrp Lite can easily be enhanced with [four kinds](https://github.com/xenocrat/chyrp-lite/wiki/Extensions) of powerful extension: themes, Modules, Feathers, and translations. A bunch of Modules and Feathers are included with Chyrp Lite by default, and we'll enable two of these modules now.
+Let's return to the admin console and add some features to your blog. Visit the __Extend__ page of the admin console. Chyrp Lite can easily be enhanced with [four kinds](Extensions) of powerful extension: themes, Modules, Feathers, and translations. A bunch of Modules and Feathers are included with Chyrp Lite by default, and we'll enable two of these modules now.
 
 [![A screenshot of the Modules page](images/modules_desktop_lo-res.jpg)](images/modules_desktop_hi-res.jpg)
 
@@ -91,4 +91,4 @@ Some modules when enabled will add new pages to the admin console or add new per
 
 ### Explore
 
-Here ends this article. There are several more sections of the admin console we haven't explored, and you should investigate them now to become familiar and confident working with Chyrp Lite and creating content for your blog.
+Start blogging and have fun! There are several more sections of the admin console we haven't explored, and you should investigate them now to become familiar and confident working with Chyrp Lite and creating content for your blog.
