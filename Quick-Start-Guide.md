@@ -33,7 +33,7 @@ The process of creating a new database is different depending on your administra
 
 ### Install Chyrp Lite
 
-Open your favourite web browser and visit `http://www.yourdomain.com/chyrp/` to get started. You'll be greeted with Chyrp Lite's super simple installer:
+Open your favourite desktop or mobile web browser and visit `http://www.yourdomain.com/chyrp/` to get started. You'll be greeted with Chyrp Lite's super simple installer:
 
 [![Chyrp Lite's super simple installer](images/install_lo-res.png)](images/install_hi-res.png)
 
@@ -62,6 +62,8 @@ The admin account is the first registered user of your blog, and has full access
 Let's go to the admin console and take a look around. On the index page, you should see a hyperlink that appears only to admin users: __Admin__; click on this link to be taken to the admin console. The admin console is where you configure every aspect of your blog, and on arrival you'll be taken to the __Write__ page where you can write a new blog post.
 
 ### Write
+
+[![Chyrp Lite's Write page](images/write_desktop_lo-res.jpg)](images/write_desktop_hi-res.jpg)
 
 Since we're on the __Write__ page, let's write a blog post.
 
