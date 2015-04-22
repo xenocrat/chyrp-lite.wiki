@@ -46,7 +46,7 @@ Here’s a an example of the syntax used by Twig for performing various function
 To simply output the value of a variable using Twig, prefix it with a `$` dollar sign, for example `$foo`. Use a `.` (period) to access attributes of that variable or call a function of that name, for example `$foo.bar`. Be careful when using a variable at the end of a sentence where a period occurs. In that case, you may want to wrap the variable in filtering syntax, “such as in this `${ example }`.”
 
 ### Variable Origin
-Variables are passed as a context array upon loading the template file. A list of common context variables can be found in the article [Twig Variables](https://github.com/xenocrat/chyrp-lite/wiki/Twig-Variables).
+Variables are passed as a context array upon loading the template file. A list of common context variables can be found in the article [Twig Variables](Twig-Variables).
 
 ## Formatting Blocks
 
