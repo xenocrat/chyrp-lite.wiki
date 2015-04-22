@@ -29,22 +29,56 @@ Once a solution returns `true` the route will stop trying alternatives. It is th
 
 ## Custom Routes
 
-Custom routes are just ways of mapping a certain URL (relative to your install) to a particular action, so when visitors view that URL it is interpreted as whatever you set it to. Custom routes are defined in the file `config.yaml.php` which can be found in the "includes" folder of your Chyrp Lite installation. Modules can also define custom routes, in order to add special features and different viewing modes to your blog. To define custom routes, open the file `config.yaml.php` in a text editor and add your routes, one per line, beneath the word "routes:" in the file. For example:
+Custom routes are just ways of mapping a certain URL (relative to your install) to a particular action, so when visitors view that URL it is interpreted as whatever you set it to. Custom routes are defined in the file `config.json.php` which can be found in the `includes` folder of your Chyrp Lite installation. Modules can also define custom routes, in order to add special features and different viewing modes to your blog.
 
-      blog: index
+### Adding Custom Routes Manually
 
-This would map `http://yourdomain.com/blog` to the blog index.
+To define a custom route manually, open the file `config.json.php` in a text editor and add your routes to the "routes" array in the file. For example, this would map `http://yourdomain.com/blog` to the blog index:
 
-      stuff: tag;name=foo
+    "routes": {
+        "blog": "index"
+    },
 
-This would map `http://yourdomain.com/stuff` to a page showing posts tagged with “foo”.
+This additional line would map `http://yourdomain.com/stuff` to a page showing posts tagged with “foo”:
+
+    "routes": {
+        "blog": "index",
+        "stuff": "tag;name=foo"
+    },
+
+### Adding Custom Routes Programatically
+
+Modules can add routes programatically. This is best done in the module's `__install()` function using the following method:
+
+    Route::current()->add("blog", "index");
+
+Modules that add routes should also implement a `parse_urls($urls)` function help the controller translate clean to dirty URLs. See the Tags module for an example:
+
+    public function parse_urls($urls) {
+        $urls["|/tag/([^/]+)/|"] = "/?action=tag&name=$1";
+        return $urls;
+    }
 
 ## Targeting Actions
 
-When you browse your blog, route actions will appear in your web browser's address bar as part of the URL path. You can target actions in Twig statements. For example, the following statement will evaluate to `true` only if the current page is the blog index:
+When you browse your blog, route actions will appear in your web browser's address bar as part of the URL path. Your blog themes and modules can inspect the action and respond differently to different actions.
+
+### Actions in Twig
+
+The following statement will evaluate to `true` only if the current page is the blog index:
 
     {% if route.action == "index" %}
 
-You can also use Twig statements to insert the correct URL for a particular action into your blog pages. For example, the following statement will insert the URL for the blog archive page:
+You can also use Twig statements to insert the correct URL for a particular action into your blog pages:
 
     {% url "archive" %}
+
+### Actions in PHP
+
+The following statement will evaluate to `true` only if the current page is the blog index:
+
+    if ($route->action == "index")
+
+You can also request the correct URL for an action by supplying the action to the `url()` helper function:
+
+    url("archive");
