@@ -21,3 +21,4 @@
 * [Anatomy of a Module](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-a-Module)
 * [Anatomy of a Theme](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-a-Theme)
 * [Introduction to Triggers](https://github.com/xenocrat/chyrp-lite/wiki/Introduction-to-Triggers)
+* [Adding Ajax Functionality](https://github.com/xenocrat/chyrp-lite/wiki/Adding-Ajax-Functionality)
