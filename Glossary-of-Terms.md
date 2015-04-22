@@ -48,7 +48,7 @@ A package that extends the functionality of your Chyrp Lite install.
 
 ### MySQL
 
-A database format. [MySQL](http://www.mysql.com) is one of three database formats [supported](https://github.com/xenocrat/chyrp-lite/wiki/Requirements-and-Procedures#requirements) by Chyrp Lite.
+A database format. [MySQL](http://www.mysql.com) is one of three database formats [supported](Requirements-and-Procedures#requirements) by Chyrp Lite.
 
 ### Page
 
@@ -88,7 +88,7 @@ A trigger is a function invoked by Chyrp Lite at a certain point in time. Trigge
 
 ### Twig
 
-Chyrp Lites’s template engine, used to build themes. Read the [Twig Reference](https://chyrphelp.tenderapp.com/kb/extend/twig-reference) to learn all about Twig.
+Chyrp Lites’s template engine, used to build themes. Read the [Twig Reference](Twig-Reference) to learn all about Twig.
 
 ### Web server
 A computer connected to the internet that serves web pages to visitors on request, using [HTTP](http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol). The term "web server" can refer to the computer hardware or to the software that is responsible for serving the web pages.
