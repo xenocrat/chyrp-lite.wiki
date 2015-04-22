@@ -3,9 +3,9 @@
 Chyrp Lite is an ultra-lightweight blogging engine, written in PHP.
 
 ## What can Chyrp Lite do for me?
-With Chyrp Lite you can run your own blog on your own web server with minimal fuss. Chyrp Lite provides [three beautiful blog themes](https://github.com/xenocrat/chyrp-lite/wiki/Theme-Gallery) and a friendly administration environment, all fully navigable on desktop computers and mobile devices, thanks to the power of responsive HTML5. Semantic markup and comprehensive ARIA labelling ensure your blog will be accessible to visitors who use assistive technologies.
+With Chyrp Lite you can run your own blog on your own web server with minimal fuss. Chyrp Lite provides [three beautiful blog themes](Theme-Gallery) and a friendly administration environment, all fully navigable on desktop computers and mobile devices, thanks to the power of responsive HTML5. Semantic markup and comprehensive ARIA labelling ensure your blog will be accessible to visitors who use assistive technologies.
 
-Chyrp Lite is powered by a unique [Feathers](https://github.com/xenocrat/chyrp-lite/wiki/Glossary-of-Terms#feather) system that allows you to make your blog whatever you want it to be: you can have a traditional blog, a tumbleblog, or add oodles of customisation and build a fully-featured web publishing platform. With the addition of the bundled Homepage module you can use Chyrp Lite as the CMS for a static website, with blogging features on the side.
+Chyrp Lite is powered by a unique [Feathers](Glossary-of-Terms#feather) system that allows you to make your blog whatever you want it to be: you can have a traditional blog, a tumbleblog, or add oodles of customisation and build a fully-featured web publishing platform. With the addition of the bundled Homepage module you can use Chyrp Lite as the CMS for a static website, with blogging features on the side.
 
 Specifically, Chyrp Lite offers the following "out of the box" features:
 
@@ -43,4 +43,4 @@ Specifically, Chyrp Lite offers the following "out of the box" features:
 * Highlighter: syntax highlighting courtesy of [highlight.js](https://highlightjs.org/).
 
 ## How do I get Started?
-Make sure your server setup meets the minimum [requirements](https://github.com/xenocrat/chyrp-lite/wiki/Requirements-and-Procedures) and then read the [Quick Start Guide](https://github.com/xenocrat/chyrp-lite/wiki/Quick-Start-Guide).
+Make sure your server setup meets the minimum [requirements](Requirements-and-Procedures) and then read the [Quick Start Guide](Quick-Start-Guide).
