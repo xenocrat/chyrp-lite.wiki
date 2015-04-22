@@ -30,7 +30,7 @@ Custom routes are just ways of mapping a certain URL (relative to your install) 
 
 #### Adding Custom Routes Manually
 
-To define a custom route manually, open the file `config.json.php` in a text editor and add your routes to the "routes" array in the file. For example, this would map `http://yourdomain.com/blog` to the blog index:
+To define a custom route manually, open the file `config.json.php` in a text editor and add your routes to the "routes" object in the file. For example, this would map `http://yourdomain.com/blog` to the blog index:
 
     "routes": {
         "blog": "index"
@@ -45,7 +45,7 @@ This additional line would map `http://yourdomain.com/stuff` to a page showing p
 
 #### Adding Custom Routes Programatically
 
-Modules can define custom routes, in order to add special features and different viewing modes to your blog. This is best done in the [`__install()`](Anatomy-of-a-Module#public-static-function-__install) function. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php#L9) module for an example:
+Modules can define custom routes; this is best done in the [`__install()`](Anatomy-of-a-Module#public-static-function-__install) function. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php#L9) module for an example:
 
     Route::current()->add("tag/(name)/", "tag");
 
