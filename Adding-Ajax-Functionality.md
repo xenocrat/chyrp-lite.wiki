@@ -1,4 +1,4 @@
-Modules authors wishing to add Ajax functionality should target the following URL in their JavaScripts:
+Module authors wishing to add Ajax functionality should target the following URL in their JavaScripts:
 
     "<?php echo Config::current()->chyrp_url; ?>/includes/ajax.php"
 
@@ -12,7 +12,7 @@ The routing process is as follows:
 
 ## Responding to Ajax requests
 
-There are two slightly different methods for responding to Ajax requests, depending on whether or not you set a route action when the Ajax request was sent from your JavaScript.
+There are two slightly different methods for responding to Ajax requests, the second method available only if you set a route action when the Ajax request was sent from your JavaScript.
 
 #### Without a Route Action
 
