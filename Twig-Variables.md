@@ -1,6 +1,6 @@
-Twig exposes many variables that can be used in twig files. You can have Twig display these variables on your web pages, and you can also reference them in your Twig code. In addition to the variables listed below, [extensions](https://github.com/xenocrat/chyrp-lite/wiki/Extensions) may expose their own variables.
+Twig exposes many variables that can be used in twig files. You can have Twig display these variables on your web pages, and you can also reference them in your Twig code. In addition to the variables listed below, [extensions](Extensions) may expose their own variables.
 
-You can use Twig's [filter functions](https://github.com/xenocrat/chyrp-lite/wiki/Twig-Reference#default-filters) to explore, transform, and format these variables.
+You can use Twig's [filter functions](Twig-Reference#default-filters) to explore, transform, and format these variables.
 
 Variable | Description
 -------- | -----------
