@@ -8,12 +8,9 @@ _login_ | Log-in page for registered users
 _logout_ | Log-out the current user
 _register_ | User registration page
 _lost_password_ | Password recovery page
-_tags_ | Page containing a tag cloud
-_tag_ | List of posts tagged with...
 _search_ | Results page for searches
 _archive_ | The blog archive pages
 _feed_ | Redirects to the RSS feed
-_category_ | All posts in the category...
 
 ## How do routes work?
 
