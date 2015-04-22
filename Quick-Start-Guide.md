@@ -59,7 +59,7 @@ Click the button __Take me to my site!__ and your blog's index will load in the 
 2. Enter the admin username and password you set up on the install page.
 3. Click the __Log in__ button.
 
-You'll be taken back to the blog's index, but now things look a bit different: Some new features have appeared on the page. In the sidebar you'll now find an __Admin__ option.
+You'll be taken back to the blog's index, but now things look a bit different: some new features have appeared on the page. In the sidebar you'll now find an __Admin__ option.
 
 The admin account is the first registered user of your blog, and has full access to make changes to the blog's content and settings. You can create additional user accounts later if you wish, and you can allow or disallow the option for visitors to register as well.
 
