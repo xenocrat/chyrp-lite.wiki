@@ -26,6 +26,10 @@ An extension that enables Chyrp Lite to support different types of content in bl
 
 Registered users of your blog can be categorised into different groups, with corresponding permissions.
 
+### jQuery
+
+A widely-used JavaScript library that comes bundled with Chyrp Lite. [jQuery](http://jquery.com/) enables many powerful scripting features and ensures compatibility with a wide variety of web browsers. Chyrp Lite can function without jQuery, but it's much nicer with it!
+
 ### JSON
 
 A human-readable data serialization [format](http://www.json.org/) used by Chyrp Lite to store your blog's configuration.
