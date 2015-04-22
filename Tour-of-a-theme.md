@@ -1,4 +1,4 @@
-This article will take a tour of a Chyrp theme, to help you understand the things you'll need to know before developing a theme of your own or customising an existing theme. For this article, the theme we will be taking a tour of is [_Blossom_](https://github.com/xenocrat/chyrp-lite/wiki/Theme-Gallery#blossom), the default theme for Chyrp Lite, however many of the elements we will encounter are common to all Chyrp themes.
+This article will take a tour of a Chyrp theme, to help you understand the things you'll need to know before developing a theme of your own or customising an existing theme. For this article, the theme we will be taking a tour of is [_Blossom_](Theme-Gallery#blossom), the default theme for Chyrp Lite, however many of the elements we will encounter are common to all Chyrp themes.
 
 ## Twigs
 
@@ -61,7 +61,7 @@ Firstly `login.twig` declares it's here to extend _layouts/_`default.twig`. This
 
 Wow, that's a big form. It's scary but we're going to look at it closely and once we're done everything will make sense. Firstly, what is this thing? Let's say you are a logged-in user and you are viewing a blog post that you have the right to edit or delete. You'll see some buttons (added by `post.twig`) that offer you those options. If you click on the edit button, the blog post will disappear, and in it's place will appear this form occupying exactly the same place on the page where the blog post had been.
 
-The first new discovery here is something I haven't mentioned before now, a __[trigger](https://github.com/xenocrat/chyrp-lite/wiki/Introduction-to-Triggers)__. There's one near the top of  this twig:
+The first new discovery here is something I haven't mentioned before now, a __[trigger](Introduction-to-Triggers)__. There's one near the top of  this twig:
 
     ${ trigger.call("before_ajax_edit_post_fields", feather) }
 
@@ -137,4 +137,4 @@ While we're on the subject, it's also worth noting that Chyrp uses the [jQuery](
 
 ## Further Reading
 
-Here our tour ends. You haven't seen everything that's needed to build a Chyrp theme, but you've seen enough to figure out the rest on your own. If you want more technical detail about Chyrp themes, read the article [Anatomy of a Theme](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-a-Theme) and if you want to learn more about Twig read the [Twig Reference](https://github.com/xenocrat/chyrp-lite/wiki/Twig-Reference).
+Here our tour ends. You haven't seen everything that's needed to build a Chyrp theme, but you've seen enough to figure out the rest on your own. If you want more technical detail about Chyrp themes, read the article [Anatomy of a Theme](Anatomy-of-a-Theme) and if you want to learn more about Twig read the [Twig Reference](Twig-Reference).
