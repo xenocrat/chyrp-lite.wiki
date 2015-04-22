@@ -45,18 +45,22 @@ This additional line would map `http://yourdomain.com/stuff` to a page showing p
 
 #### Adding Custom Routes Programatically
 
-Modules can define custom routes, in order to add special features and different viewing modes to your blog. This is best done in the [`__install()`](Anatomy-of-a-Module#public-static-function-__install) function using the following method:
+Modules can define custom routes, in order to add special features and different viewing modes to your blog. This is best done in the [`__install()`](Anatomy-of-a-Module#public-static-function-__install) function. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php#L9) module for an example:
 
-    Route::current()->add("blog", "index");
+    Route::current()->add("tag/(name)/", "tag");
 
-Modules that add routes should also implement a `parse_urls($urls)` function help the controller translate clean to dirty URLs. See the Tags module for an example:
+As part of the routing process, the route will search for [trigger](Introduction-to-Triggers) functions that match the current controller and action. The Tags module implements a `main_tag()` trigger function to enable it to respond when the Main controller initiates this route.
+
+Modules that add routes should also implement a `parse_urls($urls)` function help the controller translate clean to dirty URLs. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php#L107) module for an example:
 
     public function parse_urls($urls) {
         $urls["|/tag/([^/]+)/|"] = "/?action=tag&name=$1";
         return $urls;
     }
 
-Your module can also respond to an action using a [trigger](Introduction-to-Triggers) function. As part of the routing process, the route will search for corresponding trigger functions, and your module will be able to respond if it has a function named after the corresponding action. For example, the Likes module uses a `route_like()` trigger function to respond when a visitor clicks on a "Like!" link with the URL `/?action=like`. This method should be used only for actions that do not display content, because it does not allow for clean to dirty URL translation.
+#### Responding to Actions Without a Custom Route
+
+Your module can also respond to an action using a [trigger](Introduction-to-Triggers) function even if it has not added a custom route. As part of the routing process, the route will search for matching trigger functions, and your module will be able to respond if it has a function named after the corresponding action. For example, the Likes module uses a `route_like()` trigger function to respond when a visitor clicks on a "Like!" link with the URL `/?action=like`. This method should be used only for actions that do not display content, because it does not allow for clean to dirty URL translation.
 
 ## Targeting Actions
 
