@@ -1,9 +1,10 @@
-Chyrp Lite modules that opt to use Ajax should target the URL `/includes/ajax.php` in their JavaScripts. This Ajax [route](Routes-and-Controllers) offers a standardised [trigger](Introduction-to-Triggers)-based framework for responding to Ajax requests.
+Modules that opt to use Ajax should target the URL `/includes/ajax.php` in their JavaScripts. This special [route](Routes-and-Controllers) offers a [trigger](Introduction-to-Triggers)-based framework for responding to Ajax requests.
 
 The routing process for Ajax requests is as follows:
-1. Offer request to core functions for processing.
+
+1. Offer request to core Ajax functions for processing.
 2. Call `ajax()` trigger functions in enabled modules.
-3. Call `ajax_action()` trigger functions in enabled modules.
+3. Call action trigger functions in enabled modules.
 
 ## Responding to Ajax requests
 
@@ -11,11 +12,14 @@ There are two slightly different methods for responding to Ajax requests, depend
 
 #### Without a Route Action
 
-Adding an `ajax()` trigger function to your Module will enable it to intercept all Ajax requests. This method should be used with caution; your trigger function may be passed Ajax requests intended for other modules. Throwing errors can impede the functionality of other modules by killing the routing process, therefore your trigger function should not send a `return` value or otherwise break the program flow when encountering an anomalous request.
+Adding an `ajax()` trigger function to your module will allow it to intercept all Ajax requests. This method should be used with caution; your trigger function may be passed requests intended for other modules.
 
-If your module needs to be able to throw errors in response to anomalous requests, you should create a trigger function to respond to your unique route action (see below).
+Throwing errors can impede the functionality of other modules by terminating the routing process, therefore your trigger function should remain silent when encountering an anomalous request. If your module needs to be able to throw errors in response to anomalous requests, you should create a trigger function to respond to your unique route action (see below).
 
 On success your trigger function should return the requested object and then call a `break` statement.
 
 #### With a Route Action
 
+By providing a unique route action when making your Ajax request, you can ensure exclusive access to the request for your module. Adding an `ajax_foobarbaz()` trigger function to your module will enable it to respond to requests sent with `$_POST['action'] == foobarbaz`.
+
+Your trigger function should return an appropriate response object to your JavaScript on either success or failure.
