@@ -1,10 +1,14 @@
-Modules that opt to use Ajax should target the URL `/includes/ajax.php` in their JavaScripts. This special [route](Routes-and-Controllers) offers a [trigger](Introduction-to-Triggers)-based framework for responding to Ajax requests.
+Modules authors wishing to add Ajax functionality should target the following URL in their JavaScripts:
 
-The routing process for Ajax requests is as follows:
+    "<?php echo Config::current()->chyrp_url; ?>/includes/ajax.php"
+
+This special [route](Routes-and-Controllers) offers a [trigger](Introduction-to-Triggers)-based framework for responding to Ajax requests.
+
+The routing process is as follows:
 
 1. Offer request to core Ajax functions for processing.
 2. Call `ajax()` trigger functions in enabled modules.
-3. Call action trigger functions in enabled modules.
+3. Call `$_POST['action']` trigger functions in enabled modules.
 
 ## Responding to Ajax requests
 
@@ -20,6 +24,6 @@ On success your trigger function should return the requested object and then cal
 
 #### With a Route Action
 
-By providing a unique route action when making your Ajax request, you can ensure exclusive access to the request for your module. Adding an `ajax_foobarbaz()` trigger function to your module will enable it to respond to requests sent with `$_POST['action'] == foobarbaz`.
+By providing a unique route action in your Ajax [POST request](http://en.wikipedia.org/wiki/POST_(HTTP)), you can ensure exclusive access to the request for your module. Adding an `ajax_foobarbaz()` trigger function to your module will enable it to respond to requests sent with `$_POST['action'] == foobarbaz`.
 
 Your trigger function should return an appropriate response object to your JavaScript on either success or failure.
