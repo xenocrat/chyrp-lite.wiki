@@ -1,4 +1,4 @@
-Chyrp Lite isn't complete without activating a few extensions. Several useful extensions come bundled with Chyrp Lite, and you can also create your own or download extensions created by other users.
+Chyrp Lite isn't complete without activating a few extensions. Many useful extensions come bundled with Chyrp Lite, and you can also create your own extensions or download extensions created by other users.
 
 ##Installing Extensions
 To install extensions, you have to determine what type of extension it is. It can be a __module__, a __feather__, a __theme__, or a __localization__. There's a different setup process for each type.
