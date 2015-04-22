@@ -1,4 +1,4 @@
-Chyrp Lite allows you to extend your blog with powerful themes that can radically alter its presentation and behaviour, using a purpose-built template engine named __Twig__. Themes are added to Chyrp Lite by copying them into the `themes` directory in the Chyrp Lite installation, where each theme should be located in its own subdirectory. A fresh install of Chyrp Lite comes with the default theme, Blossom.
+Chyrp Lite allows you to extend your blog with powerful themes that can radically alter its presentation and behaviour, using a purpose-built template engine named [__Twig__](Twig-Reference). Themes are added to Chyrp Lite by copying them into the `themes` directory in the Chyrp Lite installation, where each theme should be located in its own subdirectory. A fresh install of Chyrp Lite comes with the default theme, Blossom.
 
 ## Theme Structure
 
@@ -56,7 +56,7 @@ The "javascripts" directory contains JavaScript files that will be loaded by the
 
 ## Locale
 
-The "locale" directory contains [localized](https://github.com/xenocrat/chyrp-lite/wiki/Extensions#localization) translations of text elements in the theme, providing themes with an easily extensible method to support multiple languages.
+The "locale" directory contains [localized](Extensions#localization) translations of text elements in the theme, providing themes with an easily extensible method to support multiple languages.
 
 ## Layouts
 
