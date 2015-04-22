@@ -33,7 +33,7 @@ The process of creating a new database is different depending on your administra
 
 ### Install Chyrp Lite
 
-Open your favourite desktop or mobile web browser and visit `http://www.yourdomain.com/chyrp/` to get started. You'll be greeted with Chyrp Lite's super simple installer:
+Open your favourite desktop or mobile web browser. In the address bar, type `http://www.yourdomain.com/chyrp/` to get started. You'll be greeted with Chyrp Lite's super simple installer:
 
 [![A screenshot of Chyrp Lite's super simple installer](images/install_lo-res.png)](images/install_hi-res.png)
 
@@ -73,7 +73,7 @@ Since we're on the __Write__ page, let's write a blog post.
 
 ### Extend
 
-Let's return to the admin console and add some features to your blog. Visit the __Extend__ page of the admin console. Chyrp Lite can easily be enhanced with [four kinds](Extensions) of powerful extension: themes, Modules, Feathers, and translations. A bunch of Modules and Feathers are included with Chyrp Lite by default, and we'll enable two of these modules now.
+Let's return to the admin console and add some features to your blog. Visit the __Extend__ page of the admin console. Chyrp Lite can be easily enhanced with [four kinds](Extensions) of powerful extension: themes, Modules, Feathers, and translations. A bunch of Modules and Feathers are included with Chyrp Lite by default, and we'll enable two of these modules now.
 
 [![A screenshot of the Modules page](images/modules_desktop_lo-res.jpg)](images/modules_desktop_hi-res.jpg)
 
