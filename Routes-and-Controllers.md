@@ -30,13 +30,13 @@ Custom routes are just ways of telling Chyrp Lite to interpret a specific URL (r
 
 #### Adding Custom Routes Manually
 
-To define a custom route manually, open the file `config.json.php` in a text editor and add your routes to the "routes" object in the file. For example, the following would tell Chyrp Lite to interpret  `http://yourdomain.com/blog` as the blog's _index_ action:
+To define a custom route manually, open the file `config.json.php` in a text editor and add your routes to the "routes" object in the file. For example, the following would tell Chyrp Lite to interpret  `http://yourdomain.com/blog` as the blog's __index__ action:
 
     "routes": {
         "blog": "index"
     },
 
-With this additional line, Chyrp Lite will interpret `http://yourdomain.com/stuff` as the _tag_ action and tell the Tags module to show posts tagged with “foo”:
+With this additional line, Chyrp Lite will interpret `http://yourdomain.com/stuff` as the __tag__ action and tell the Tags module to show posts tagged with “foo”:
 
     "routes": {
         "blog": "index",
@@ -45,7 +45,7 @@ With this additional line, Chyrp Lite will interpret `http://yourdomain.com/stuf
 
 #### Adding Custom Routes Programatically
 
-Modules can define custom routes; this is best done in the [`__install()`](Anatomy-of-a-Module#public-static-function-__install) function. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php#L9) module for an example:
+Modules can add a custom route by calling the `add()` method of the Route class. When a route is added programatically, it will be saved to `config.json.php` therefore routes should be added in the module's [`__install()`](Anatomy-of-a-Module#public-static-function-__install) function and removed in the [`__uninstall()`](Anatomy-of-a-Module#public-static-function-__uninstall) function. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php#L9) module for an example:
 
     Route::current()->add("tag/(name)/", "tag");
 
