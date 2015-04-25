@@ -1,2 +1,2 @@
 ***
-![Chyrp Lite](images/logo.png)
+![Chyrp Lite](wiki/images/logo.png)
