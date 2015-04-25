@@ -10,17 +10,6 @@ Chyrp Lite can be installed in your server's [web root directory](http://httpd.a
 
 1. Via FTP or your preferred method, Create a _chyrp_ directory in your server's web root directory.
 2. Upload the contents of the _chyrp-lite-XXXX.XX.XX_ folder on your computer to the _chyrp_ directory on your server.
-3. Delete the following files, which are not needed:
-  * COPYING
-  * AUTHORS
-  * README.markdown
-  * gettext.rb
-  * sanitize.py
-  * setuptx.py
-  * tester.rb
-  * triggers.rb
-  * triggers_list
-  * update_gettext
 
 ### Create a Database
 
