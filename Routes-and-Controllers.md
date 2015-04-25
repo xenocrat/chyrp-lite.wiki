@@ -26,17 +26,17 @@ Once a solution returns `true` the route will stop trying alternatives. It is th
 
 ## Custom Routes
 
-Custom routes are just ways of mapping a certain URL (relative to your install) to a particular action, so when visitors view that URL it is interpreted as whatever you set it to. Custom routes are defined in the file `config.json.php` which can be found in the `includes` folder of your Chyrp Lite installation.
+Custom routes are just ways of telling Chyrp Lite to interpret a specific URL (relative to your install) as a particular action. Custom routes are defined in the file `config.json.php` which can be found in the `includes` folder of your Chyrp Lite installation.
 
 #### Adding Custom Routes Manually
 
-To define a custom route manually, open the file `config.json.php` in a text editor and add your routes to the "routes" object in the file. For example, this would map `http://yourdomain.com/blog` to the blog index:
+To define a custom route manually, open the file `config.json.php` in a text editor and add your routes to the "routes" object in the file. For example, the following would tell Chyrp Lite to interpret  `http://yourdomain.com/blog` as the blog's _index_ action:
 
     "routes": {
         "blog": "index"
     },
 
-This additional line would map `http://yourdomain.com/stuff` to a page showing posts tagged with “foo”:
+With this additional line, Chyrp Lite will interpret `http://yourdomain.com/stuff` as the _tag_ action and tell the Tags module to show posts tagged with “foo”:
 
     "routes": {
         "blog": "index",
@@ -49,9 +49,9 @@ Modules can define custom routes; this is best done in the [`__install()`](Anato
 
     Route::current()->add("tag/(name)/", "tag");
 
-As part of the routing process, the route will search for [trigger](Introduction-to-Triggers) functions that match the current controller and action. The Tags module implements a `main_tag()` trigger function to enable it to respond when the Main controller initiates this route.
+As part of the routing process, the route will search for [trigger](Introduction-to-Triggers) functions that match the current controller and action. The Tags module implements a `main_tag()` trigger function to enable it to respond when the __Main__ controller is initiated with the __tag__ action.
 
-Modules that add routes should also implement a `parse_urls($urls)` function help the controller translate clean to dirty URLs. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php#L107) module for an example:
+Modules that add custom routes should also implement a `parse_urls($urls)` function. If users have enabled Chyrp Lite's prettified URLs, the controller will need a template to parse your custom route's "clean" URL and supply your function with the correct "dirty" argument set. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php#L107) module for an example:
 
     public function parse_urls($urls) {
         $urls["|/tag/([^/]+)/|"] = "/?action=tag&name=$1";
