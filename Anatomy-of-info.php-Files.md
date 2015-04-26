@@ -2,7 +2,7 @@ Themes, feathers, and modules must have an accompanying `info.php` file present 
 
 The return value is an array containing the extension metadata; returning empty arrays or any other object type will cause the extension to be passed over.
 
-At the discretion of the extension author, metadata strings can be localised using the `__()` function. Chyrp Lite will attempt to load an appropriate translator from the extension's *locale* folder prior to scanning.
+At the discretion of the extension author, metadata strings can be localised using the [`__()`](Localizing-Extensions#__text-domain) helper function. Chyrp Lite will attempt to load an appropriate translator from the extension's *locale* folder prior to scanning.
 
 ## Modules
 
