@@ -1,4 +1,4 @@
-A route is the logic that analyses the URL requested by a visitor, and takes them to the page where it thinks they want to go. Routes are handled by controllers. In a standard Chyrp Lite installation, there are two controllers: __main__ and __admin__. The main controller handles all the actions a visitor to your blog might want to take, such as viewing pages and doing searches, whilst the admin controller handles all the actions a logged-in administrator might want to take. Below is a list of actions handled by the main controller.
+A route is the logic that analyses the URL requested by a visitor, and takes them to the page where it thinks they want to go. Routes are handled by controllers. In a standard Chyrp Lite installation, there are two controllers: __Main__ and __Admin__. The main controller handles all the actions a visitor to your blog might want to take, such as viewing pages and doing searches, whilst the admin controller handles all the actions a logged-in administrator might want to take. Below is a list of actions handled by the Main controller.
 
 Action | Description
 --------|--------------
@@ -14,7 +14,7 @@ _feed_ | Redirects to the RSS feed
 
 ## How do routes work?
 
-Routes determine what you want to do or where you want to go by analysing the URL you have requested. Often a URL will be ambiguous, it will not be clear what you want to do or where you want to go. It's the job of the controller to parse the URL and figure out what to do by trying actions that “look like” the URL should go to them. Here is the workflow Chyrp Lite uses when you request a URL:
+Routes determine what you want to do or where you want to go by analysing the URL you have requested. Often a URL will be ambiguous – especially so if you have enabled Chyrp Lite's prettified "clean" URLs – it will not be clear what you want to do or where you want to go. It's the job of the controller to parse the URL and figure out what to do by trying actions that “look like” the URL should go to them. Here is the workflow Chyrp Lite uses when you request a URL:
 
 1. Receive URL request.
 * Controller is prepared.
@@ -26,7 +26,7 @@ Once a solution returns `true` the route will stop trying alternatives. It is th
 
 ## Custom Routes
 
-Custom routes are just ways of telling Chyrp Lite to interpret a specific URL (relative to your install) as a particular action. Custom routes are defined in the file `config.json.php` which can be found in the `includes` folder of your Chyrp Lite installation.
+Custom routes tell Chyrp Lite to interpret a specific URL (relative to your install) as a particular action. Custom routes are defined in the file `config.json.php` which can be found in the `includes` folder of your Chyrp Lite installation.
 
 #### Adding Custom Routes Manually
 
@@ -52,13 +52,13 @@ Multiple comma-separated routes can be added to the object:
 
 #### Adding Custom Routes Programatically
 
-Modules can add a custom route by calling the `add()` method of the Route class. When a route is added programatically, it will be saved to `config.json.php` therefore routes should be added one time only in the module's [`__install()`](Anatomy-of-a-Module#public-static-function-__install) function and removed in the [`__uninstall()`](Anatomy-of-a-Module#public-static-function-__uninstall) function. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php#L9) module for an example:
+Modules can add a custom route by calling the `add()` method of the Route class. When a route is added programatically, it will be saved to `config.json.php` therefore routes should be added one time only in your module's [`__install()`](Anatomy-of-a-Module#public-static-function-__install) function and removed in the [`__uninstall()`](Anatomy-of-a-Module#public-static-function-__uninstall) function. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php#L9) module for an example:
 
     Route::current()->add("tag/(name)/", "tag");
 
-As part of the routing process, the route will search for [trigger](Introduction-to-Triggers) functions that match the current controller and action. The Tags module implements a `main_tag()` trigger function to enable it to respond when the __Main__ controller is initiated with the __tag__ action.
+As part of the routing process, the route will search for [trigger](Introduction-to-Triggers) functions with names that match the current controller and action. The Tags module implements a `main_tag()` trigger function to enable it to respond when the __Main__ controller is initiated with the __tag__ action.
 
-Modules that add custom routes should also implement a `parse_urls($urls)` function. If users have enabled Chyrp Lite's prettified URLs, the controller will need a template to parse your custom route's "clean" URL and supply your function with the correct "dirty" argument set. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php#L107) module for an example:
+If your module adds custom routes it should also implement the `parse_urls($urls)` function. This function provides the controller with a regular expression it can use to parse your custom route, to determine if the URL is intended for you and also to translate a prettified "clean" URL into a "dirty" argument set. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php#L107) module for an example:
 
     public function parse_urls($urls) {
         $urls["|/tag/([^/]+)/|"] = "/?action=tag&name=$1";
@@ -67,7 +67,7 @@ Modules that add custom routes should also implement a `parse_urls($urls)` funct
 
 #### Responding to Actions Without a Custom Route
 
-Your module can also respond to an action using a [trigger](Introduction-to-Triggers) function even if it has not added a custom route. As part of the routing process, the route will search for matching trigger functions, and your module will be able to respond if it has a function named after the corresponding action. For example, the Likes module uses a `route_like()` trigger function to respond when a visitor clicks on a "Like!" link with the URL `/?action=like`. This method should be used only for actions that do not display content, because it does not allow for clean to dirty URL translation.
+Your module can also respond to an action using a [trigger](Introduction-to-Triggers) function even if it has not added a custom route. As part of the routing process, the route will search for matching trigger functions of the pattern `route_action()` and your module will be able to respond if it has a function named after the corresponding action. For example, the Likes module uses a `route_like()` trigger function to respond when a visitor clicks on a "Like!" link with the URL `/?action=like`. This method should be used only for actions that do not display content, because it does not allow for clean to dirty URL translation.
 
 ## Targeting Actions
 
