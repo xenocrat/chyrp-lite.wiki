@@ -15,7 +15,7 @@ This helper function passes your text string through the localizer and based on 
 ##### `_f($string, $args, $domain)`
 This helper function passes your text string through the localizer and additionally does [`sprintf()`](http://php.net/manual/en/function.sprintf.php) formatting using a single value or an array of arguments supplied as `$args`. The return value is the translated and formatted string if a translation file has been loaded for your domain, otherwise your original string will be formatted and returned to you.
 
-## Twig Functions
+## Twig Filters
 
 Localization in Twig is implemented using the [filter](Twig-Reference#filters) system.
 
