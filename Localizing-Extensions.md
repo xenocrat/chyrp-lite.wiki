@@ -3,7 +3,7 @@ If you create a module, feather, or theme, it's recommended that you pass all us
 ## PHP Functions
 
 ##### `__($text, $domain)`
-This helper function passes your text string through the localizer. The return value is the translated string if a translation file has been loaded for your domain, otherwise your original string will be returned to you. `$domain` is the non-camelized folder name of your module or feather. If no domain is supplied, a translation will be search for in the core "chyrp" domain.
+This helper function passes your text string through the localizer. The return value is the translated string if a translation file has been loaded for your domain, otherwise your original string will be returned to you. `$domain` is the non-camelized folder name of your module or feather. If no domain is supplied, a translation will be searched for in the core "chyrp" domain.
 
 ---
 
@@ -22,7 +22,7 @@ Localization in Twig is implemented using the [filter](Twig-Reference#filters) s
 ##### `${ "string" | translate }`
 This filter passes your text string through the localizer. The return value is the translated string if a translation file has been loaded for your domain, otherwise your original string will be returned to you. 
 
-If you are creating a theme, you do not need to supply a domain name to the filter; this will be handled transparently by the Twig runtime. However if you are creating administration pages for your module, it is necessary to provide the domain by supplying it to the filter as an argument: `translate("domain")`.
+If you are creating a blog theme, you do not need to supply a domain name to the filter; this will be handled transparently by the Twig runtime. However if you are creating administration pages for your module, it is necessary to provide the domain by supplying it to the filter as an argument: `translate("domain")`.
 
 ---
 
