@@ -17,6 +17,8 @@ At the discretion of the extension author, metadata strings can be localised usi
             "url"       => "http://myhomepage.com/"),
         "conflicts"     => array(
                            "his_module"),
+        "dependencies"  => array(
+                           "my_other_module"),
         "notifications" => array(
                            __("This message is shown when they enable my module.", "my_module"),
                            __("So is this.", "my_module")),
@@ -26,7 +28,7 @@ At the discretion of the extension author, metadata strings can be localised usi
 
 An example _info.php_ file for modules can be seen above. `notifications`, `conflicts`, `confirm`, and `uploader` are all optional.
 
-`conflicts` is an array of modules (based on their directory name) that this module conflicts with. The user will be warned on the Extend page about conflicts a module has with any enabled modules. `uploader` tells Chyrp Lite this module offers some kind of file upload facility.
+`conflicts` is an array of modules (based on their directory name) that this module conflicts with. The user will be warned on the Extend page about conflicts a module has with any enabled modules. `uploader` tells Chyrp Lite this module offers some kind of file upload facility. `dependencies ` is an array of modules that must be installed and enabled for this module to function.
 
 ## Feathers
 
