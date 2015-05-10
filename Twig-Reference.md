@@ -75,52 +75,53 @@ Filters are used to manipulate a value and return the result. The most basic for
 
 Name | Description
 ---- | -----------
-`date` | Format the timestamp using the PHP [date formatting rules](http://php.net/date).
-`strftime` | Format the timestamp using standard [strftime rules](http://php.net/strftime).
-`numberformat` | Apply number formatting on the string. This may or may not use local specific rules.
-`moneyformat` | Like `numberformat` but for money.
-`filesizeformat` | Takes a number of bytes and displays it as KB/MB/GB.
-`format` | Applies `sprintf` formatting on the string.
-`even` | Returns `true` if the number is even.
-`odd` | Returns `true` if the number is odd.
-`escape` or `e` | Escape HTML in the string.
-`urlencode` | URL encode the string. If the second parameter is true this function will encode for path sections, otherwise for query strings.
-`quotes` | Escape quotes (\’, \", etc.)
-`title` | Make the string lowercase, then upper case the first characters of all words.
-`capitalize` | Like `title`, but capitalizes only the first character of the whole string.
-`upper` | Convert the string to uppercase.
-`lower` | Convert the string to lowercase.
-`strip` | Trim leading and trailing whitespace.
-`lstrip` | Trim leading whitespace.
-`rstrip` | Trim trailing whitespace.
-`translate` | Translate the string using either the “theme” domain or the “admin” domain if in Admin.
-`translate_plural` | Translate the (singular) string, or the plural string if the number passed is not 1.
-`normalize` | Convert all excessive whitespace (including linebreaks) into a single space.
-`truncate` | Truncate a string, providing ellipsis, if it is longer than the passed length. Keeps words in tact by default, but with a second boolean parameter will be strict.
-`replace` | Replaces the occurrence of the first argument with the second argument in the string. If the third argument is `true`, it will use regular expressions.
-`linebreaks` | Convert linebreaks to `<br />`.
 `camelize` | Convert string to camelcase.
-`strip_tags` | Strip HTML from the string.
+`capitalize` | Like `title`, but capitalizes only the first character of the whole string.
+`checked` | Same as `selected`, but outputs `checked="checked"`.
+`contains` | Searches a string and returns true if it contains the supplied substring.
+`count` | Count the number of items in an array, or characters in a string.
+`date` | Format the timestamp using the PHP [date formatting rules](http://php.net/date).
+`default` | If the value is `none` the first argument is returned.
+`escape` or `e` | Escape HTML in the string.
+`even` | Returns `true` if the number is even.
+`fallback` | If the value is empty or none, return this value.
+`filesizeformat` | Takes a number of bytes and displays it as KB/MB/GB.
+`first` | First entry of an Array.
+`format` | Applies `sprintf` formatting on the string.
+`gravatar` | Retrieve an avatar image for the user, optionally within an `<img>` tag.
+`inspect` | Dumps the variable or value.
+`items` | Items of an Array.
+`join` | Concatenate the array items and join them with the string provided (or commas by default).
+`keys` | Keys of an Array.
+`last` | Last entry of an Array.
+`length` | Alias for `count`.
+`linebreaks` | Convert linebreaks to `<br />`.
+`lower` | Convert the string to lowercase.
+`lstrip` | Trim leading whitespace.
+`moneyformat` | Like `numberformat` but for money.
+`normalize` | Convert all excessive whitespace (including linebreaks) into a single space.
+`numberformat` | Apply number formatting on the string. This may or may not use local specific rules.
+`odd` | Returns `true` if the number is odd.
+`offset` | Entry at Array[offset].
+`option_selected` | Same as `selected`, but outputs `selected="selected"`.
 `pluralize` | Return the pluralization of a string, or if a number is passed and it is 1, don’t pluralize.
+`replace` | Replaces the occurrence of the first argument with the second argument in the string. If the third argument is `true`, it will use regular expressions.
+`reverse` | Reverse the Array items.
+`rstrip` | Trim trailing whitespace.
 `sanitize` | Remove special characters from a string.
 `sanitize_html` | Disable scripts and obnoxious attributes in HTML strings.
-`join` | Concatenate the array items and join them with the string provided (or commas by default).
-`split` | Split a string into an array at the given breakpoints.
-`first` | First entry of an Array.
-`offset` | Entry at Array[offset].
-`last` | Last entry of an Array.
-`reverse` | Reverse the Array items.
-`count` | Count the number of items in an array, or characters in a string.
-`length` | Alias for `count`.
-`default` | If the value is `none` the first argument is returned.
-`keys` | Keys of an Array.
-`items` | Items of an Array.
-`inspect` | Dumps the variable or value.
-`fallback` | If the value is empty or none, return this value.
 `selected` | If the first argument is the same as the value, output `class="selected"`, or `selected` if the second argument is `true`.
-`option_selected` | Same as `selected`, but outputs `selected="selected"`.
-`checked` | Same as selected, but outputs `checked="checked"`.
-`gravatar` | Retrieve an avatar image for the user, optionally within an `<img>` tag.
+`split` | Split a string into an array at the given breakpoints.
+`strftime` | Format the timestamp using standard [strftime rules](http://php.net/strftime).
+`strip` | Trim leading and trailing whitespace.
+`strip_tags` | Strip HTML from the string.
+`title` | Make the string lowercase, then upper case the first characters of all words.
+`translate` | Translate the string using either the “theme” domain or the “admin” domain if in Admin.
+`translate_plural` | Translate the (singular) string, or the plural string if the number passed is not 1.
+`truncate` | Truncate a string, providing ellipsis, if it is longer than the passed length. Keeps words in tact by default, but with a second boolean parameter will be strict.
+`quotes` | Escape quotes (\’, \", etc.)
+`upper` | Convert the string to uppercase.
+`urlencode` | URL encode the string. If the second parameter is true this function will encode for path sections, otherwise for query strings.
 
 ## Operators
 
