@@ -103,6 +103,7 @@ Name | Description
 `strip_tags` | Strip HTML from the string.
 `pluralize` | Return the pluralization of a string, or if a number is passed and it is 1, don’t pluralize.
 `sanitize` | Remove special characters from a string.
+`sanitize_html` | Disable scripts and obnoxious attributes in HTML strings.
 `join` | Concatenate the array items and join them with the string provided (or commas by default).
 `split` | Split a string into an array at the given breakpoints.
 `first` | First entry of an Array.
