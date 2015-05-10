@@ -26,9 +26,9 @@ At the discretion of the extension author, metadata strings can be localised usi
         "uploader"      => true
     );
 
-An example _info.php_ file for modules can be seen above. `notifications`, `conflicts`, `confirm`, and `uploader` are all optional.
+An example _info.php_ file for modules can be seen above. `notifications`, `conflicts`, `dependencies`, `confirm`, and `uploader` are all optional.
 
-`conflicts` is an array of modules (based on their directory name) that this module conflicts with. The user will be warned on the Extend page about conflicts a module has with any enabled modules. `uploader` tells Chyrp Lite this module offers some kind of file upload facility. `dependencies ` is an array of modules that must be installed and enabled for this module to function.
+`conflicts` is an array of modules (based on their directory name) that this module conflicts with. The user will be warned on the Extend page about conflicts a module has with any enabled modules. `uploader` tells Chyrp Lite this module offers some kind of file upload facility. `dependencies` is an array of modules that must be installed and enabled for this module to function.
 
 ## Feathers
 
