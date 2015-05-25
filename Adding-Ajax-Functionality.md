@@ -20,7 +20,7 @@ Adding an `ajax()` trigger function to your module will allow it to intercept al
 
 Throwing errors can impede the functionality of other modules by terminating the routing process, therefore your trigger function should remain silent when encountering an anomalous request. If your module needs to be able to throw errors in response to anomalous requests, you should create a trigger function to respond to your unique route action (see below).
 
-On success your trigger function should return the requested object and then call a `break` statement.
+On success your trigger function should return the requested object.
 
 #### With a Route Action
 
