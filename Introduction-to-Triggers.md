@@ -12,4 +12,4 @@ The return value is the modified target.
 
 ## Triggers List
 
-A list of the triggers called by Chyrp Lite can be found in the repository's [triggers_list](https://github.com/xenocrat/chyrp-lite/blob/master/triggers_list) file.
+A list of the triggers called by Chyrp Lite can be found in the repository's [triggers_list.txt](https://github.com/xenocrat/chyrp-lite/blob/master/tools/triggers_list.txt) file.
