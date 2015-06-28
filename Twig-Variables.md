@@ -1,4 +1,4 @@
-Twig exposes many variables that can be referenced in twig files. Below is a non-exhaustive list of the most frequently used variables. You can have Twig display these variables on your web pages, and you can also reference them in your Twig code. In addition to the variables listed below, [extensions](Extensions) may expose their own variables.
+Twig exposes many variables that you can make use of in twig files. Below is a non-exhaustive list of the most frequently used variables. You can have Twig display these variables on your web pages, and you can also reference them in your Twig code. In addition to those listed below, active [extensions](Extensions) may expose further variables.
 
 You can use Twig's [filter functions](Twig-Reference#default-filters) to explore, transform, and format Twig variables.
 
