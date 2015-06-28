@@ -25,11 +25,19 @@ Variable | Description
 `$posts.paginated` | Object containing the posts for this page of the index.
 `$post.feather` | Name of the Feather responsible for rendering a blog post.
 `$post.id` | Unique identifier for a blog post.
-`$post.created_at` | Timestamp for a blog post.
+`$post.created_at` | Timestamp for the creation of a blog post.
+`$post.updated_at` | Timestamp for the most recent update of a blog post.
 `$post.url` | Permalink for a blog post.
 `$post.title` | Title of a blog post.
 `$post.previous.url` | Generates `<a>` tag for the previous post in chronological order.
 `$post.next.url` | Generates `<a>` tag for the next post in chronological order.
+`$page.id` | Unique identifier for a page.
+`$page.created_at` | Timestamp for the creation of a page.
+`$page.updated_at` | Timestamp for the most recent update of a page.
+`$page.url` | Permalink for a page.
+`$page.title` | Title of a page.
+`$page.public` | Can the page be viewed by everyone?
+`$page.show_in_list` | Should the page be included in the pages list?
 `$route.action` | Current route action, e.g. "index" or "login".
 `$now` | Local time on the web server measured in seconds since the Unix Epoch.
 `$GET` | GET parameters sent by the web browser when the page was requested.
