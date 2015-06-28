@@ -36,7 +36,7 @@ Variable | Description
 `$page.updated_at` | Timestamp for the most recent update of a page.
 `$page.url` | Permalink for a page.
 `$page.title` | Title of a page.
-`$page.public` | Can the page be viewed by everyone?
+`$page.public` | Can the page be viewed without permission?
 `$page.show_in_list` | Should the page be included in the pages list?
 `$route.action` | Current route action, e.g. "index" or "login".
 `$now` | Local time on the web server measured in seconds since the Unix Epoch.
