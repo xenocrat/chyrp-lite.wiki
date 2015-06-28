@@ -176,7 +176,7 @@ Using loops provides a `loop` variable that is available within the scope of the
 Variable | Description
 -------- | -----------
 `loop.first` | Is this the first item in the loop?
-`loop.last` | Convert both arguments into a number and add them.
+`loop.last` | Is this the last item in the loop?
 `loop.index` | Offset of the current loop from the beginning, starting at 1.
 `loop.index0` | Offset of the current loop from the beginning, starting at 0.
 `loop.revindex` | Offset of the current loop from the end, ending at 1.
