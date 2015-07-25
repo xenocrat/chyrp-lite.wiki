@@ -60,7 +60,8 @@ An example _info.php_ file for feathers can be seen above. `notifications`, `con
         "description" 	=> __("My awesome theme for Chyrp Lite.", "my_awesome_theme"),
         "author"      	=> array(
             "name"    	=> "Anonymous Coward",
-            "url"     	=> "http://myhomepage.com/")
+            "url"     	=> "http://myhomepage.com/"),
+        "type"          => "text/html"
     );
 
-An example _info.php_ file for feathers can be seen above.
+An example _info.php_ file for feathers can be seen above. `type` is optional and defaults to "text/html".
