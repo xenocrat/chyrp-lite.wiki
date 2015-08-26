@@ -61,7 +61,7 @@ Blocks define an area of content that can be populated by another twig file. If 
 To import the contents of a twig file in another, use `{% include "path/to/file.twig" %}`. A common use for `include` is to import tertiary page elements, for example a sidebar, allowing a theme to be split into multiple files.
 
 ### Paths
-The paths used in `{% include %}` and `{% extends %}` are POSIX paths relative to the directory the Twig lexer was initiated to read from (for themes, relative to "themes/yourtheme/").
+The paths used in `{% include %}` and `{% extends %}` are POSIX paths relative to the directory the Twig lexer was initiated to read from (for blog themes, the path is relative to "themes/yourtheme/").
 
 ## Comments
 
