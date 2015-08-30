@@ -67,7 +67,7 @@ If your module adds custom routes it should also implement the `parse_urls($urls
 
 #### Responding to Actions Without a Custom Route
 
-Your module can also respond to an action using a [trigger](Introduction-to-Triggers) function even if it has not added a custom route. As part of the routing process, the route will search for matching trigger functions of the pattern `route_action()` and your module will be able to respond if it has a function named after the corresponding action. For example, the Likes module uses a `route_like()` trigger function to respond when a visitor clicks on a "Like!" link with the URL `/?action=like`. This method should be used only for actions that do not display content, because it does not allow for clean to dirty URL translation.
+Your module can also respond to an action using a [trigger](Introduction-to-Triggers) function even if it has not added a custom route. As part of the routing process, the route will search for matching trigger functions of the pattern `route_<<action>>()` and your module will be able to respond if it has a function named after the corresponding action. For example, the Likes module uses a `route_like()` trigger function to respond when a visitor clicks on a "Like!" link with the URL `/?action=like`. This method should be used only for actions that do not display content, because it does not allow for clean to dirty URL translation.
 
 ## Targeting Actions
 
