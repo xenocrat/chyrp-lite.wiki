@@ -87,7 +87,7 @@ You can also use Twig statements to insert the correct URL for a particular acti
 
 The following statement will evaluate to `true` only if the current page is the blog index:
 
-    if ($route->action == "index")
+    if (Route::current()->action == "index")
 
 You can also request the correct URL for an action by supplying the action to the `url()` helper function:
 
