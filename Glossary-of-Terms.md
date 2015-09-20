@@ -14,6 +14,10 @@ The name for [several techniques](http://en.wikipedia.org/wiki/Ajax_(programming
 
 Handler for the URL. The two “default” controllers are Main ("/") and Admin ("/admin").
 
+### Database
+
+Chyrp Lite stores all your blog content in a [database](https://en.wikipedia.org/wiki/Database) file on your web server. When a visitor views a blog post, the content is retrieved from the database and inserted into the web page.
+
 ### Extensions
 
 Add features that change the presentation or behaviour of your blog. There are four types of extension: [Feathers](#feather), [Modules](#module), [Themes](#theme), and [localization](#localization).
@@ -32,7 +36,7 @@ A widely-used JavaScript library that comes bundled with Chyrp Lite. [jQuery](ht
 
 ### JSON
 
-A human-readable data serialization [format](http://www.json.org/) used by Chyrp Lite to store your blog's configuration.
+A human-readable data serialization [format](http://www.json.org/) used by Chyrp Lite to store your blog's configuration and for importing/exporting users and groups.
 
 ### Linux
 
@@ -100,7 +104,3 @@ A computer connected to the internet that serves web pages to visitors on reques
 ### XML-RPC
 
 [XML-RPC](http://xmlrpc.scripting.com/default.html) allows you to do many blogging tasks remotely without having to visit your blog's website.
-
-### YAML
-
-A human-readable data serialization [format](http://yaml.org/) used by Chyrp Lite for import and export of your blog content.
