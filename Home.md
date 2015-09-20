@@ -1,9 +1,5 @@
-## What is Chyrp Lite?
-
-Chyrp Lite is an ultra-lightweight blogging engine, written in PHP.
-
-## How do I get started?
-Make sure your server setup meets the minimum [requirements](Requirements-and-Procedures) and then read the [Quick Start Guide](Quick-Start-Guide) for step-by-step illustrated instructions to get you blogging.
+## Get me started!
+Make sure your server setup meets the minimum [requirements](Requirements-and-Procedures) and then read the [Quick Start Guide](Quick-Start-Guide) for step-by-step illustrated instructions to get you blogging. You can find definitions for terms commonly used throughout this wiki in the [Glossary of Terms](Glossary-of-Terms).
 
 ## Tell me more!
-This wiki contains comprehensive documentation for users and developers. If you want to modify or create a theme, browse the _Learn More_ section of the wiki. If you want to create a Feather or Module, browse the _Developer Resources_.
+This wiki contains comprehensive documentation for users and developers. If you want to modify or create a theme, start by reading [Tour of a Theme](Tour-of-a-theme). If you want to create a Feather or Module, start by reading [Anatomy of a Module](Anatomy-of-a-Module) and [Anatomy of a Feather](Anatomy-of-a-Feather).
