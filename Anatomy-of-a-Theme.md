@@ -33,7 +33,9 @@ These are the minimum required items for a Chyrp Lite theme:
     * images
         * _content not required_
     * javascripts
-        * _content not required_
+        * JavaScript files.
+    * js
+        * JavaScript files.
     * layouts
         * `default.twig`
     * locale
@@ -46,21 +48,10 @@ These are the minimum required items for a Chyrp Lite theme:
         * `page.twig`
         * `search.twig`
         * `view.twig`
+    * css
+        * CSS files.
     * stylesheets
-        * `print.css`
-        * `screen.css`
-
-## JavaScripts
-
-The "javascripts" directory contains JavaScript files that will be loaded by the theme's pages.
-
-## Locale
-
-The "locale" directory contains [localized](Extensions#localization) translations of text elements in the theme, providing themes with an easily extensible method to support multiple languages.
-
-## Layouts
-
-The "layouts" directory contains `default.twig` that provides the container for every blog page rendered by Chyrp Lite.
+        * CSS files.
 
 ## Metadata
 
@@ -76,7 +67,27 @@ This image is a preview of the theme. Ideally the dimensions should be 256x192 o
 
 ---
 
-## Stylesheets
+## `javaScripts` / `js`
+
+The "javascripts" and "js" directories contain JavaScript files that will be loaded by the theme's pages.
+
+## `locale`
+
+The "locale" directory contains [localized](Extensions#localization) translations of text elements in the theme, providing themes with an easily extensible method to support multiple languages.
+
+## `layouts`
+
+The "layouts" directory contains `default.twig` that provides the container for every blog page rendered by Chyrp Lite.
+
+## `stylesheets` / `css`
+
+The "stylesheets" and "css" directories contain CSS files that will be loaded by the theme's pages.
+
+##### `all.css`
+
+This stylesheet will be used by every web browser.
+
+---
 
 ##### `screen.css`
 
@@ -90,7 +101,13 @@ This stylesheet will be used by any web browser that identifies its display medi
 
 ---
 
-## Content
+##### `speech.css`
+
+This stylesheet will be used by any web browser that identifies its display medium as "speech".
+
+---
+
+## `content`
 
 ##### `post.twig`
 
@@ -104,7 +121,7 @@ This twig renders comments for your blog posts, if the comments module is enable
 
 ---
 
-## Pages
+## `pages`
 
 The "pages" directory contains template twigs that extend `default.twig` in different contexts. If you add new pages to your blog, they can be given a unique appearance by adding a twig for them in this directory, using the naming convention "`page_url`.twig”.
 
@@ -159,7 +176,7 @@ This twig is the template for a 404 (resource not found) error page.
 
 ---
 
-## Feathers
+## `feathers`
 
 The "feathers" directory contains twigs dedicated to various __Feathers__. Feathers are extensions that enable Chyrp Lite to support different content types in blog posts.
 
@@ -214,7 +231,7 @@ This twig allows Chyrp Lite to render blog posts with attached files handled by 
 
 ---
 
-## Forms
+## `forms`
 
 The "forms" directory contains twigs that contain HTML forms for various purposes.
 
