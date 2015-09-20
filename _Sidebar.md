@@ -1,5 +1,4 @@
 ## Introduction
-* [Chyrp Lite?](https://github.com/xenocrat/chyrp-lite/wiki)
 * [A Brief History](https://github.com/xenocrat/chyrp-lite/wiki/A-Brief-History-of-Chyrp-Lite)
 * [Theme Gallery](https://github.com/xenocrat/chyrp-lite/wiki/Theme-Gallery)
 
@@ -15,7 +14,7 @@
 * [Routes and Controllers](https://github.com/xenocrat/chyrp-lite/wiki/Routes-and-Controllers)
 * [Tour of a Theme](https://github.com/xenocrat/chyrp-lite/wiki/Tour-of-a-theme)
 
-## Developer Resources:
+## Development:
 * [Anatomy of info.php Files](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-info.php-Files)
 * [Anatomy of a Feather](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-a-Feather)
 * [Anatomy of a Module](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-a-Module)
