@@ -2,14 +2,14 @@ This article will guide you through the process of installing Chyrp Lite on your
 
 ## Building Your Blog
 
-Download the latest [stable release of Chyrp Lite](https://github.com/xenocrat/chyrp-lite/releases). Once the download is complete expand the ZIP archive. You'll find a new folder named _chyrp-lite-XXXX.XX.XX_ on your computer. Before we proceed, open the folder and read the files _COPYING_ and _README.markdown_ (both are plain text files) to ensure you understand the software licence and that your web server meets the [minimum requirements](Requirements-and-Procedures) for Chyrp Lite.
+Download the latest [stable release of Chyrp Lite](https://github.com/xenocrat/chyrp-lite/releases). Once the download is complete expand the ZIP archive. You'll find a new folder named _chyrp-lite-\[version\]_ on your computer. Before we proceed, open the folder and read the file _README.md_ (it is a plain text file) to ensure you understand the software licence and that your web server meets the [minimum requirements](Requirements-and-Procedures) for Chyrp Lite.
 
 ### Upload the Files
 
 Chyrp Lite can be installed in your server's [web root directory](http://httpd.apache.org/docs/current/mod/core.html#documentroot) or in a subdirectory of your choice. The web root is the directory containing the HTML file your server will display if a visitor goes to `http://www.yourdomain.com/` in a web browser. We'll be installing Chyrp Lite in a subdirectory named _chyrp_.
 
 1. Via FTP or your preferred method, Create a _chyrp_ directory in your server's web root directory.
-2. Upload the contents of the _chyrp-lite-XXXX.XX.XX_ folder on your computer to the _chyrp_ directory on your server.
+2. Upload the contents of the _chyrp-lite-\[version\]_ folder on your computer to the _chyrp_ directory on your server.
 
 ### Create a Database
 
@@ -75,7 +75,7 @@ Let's return to the admin console and add some features to your blog. Visit the 
 On the __Extend__ page, ensure you are viewing the __Modules__ tab. The page is divided into two areas: on the top is a list of the active modules and below it is a list of modules that are installed but not active. We will activate the Tagginator and the Cacher modules.
 
 1. Locate the Tagginator module in the list of disabled modules.
-2. Click the __Install__ button inside the Tagginator module to activate it.
+2. Click the __Enable__ button inside the Tagginator module to activate it.
 3. Perform the same operation with the Cacher module.
 
 Well done, you've extended Chyrp Lite! That was easy, wasn't it? The Tagginator module makes it possible for you to tag your posts with keywords or terms. The Cacher module will save a copy of the rendered pages viewed by your visitors, to speed up subsequent views and reduce the computational load on your web server.
