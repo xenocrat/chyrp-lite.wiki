@@ -78,10 +78,6 @@ An entry in your weblog. Each blog post is a discrete piece of content and can b
 
 The logic that analyses the URL requested by a visitor, and takes them to the page where it thinks they want to go. Interlinked with the Controller.
 
-### Textile
-
-A markup language originally developed for the [Textpattern](http://textpattern.com/) content management system.
-
 ### Theme
 
 An extension that can radically alter the presentation and behaviour of your blog. Themes use a purpose-built template engine named Twig.
