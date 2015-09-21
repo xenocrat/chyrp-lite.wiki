@@ -1,11 +1,14 @@
 ## Requirements
-These are the earliest versions of the services with which Chyrp Lite has been tested:
 
 * PHP 5.3.2+
 * MySQL:
   - MySQL 4.1+
+  - MySQLi or PDO
 * SQLite:
   - SQLite 3+
+  - PDO
+* PostgreSQL:
+  - PostgreSQL 7.1+
   - PDO
 
 ## Installation
