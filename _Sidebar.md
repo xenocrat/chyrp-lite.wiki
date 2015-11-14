@@ -15,6 +15,7 @@
 * [Tour of a Theme](https://github.com/xenocrat/chyrp-lite/wiki/Tour-of-a-theme)
 
 ## Development:
+* [Debug and Test Modes](https://github.com/xenocrat/chyrp-lite/wiki/Debug-and-Test-Modes)
 * [Anatomy of info.php Files](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-info.php-Files)
 * [Anatomy of a Feather](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-a-Feather)
 * [Anatomy of a Module](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-a-Module)
