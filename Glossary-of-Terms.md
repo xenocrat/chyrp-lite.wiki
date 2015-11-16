@@ -26,6 +26,10 @@ Add features that change the presentation or behaviour of your blog. There are f
 
 An extension that enables Chyrp Lite to support different types of content in blog posts. A feather can make it easier for you to add a certain content type to your blog posts and make it possible for your theme to render the posts in a way tailored to the content.
 
+### Flash
+
+Not to be confused with the browser plug-in of the same name, the Flash system is how Chyrp Lite delivers notifications to blog visitors. You will see a Flash notification near the top of the web page after you take an action such as logging in or publishing a blog post.
+
 ### Group
 
 Registered users of your blog can be categorised into different groups, with corresponding permissions.
