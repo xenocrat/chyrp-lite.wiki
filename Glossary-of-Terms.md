@@ -48,7 +48,7 @@ A Unix-like computer operating system. [Linux](http://www.linux.org/) is commonl
 
 ### Localization
 
-Chyrp Lite is fully internationalized, meaning you can modify it to display everything text in your local language by placing a translation file in the "includes/locale" folder of your Chyrp installation and setting your preferred language in the administration console.
+You can configure Chyrp Lite to display text in your local language by placing a translation file in the "includes/locale" folder of your installation and setting your preferred language in the administration console.
 
 ### Markdown
 
