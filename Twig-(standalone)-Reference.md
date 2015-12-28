@@ -46,7 +46,7 @@ Name | Description
 `password_strength` | Calculate the strength of the given string if used as a password.
 `paginate` | Paginate the given array.
 
-Modules may also provide callable methods that can be used as Twig functions, in the form `twig_myfunction()`.
+Modules may also provide callable methods that can be used as Twig functions, in the form `twig_<<name>>()`.
 
 ### Filters
 
@@ -78,4 +78,4 @@ Name | Description
 `truncate` | Truncate a string to the given maximum length.
 `uploaded` | Return a fully qualified URL for a given file in the uploads directory.
 
-Modules may also provide callable methods that can be used as Twig filters, in the form `twig_myfilter()`.
+Modules may also provide callable methods that can be used as Twig filters, in the form `twig_<<name>>()`.
