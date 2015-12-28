@@ -32,8 +32,8 @@ Variable | Description
 `post.url()` | Generates a fully qualified URL permalink for a blog post.
 `post.title` | Title of a blog post.
 `post.title()` | Generates a title for a blog post from the title (if any) or contents.
-`post.previous.url()` | Generates `<a>` tag for the previous post in chronological order.
-`post.next.url()` | Generates `<a>` tag for the next post in chronological order.
+`post.previous.url()` | Generates a URL for the previous blog post in chronological order.
+`post.next.url()` | Generates a URL for the next blog post in chronological order.
 `page.id` | Unique identifier for a page.
 `page.created_at` | Timestamp for the creation of a page.
 `page.updated_at` | Timestamp for the most recent update of a page.
