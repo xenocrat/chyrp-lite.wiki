@@ -20,18 +20,9 @@ Amongst the `<head>` and `<body>` tags and the other things you'd expect to see 
 
 Perhaps the most important statement is `{% block content %}` `{% endblock %}` which tells Chyrp “whatever other twigs you add to this one, add them at this location in the page.” Depending on what page the user has asked to see, this content block might be filled with a bunch of blog posts, or just one, or a login form.
 
-You'll also see __conditional statements:__ `{% if this %}` `{% else %}` `{% end if %}`. If you've ever dealt with JavaScript , you'll understand what's going on here. The twig is telling Chyrp to use different markup under different circumstances, for example the twig tells Chyrp to include some admin controls on the page if the user is logged in and has admin privileges.
+You'll also see __conditional statements:__ `{% if this %}` `{% else %}` `{% endif %}`. If you've ever dealt with JavaScript , you'll understand what's going on here. The twig is telling Chyrp to use different markup under different circumstances, for example the twig tells Chyrp to include some admin controls on the page if the user is logged in and has admin privileges.
 
-The other oddity you'll see repeated in twigs is text prefixed with `$` or inside a set of curly brackets like this: `${ }`. These prefixed elements are variables that will result in Chyrp replacing this bit of text with a corresponding value. For example, `$theme.stylesheets` will be replaced with a set of `<link>` tags to the theme's stylesheets, and `${ "Stats" | translate }` will be replaced with the word “Stats” or an appropriate translation to another language.
-
-Tip: you can customise the text in the *next* and *previous* page links with the following Twig commands:
-
-    {% if posts.prev_page %}
-        ${ posts.prev_link( ( "Show me newer stuff!" | translate ) ) }
-    {% endif %}
-    {% if posts.next_page %}
-        ${ posts.next_link( ( "Show me older stuff!" | translate ) ) }
-    {% endif %}
+The other oddity you'll see repeated in twigs is text inside a set of double curly brackets like this: `{{ }}`. These are variables that will result in Chyrp replacing this bit of text with a corresponding value. For example, `{{ theme.stylesheets }}` will be replaced with a set of `<link>` tags to the theme's stylesheets, and `{{ "Search" | translate }}` will be replaced with the word “Stats” or an appropriate translation to another language.
 
 ### content/post.twig
 
@@ -55,7 +46,7 @@ I'm not going to cover the other feathers. I think you'll be able to figure them
 
 This twig displays a form that allows visitors to your blog to log in, if they are registered users. Even if your blog doesn't allow users to register you'll still be seeing a lot of this form yourself, every time you log in to write a post.
 
-Firstly `login.twig` declares it's here to extend _layouts/_`default.twig`. This means any HTML this twig outputs will be inserted in default.twig's content block. The rest of the twig is a fairly straightforward HTML form with just a few Chyrp variables such as `{% url "login" %}` that will be replaced with the correct URL for submitting the login form, and some translation filters such as `${ "Username" | translate }`. You will see translation filters quite often as we continue our tour of the Blossom theme.
+Firstly `login.twig` declares it's here to extend _layouts/_`default.twig`. This means any HTML this twig outputs will be inserted in default.twig's content block. The rest of the twig is a fairly straightforward HTML form with just a few Chyrp variables such as `{{ url('login') }}` that will be replaced with the correct URL for logging in, and some translation filters such as `{{ "Username" | translate }}`. You will see translation filters quite often as we continue our tour of the Blossom theme.
 
 ### forms/post/edit.twig
 
@@ -63,7 +54,7 @@ Wow, that's a big form. It's scary but we're going to look at it closely and onc
 
 The first new discovery here is something I haven't mentioned before now, a __[trigger](Introduction-to-Triggers)__. There's one near the top of  this twig:
 
-    ${ trigger.call("before_ajax_edit_post_fields", feather) }
+    {{ trigger.call("before_ajax_edit_post_fields", feather) }}
 
 The trigger will “fire” when Chyrp processes this line in the twig. Think of a trigger like a JavaScript event. Triggers are used by Chyrp and its modules to do clever things in response to certain situations - and unless you know what you're doing it's probably best to reproduce each trigger in your custom theme exactly as you find it in the default theme.
 
@@ -75,13 +66,13 @@ Next is another loop that creates elements for post options. Most often this wil
 
 Finally, there's "Save" and "Cancel" buttons with translation filters, and some hidden `<input>` fields to hold other data needed by Chyrp.
 
-When the "Save" or "Cancel" buttons are clicked, this form and the entire contents of this twig will disappear and be replaced by the freshly updated blog post. It's important that the form element in this twig is the outermost element and has the attribute `id="post_edit_form_$post.id"` in order for inline editing to function correctly.
+When the "Save" or "Cancel" buttons are clicked, this form and the entire contents of this twig will disappear and be replaced by the freshly updated blog post. It's important that the form element in this twig is the outermost element and has the attribute `id="post_edit_form_{{ post.id }}"` in order for inline editing to function correctly.
 
 ### pages/view.twig
 
 The _pages_ directory contains many twigs of a type distinctly different from _feathers_ and _forms_. Not to be confused with __paginated__ blog content, all the twigs in the _pages_ directory are templates that extend default.twig for different viewing contexts. What do I mean by a context? Well, let's say a visitor lands on the home page of your blog – that's one context. After the home page, perhaps the most commonly seen context is the permalink or viewing context; this is a page that displays just one particular blog post in isolation, and `view.twig` is responsible for that context.
 
-Firstly `view.twig` announces that it's here to extend `default.twig` then it gets started adding content to the page. If the blog has other posts before and after the one  being viewed, the twig adds links to them. `${ post.next.title | truncate(40) }` is a filter that reduces the post title to 40 characters, to ensure the hypertext text does become unwieldy. You can enter any number you prefer to set your own limit, or remove the filter entirely.
+Firstly `view.twig` announces that it's here to extend `default.twig` then it gets started adding content to the page. If the blog post being viewed has other posts before and after it chronologically, the twig adds links to them.
 
 Next we have something new: `{% include "feathers/" ~ post.feather ~ ".twig" %}`. Actually, if you had been looking closely you would have seen something similar in `default.twig`. This is an _include_ statement, and `default.twig` uses one to add a sidebar to the page. The _include_ statement is similar to _block_ but it's used in situations where the twig knows exactly what content it wants to add to the page, similar to a CSS `@import` rule that injects one stylesheet into another. A _block_ says: “if you've got something to add, add it here.” An _include_ says: “I want this specific thing injected into the page here.”
 
