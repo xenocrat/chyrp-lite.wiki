@@ -4,43 +4,47 @@ You can use Twig's [filter functions](Twig-Reference#default-filters) to explore
 
 Variable | Description
 -------- | -----------
-`$site.url` | Absolute URL to the blog.
-`$site.name` | Name of the blog.
-`$site.description` | Description of the blog.
-`$site.feed_url` | RSS feed URL for the blog.
-`$site.email` | Email address associated with the blog.
-`$site.timezone` | Local timezone of the site.
-`$site.can_register` | `true` if visitors can register as users.
-`$site.comments_per_page` | Number of comments per page.
-`$theme.url` | Absolute URL to the theme directory.
-`$theme.recent_posts` | An array of the 5 most recent blog posts.
-`$theme.pages_list` | An array of the site's pages.
-`$theme.archives_list` | An array of links to the monthly blog archives.
-`$theme.feeds` | Generates a `<link>` for each of your blog's RSS feeds.
-`$theme.stylesheets` | Generates a `<link>` for every file in the _stylesheets_ directory.
-`$theme.javascripts` | Generates a `<link>` for every file in the _javascripts_ directory.
-`$theme.load_time` | Total server load time to complete this page request.
-`$posts.prev_link` | Generates `<a>` tag for earlier posts in the index.
-`$posts.next_link` | Generates `<a>` tag for newer posts in the index.
-`$posts.paginated` | Object containing the posts for this page of the index.
-`$post.feather` | Name of the Feather responsible for rendering a blog post.
-`$post.id` | Unique identifier for a blog post.
-`$post.created_at` | Timestamp for the creation of a blog post.
-`$post.updated_at` | Timestamp for the most recent update of a blog post.
-`$post.url` | Permalink for a blog post.
-`$post.title` | Title of a blog post.
-`$post.previous.url` | Generates `<a>` tag for the previous post in chronological order.
-`$post.next.url` | Generates `<a>` tag for the next post in chronological order.
-`$page.id` | Unique identifier for a page.
-`$page.created_at` | Timestamp for the creation of a page.
-`$page.updated_at` | Timestamp for the most recent update of a page.
-`$page.url` | Permalink for a page.
-`$page.title` | Title of a page.
-`$page.public` | Can the page be viewed without permission?
-`$page.show_in_list` | Should the page be included in the pages list?
-`$route.action` | Current route action, e.g. "index" or "login".
-`$now` | Local time on the web server measured in seconds since the Unix Epoch.
-`$GET` | GET parameters sent by the web browser when the page was requested.
-`$POST` | POST parameters sent by the web browser when the page was requested.
-`$sql_queries`| Total number of SQL database queries to complete this page request.
-`$sql_debug`| Array of the SQL database queries made during this page request.
+`site.url` | Absolute URL to the blog.
+`site.name` | Name of the blog.
+`site.description` | Description of the blog.
+`site.feed_url` | RSS feed URL for the blog.
+`site.email` | Email address associated with the blog.
+`site.timezone` | Local timezone of the site.
+`site.can_register` | `true` if visitors can register as users.
+`site.comments_per_page` | Number of comments per page.
+`theme.url` | Absolute URL to the theme directory.
+`theme.recent_posts()` | Returns an array of the 5 most recent blog posts.
+`theme.related_posts(post)` | Returns an array of 5 blog posts related to the given post.
+`theme.pages_list()` | Returns an array of the site's pages.
+`theme.archives_list()` | Returns an array of links to the monthly blog archives.
+`theme.feeds` | Generates a `<link>` for each of your blog's RSS feeds.
+`theme.stylesheets` | Generates a `<link>` for every file in the _stylesheets_ directory.
+`theme.javascripts` | Generates a `<link>` for every file in the _javascripts_ directory.
+`theme.load_time` | Total server load time to complete this page request.
+`posts.prev_link()` | Generates `<a>` tag for earlier posts in the index.
+`posts.next_link()` | Generates `<a>` tag for newer posts in the index.
+`posts.paginated` | Object containing the posts for this page of the index.
+`post.feather` | Name of the Feather responsible for rendering a blog post.
+`post.id` | Unique identifier for a blog post.
+`post.created_at` | Timestamp for the creation of a blog post.
+`post.updated_at` | Timestamp for the most recent update of a blog post.
+`post.url` | The unique URL (slug) for a blog post.
+`post.url()` | Generates a fully qualified URL permalink for a blog post.
+`post.title` | Title of a blog post.
+`post.title()` | Generates a title for a blog post from the title (if any) or contents.
+`post.previous.url()` | Generates `<a>` tag for the previous post in chronological order.
+`post.next.url()` | Generates `<a>` tag for the next post in chronological order.
+`page.id` | Unique identifier for a page.
+`page.created_at` | Timestamp for the creation of a page.
+`page.updated_at` | Timestamp for the most recent update of a page.
+`page.url` | The unique URL (slug) for a page.
+`page.url()` | Generates a fully qualified URL permalink for a page.
+`page.title` | Title of a page.
+`page.public` | Can the page be viewed without permission?
+`page.show_in_list` | Should the page be included in the pages list?
+`route.action` | Current route action, e.g. "index" or "login".
+`now` | Local time on the web server measured in seconds since the Unix Epoch.
+`GET` | GET parameters sent by the web browser when the page was requested.
+`POST` | POST parameters sent by the web browser when the page was requested.
+`sql_queries`| Total number of SQL database queries to complete this page request.
+`sql_debug`| Array of the SQL database queries made during this page request.
