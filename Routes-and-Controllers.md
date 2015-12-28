@@ -81,7 +81,7 @@ The following statement will evaluate to `true` only if the current page is the 
 
 You can also use Twig statements to insert the correct URL for a particular action into your blog pages:
 
-    {% url "archive" %}
+    {{ url('archive') }}
 
 #### Actions in PHP
 
