@@ -1,4 +1,6 @@
-Twig is Chyrp Lite's template engine. The original version of Twig was created for Chyrp by [Armin Ronacher](https://github.com/mitsuhiko). Chyrp Lite has since integrated the standalone version of Twig maintained by [Fabien Potencier](https://github.com/twigphp). Latter versions of Twig have somewhat different syntax from the original version created for Chyrp, so be sure to read the extensive documentation for designers and developers available at the [Twig homepage](http://twig.sensiolabs.org) when creating new Twig templates or updating old ones.
+Twig is Chyrp Lite's template engine. The original version of Twig was created for Chyrp by [Armin Ronacher](https://github.com/mitsuhiko). Chyrp Lite has since integrated the standalone version of Twig maintained by [Fabien Potencier](https://github.com/twigphp). Be sure to read the extensive documentation for designers and developers available at the [Twig homepage](http://twig.sensiolabs.org) when creating new templates or updating old ones.
+
+Please read the [Twig Reference (Legacy)](Twig-Reference-(Legacy)) for further information on the version of Twig that shipped with Chyrp Lite's "Saxaul" and "Kordofan" releases.
 
 ## Nomenclature
 
