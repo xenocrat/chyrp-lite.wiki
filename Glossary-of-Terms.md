@@ -42,6 +42,10 @@ A widely-used JavaScript library that comes bundled with Chyrp Lite. [jQuery](ht
 
 A human-readable data serialization [format](http://www.json.org/) used by Chyrp Lite to store your blog's configuration and for importing/exporting users and groups.
 
+### Leaf
+
+Leaf is Chyrp Lite's [Twig](#twig) extension class. Leaf adds many useful functions and filters to the default set provided by the Twig template engine
+
 ### Linux
 
 A Unix-like computer operating system. [Linux](http://www.linux.org/) is commonly used as a platform for hosting web server software.
@@ -96,7 +100,7 @@ A trigger is a function invoked by Chyrp Lite at a certain point in time. Trigge
 
 ### Twig
 
-Chyrp Lites’s template engine, used to build themes. Read the [Twig Reference](Twig-Reference) to learn all about Twig.
+Twig is Chyrp Lite's template engine. Your site's pages are constructed by processing one or more template files known as __twigs__.
 
 ### Web server
 A computer connected to the internet that serves web pages to visitors on request, using [HTTP](http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol). The term "web server" can refer to the computer hardware or to the software that is responsible for serving the web pages.
