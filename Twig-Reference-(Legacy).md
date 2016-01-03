@@ -1,3 +1,9 @@
+----
+
+__This document provides information on the version of Twig integrated with Chyrp Lite's "Saxaul" and "Kordofan" releases. Please read the [Twig Reference](Twig-Reference) for further information on the version of Twig integrated with newer releases of Chyrp Lite.__
+
+----
+
 Twig is Chyrp Lite's template engine, created for Chyrp by [Armin Ronacher](https://github.com/mitsuhiko). The syntax in general is “similar to the Genshi text templates which in turn were inspired by Django which also inspired Jinja (all three of them python template engines) which inspired the Twig runtime environment.”
 
 ## Nomenclature
