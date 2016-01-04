@@ -26,17 +26,17 @@ Once a solution returns `true` the route will stop trying alternatives. It is th
 
 ## Custom Routes
 
-Custom routes tell Chyrp Lite to interpret a specific URL (relative to your install) as a particular action. Custom routes are defined in the file `config.json.php` which can be found in the `includes` folder of your Chyrp Lite installation.
+Custom routes tell Chyrp Lite to interpret a specific URL (relative to your install) as a particular action. Custom routes are defined in the file _config.json.php_ which can be found in the `includes` folder of your Chyrp Lite installation.
 
 #### Adding Custom Routes Manually
 
-To define a custom route manually, open the file `config.json.php` in a text editor and add your routes to the "routes" object in the file. For example, the following would tell Chyrp Lite to interpret  `http://yourdomain.com/blog` as the blog's __index__ action:
+To define a custom route manually, open the file _config.json.php_ in a text editor and add your routes to the "routes" object in the file. For example, the following would tell Chyrp Lite to interpret  http://yourdomain.com/blog as the blog's __index__ action:
 
     "routes": {
         "blog": "index"
     },
 
-Another example – interpret `http://yourdomain.com/stuff` as the __tag__ action and tell the Tags module to show posts tagged with “foo”:
+Another example – interpret http://yourdomain.com/stuff as the __tag__ action and tell the Tags module to show posts tagged with “foo”:
 
     "routes": {
         "stuff": "tag;name=foo"
