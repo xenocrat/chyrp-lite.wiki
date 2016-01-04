@@ -69,23 +69,35 @@ This image is a preview of the theme. Ideally the dimensions should be 256x192 o
 
 ## `javaScripts` / `js`
 
-The "javascripts" and "js" directories contain JavaScript files that will be loaded by the theme's pages.
+The _javascripts_ and _js_ directories contain JavaScript files that will be loaded by the theme's pages.
 
 ## `locale`
 
-The "locale" directory contains [localized](Extensions#localization) translations of text elements in the theme, providing themes with an easily extensible method to support multiple languages.
+The _locale_ directory contains [localized](Extensions#localization) translations of text elements in the theme, providing themes with an easily extensible method to support multiple languages.
 
 ## `layouts`
 
-The "layouts" directory contains `default.twig` that provides the container for every blog page rendered by Chyrp Lite.
+The _layouts_ directory contains _default.twig_ that provides the container for every blog page rendered by Chyrp Lite.
 
 ## `stylesheets` / `css`
 
-The "stylesheets" and "css" directories contain CSS files that will be loaded by the theme's pages.
+The _stylesheets_ and _css_ directories contain CSS files that will be loaded by the theme's pages. Any file named with a _.inc.css_ suffix will not be served to the visitor, allowing you to `@import` the file in one of your other stylesheets.
 
 ##### `all.css`
 
-This stylesheet will be used by every web browser.
+This stylesheet will be used by all devices.
+
+##### `print.css`
+
+This stylesheet will be used by print-based devices.
+
+##### `screen.css`
+
+This stylesheet will be used by screen-based devices.
+
+##### `speech.css`
+
+This stylesheet will be used by speech synthesizers.
 
 ---
 
@@ -123,7 +135,7 @@ This twig renders comments for your blog posts, if the comments module is enable
 
 ## `pages`
 
-The "pages" directory contains template twigs that extend `default.twig` in different contexts. If you add new pages to your blog, they can be given a unique appearance by adding a twig for them in this directory, using the naming convention "`page_url`.twig”.
+The _pages_ directory contains template twigs that extend _default.twig_ in different contexts. If you add new pages to your blog, they can be given a unique appearance by adding a twig for them in this directory, using the naming convention _<<page_url>>.twig_.
 
 ---
 
@@ -178,7 +190,7 @@ This twig is the template for a 404 (resource not found) error page.
 
 ## `feathers`
 
-The "feathers" directory contains twigs dedicated to various __Feathers__. Feathers are extensions that enable Chyrp Lite to support different content types in blog posts.
+The _feathers_ directory contains twigs dedicated to various __Feathers__. Feathers are extensions that enable Chyrp Lite to support different content types in blog posts.
 
 ---
 
@@ -233,7 +245,7 @@ This twig allows Chyrp Lite to render blog posts with attached files handled by 
 
 ## `forms`
 
-The "forms" directory contains twigs that contain HTML forms for various purposes.
+The _forms_ directory contains twigs that contain HTML forms for various purposes.
 
 ---
 
