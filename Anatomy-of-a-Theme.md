@@ -7,7 +7,6 @@ These are the minimum required items for a Chyrp Lite theme:
 * _name of theme_
     * _info.php_
     * _screenshot.png_
-
     * content
         * _comment.twig_
         * _post.twig_
