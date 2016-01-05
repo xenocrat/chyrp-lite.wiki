@@ -33,7 +33,7 @@ This returns the source for the excerpt. You do not need to do any truncation, i
 This returns the content for the feed entry.
 
 ## Feather Construct Functions
-There are a few functions that the `Feather` class provides to Feathers, mainly to be used in the `__construct()` or `__init()` function.
+There are a few functions that the `Feathers` class provides to Feathers, mainly to be used in the `__construct()` or `__init()` function.
 
 ##### $this->setField()
 
