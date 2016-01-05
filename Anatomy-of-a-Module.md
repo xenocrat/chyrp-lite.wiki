@@ -16,7 +16,7 @@ Modules are the most powerful and general-purpose of the four types of [extensio
 All of these functions are optional.
 
 ##### public function __init()
-This function is exactly like the `__construct()` function, but it’s only called after all of the Modules and Feathers are instantiated. It exists because otherwise, calling other Triggers in `__construct()` would be problematic because not every Module/Feather is ready to react.
+This function is called after all of the Modules and Feathers are instantiated. It exists because calling other Triggers in your module's `__construct()` function would be problematic because not every extension is ready to react.
 
 ##### public static function __install()
 This function is called when the Module is enabled. Use this for setting up configuration settings, creating database tables, adding group permissions, whatever you want.
@@ -28,7 +28,7 @@ In typical usage, `__uninstall()` drops any database tables (if `$confirm` is `t
 
 ## Module Construct Functions
 
-There are a few functions that the `Modules` class provides to Modules, mainly to be used in the `__construct()` function.
+There are a few functions that the `Modules` class provides to modules, mainly to be used in the `__construct()` function.
 
 ##### $this->addAlias()
 
