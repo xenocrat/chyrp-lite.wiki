@@ -4,13 +4,13 @@ Feathers enable Chyrp Lite to render different types of content in blog posts. M
 `__init(),` `__install()`, and `__uninstall()` are optional, but the rest are required.
 
 ##### __init()
-This function is exactly like the `__construct()` function, but it’s only called after all of the Modules and Feathers are instantiated. It exists because calling other Triggers in `__construct()` would be problematic because not every Module/Feather is ready to react.
+This function is called after all of the Modules and Feathers are instantiated. It exists because calling other Triggers in your feather's `__construct()` function would be problematic because not every extension is ready to react.
 
 ##### __install()
 This function is called when the Feather is enabled.
 
 ##### __uninstall($confirm = false)
-This function is called when the Feather is disabled. There is one possible argument, and that’s if your Feather has a _confirm_ [metadata item](Anatomy-of-info.php-Files#feathers); the argument will be a boolean of whether or not the user confirmed the dialogue.
+This function is called when the Feather is disabled. There is one possible argument, and that’s if your Feather has a `confirm` [metadata item](Anatomy-of-info.php-Files#feathers); the argument will be a boolean of whether or not the user confirmed the dialogue.
 
 ##### submit()
 This is the function called when submitting a post. Note that this controls the entirety of adding posts.
