@@ -22,7 +22,7 @@ This function is called after all of the Modules and Feathers are instantiated. 
 This function is called when the Module is enabled. Use this for setting up configuration settings, creating database tables, adding group permissions, whatever you want.
 
 ##### public static function __uninstall($confirm = false)
-This function is called when the Module is disabled. There is one possible argument, and that’s if your Module has a _confirm_ [metadata item](Anatomy-of-info.php-Files#modules); the argument will be a boolean of whether or not the user confirmed the dialogue.
+This function is called when the Module is disabled. There is one possible argument, and that’s if your Module has a `confirm` [metadata item](Anatomy-of-info.php-Files#modules); the argument will be a boolean of whether or not the user confirmed the dialogue.
 
 In typical usage, `__uninstall()` drops any database tables (if `$confirm` is `true`, but that’s up to you), removes configuration settings, and removes group permissions that the Module added.
 
