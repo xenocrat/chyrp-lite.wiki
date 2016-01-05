@@ -12,7 +12,7 @@ The name for [several techniques](http://en.wikipedia.org/wiki/Ajax_(programming
 
 ### Controller
 
-Handler for the URL. The two “default” controllers are Main ("/") and Admin ("/admin").
+Handler for URLs. The two built-in controllers are Main and Admin.
 
 ### Database
 
@@ -100,7 +100,7 @@ A trigger is a function invoked by Chyrp Lite at a certain point in time. Trigge
 
 ### Twig
 
-Twig is Chyrp Lite's template engine. Your site's pages are constructed by processing one or more template files known as __twigs__.
+Twig is Chyrp Lite's template engine. Your site's pages are constructed by processing one or more template files known as twigs.
 
 ### Web server
 A computer connected to the internet that serves web pages to visitors on request, using [HTTP](http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol). The term "web server" can refer to the computer hardware or to the software that is responsible for serving the web pages.
