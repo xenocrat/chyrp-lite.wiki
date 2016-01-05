@@ -1,4 +1,4 @@
-Chyrp Lite allows you to extend your blog with powerful themes that can radically alter its presentation and behaviour, using a purpose-built template engine named [__Twig__](Twig-Reference). Themes are added to Chyrp Lite by copying them into the _themes_ directory in the Chyrp Lite installation, where each theme should be located in its own subdirectory. A fresh install of Chyrp Lite comes with the default theme, Blossom.
+Chyrp Lite allows you to extend your blog with powerful themes that can radically alter its presentation and behaviour, using the [Twig](Twig-Reference) template engine. Themes are added to Chyrp Lite by copying them into the _themes_ directory in the Chyrp Lite installation, where each theme should be located in its own subdirectory. A fresh install of Chyrp Lite comes with three themes.
 
 ## Theme Structure
 
@@ -98,7 +98,7 @@ This stylesheet will be used by speech synthesizers.
 
 ##### _post.twig_
 
-This twig renders blog posts. It is extended by __Feathers__ that enable Chyrp Lite to support different content types.
+This twig renders blog posts. It is extended by whichever [Feather](Glossary-of-Terms#feather) was used to create the post.
 
 ##### _comment.twig_
 
@@ -106,7 +106,7 @@ This twig renders comments for your blog posts, if the comments module is enable
 
 ## _pages_
 
-The _pages_ directory contains template twigs that extend _default.twig_ in different contexts. If you add new pages to your blog, they can be given a unique appearance by adding a twig for them in this directory, using the naming convention _<<page_url>>.twig_.
+The _pages_ directory contains template twigs that extend _default.twig_ in different contexts. If you add new pages to your blog, they can be given a unique appearance by adding a twig for them in this directory, using the naming convention _\<\<page_url\>\>.twig_.
 
 ##### _view.twig_
 extends: _layouts/default.twig_
@@ -145,7 +145,7 @@ This twig is the template for a 404 (resource not found) error page.
 
 ## _feathers_
 
-The _feathers_ directory contains twigs dedicated to various __Feathers__. Feathers are extensions that enable Chyrp Lite to support different content types in blog posts.
+The _feathers_ directory contains twigs dedicated to various [Feathers](Glossary-of-Terms#feather).
 
 ##### _text.twig_
 extends: _content/post.twig_
