@@ -10,6 +10,7 @@ These are the minimum required items for a Chyrp Lite theme:
     * content
         * _comment.twig_
         * _post.twig_
+        * _preview.twig_
     * feathers
         * _audio.twig_
         * _link.twig_
@@ -103,6 +104,10 @@ This twig renders blog posts. It is extended by whichever [Feather](Glossary-of-
 ##### _comment.twig_
 
 This twig renders comments for your blog posts, if the comments module is enabled.
+
+##### _preview.twig_
+
+This twig renders previews in an iframe on the *Write* pages. The twig will be supplied the variable `content` containing the text to be previewed. The twig should display the text in an approximation of how a published post or page will appear.
 
 ## _pages_
 
