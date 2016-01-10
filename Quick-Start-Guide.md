@@ -6,7 +6,7 @@ Download the latest [stable release of Chyrp Lite](https://github.com/xenocrat/c
 
 ### Upload the Files
 
-Chyrp Lite can be installed in your server's [web root directory](http://httpd.apache.org/docs/current/mod/core.html#documentroot) or in a subdirectory of your choice. The web root is the directory containing the HTML file your server will display if a visitor goes to `http://www.yourdomain.com/` in a web browser. We'll be installing Chyrp Lite in a subdirectory named _chyrp_.
+Chyrp Lite can be installed in your server's [web root directory](http://httpd.apache.org/docs/current/mod/core.html#documentroot) or in a subdirectory of your choice. The web root is the directory containing the HTML file your server will display if a visitor goes to http://www.yourdomain.com/ in a web browser. We'll be installing Chyrp Lite in a subdirectory named _chyrp_.
 
 1. Via FTP or your preferred method, Create a _chyrp_ directory in your server's web root directory.
 2. Upload the contents of the _chyrp-lite-\[version\]_ folder on your computer to the _chyrp_ directory on your server.
@@ -22,13 +22,11 @@ The process of creating a new database is different depending on your administra
 
 ### Install Chyrp Lite
 
-Open your favourite desktop or mobile web browser. In your browser's address bar, type `http://www.yourdomain.com/chyrp/` to get started. You'll be greeted with Chyrp Lite's super simple installer:
+Open your favourite desktop or mobile web browser. In your browser's address bar, type http://www.yourdomain.com/chyrp/ to get started. You'll be greeted with Chyrp Lite's super simple installer:
 
 [![A screenshot of Chyrp Lite's super simple installer](images/install_lo-res.png)](images/install_hi-res.png)
 
-If Chyrp Lite discovers any problems that will prevent installation, error messages will be displayed at the top of this page. For each problem, Chyrp Lite will usually suggest a remedy; perform the actions and then reload this web page in your browser until Chyrp Lite has no more complaints.
-
-For example, you might be asked to create a [`.htaccess`](http://httpd.apache.org/docs/current/howto/htaccess.html) file in your _chyrp_ directory containing some specific content; this is literally a plain text file named ".htaccess" that the Apache software will discover and use to configure certain aspects of your website. If you are asked to [`CHMOD`](http://en.wikipedia.org/wiki/Chmod) a directory, this means you must adjust the permissions for that directory. Often you'll be asked to set the permissions so that all users have full permission to read, write, and execute.
+If Chyrp Lite discovers any problems that will prevent installation, error messages will be displayed at the top of this page. For each problem, Chyrp Lite might suggest a remedy; perform the actions and then reload this web page in your browser until Chyrp Lite has no more complaints. For example, if you are asked to [`CHMOD`](http://en.wikipedia.org/wiki/Chmod) a directory, this means you must adjust the permissions for that directory.
 
 Now we have everything in place, it's time to install Chyrp Lite.
 
