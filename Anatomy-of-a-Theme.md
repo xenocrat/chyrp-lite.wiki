@@ -107,7 +107,7 @@ This twig renders comments for your blog posts, if the comments module is enable
 
 ##### _preview.twig_
 
-This twig renders previews in an iframe on the *Write* pages. The twig will be supplied the variable `content` containing the text to be previewed. The twig should display the text in an approximation of how a published post or page will appear.
+This twig renders previews in an iframe on the __Write__ pages. The twig will be supplied the variable `content` containing the text to be previewed. The twig should display the text in an approximation of how a published post or page will appear.
 
 ## _pages_
 
