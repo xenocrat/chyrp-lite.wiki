@@ -14,7 +14,7 @@ Variable | Description
 `site.comments_per_page` | Number of comments per page.
 `theme.url` | Absolute URL to the theme directory.
 `theme.recent_posts()` | Returns an array of the 5 most recent blog posts.
-`theme.related_posts(post)` | Returns an array of 5 blog posts related to the given post.
+`theme.related_posts(post)` | Returns an array of 5 posts related to the supplied post.
 `theme.pages_list()` | Returns an array of the site's pages.
 `theme.archives_list()` | Returns an array of links to the monthly blog archives.
 `theme.feeds` | Generates a `<link>` for each of your blog's RSS feeds.
@@ -48,3 +48,4 @@ Variable | Description
 `POST` | POST parameters sent by the web browser when the page was requested.
 `sql_queries`| Total number of SQL database queries to complete this page request.
 `sql_debug`| Array of the SQL database queries made during this page request.
+`reason` | Defined and contains an error message if an expected variable is undefined.
