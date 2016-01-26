@@ -4,32 +4,6 @@ The original Twig template engine was created for Chyrp by [Armin Ronacher](http
 
 Please read the [Twig Reference (Legacy)](Twig-Reference-(Legacy)) for further information on the version of Twig integrated with Chyrp Lite's "Saxaul" and "Kordofan" releases.
 
-## Syntax
-
-Here’s a an example of the syntax used by Twig for performing various functions:
-
-    <!DOCTYPE HTML>
-    {# This is a comment #}
-    <title>{% block title %}Page Title Goes Here{% endblock %}</title>
-    {% if show_navigation %}
-    <nav>
-      <ul>
-      {% for item in navigation %}
-        <li><a href="{{ item.href | fix }}"> {{ item.caption }}</a></li>
-      {% endfor %}
-      </ul>
-    </nav>
-    {% endif %}
-    <article>
-    {% block body %}
-    {% for article in articles %}
-    {{ article.title }}
-    {% else %}
-    There aren't any articles!
-    {% endfor %}
-    {% endblock %}
-    </article>
-
 ## Leaf
 
 Leaf is Chyrp Lite's Twig extension class. Leaf adds many useful functions and filters to the default set provided by the Twig template engine:
