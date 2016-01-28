@@ -12,13 +12,13 @@ Leaf is Chyrp Lite's Twig extension class. Leaf adds many useful functions and f
 
 Name | Description
 -------- | -----------
-`url` | Return the fully qualified URL for the supplied action.
-`admin_url` | Return the admin URL for the supplied action and/or parameters.
-`self_url` | Return the URL of the current page.
-`module_enabled` | Return `true` if the supplied module is enabled.
-`feather_enabled` | Return `true` if the supplied feather is enabled.
-`password_strength` | Returns a numeric score for strength of the supplied password.
-`paginate` | Paginate the supplied array.
+`url()` | Return the fully qualified URL for the supplied action.
+`admin_url()` | Return the admin URL for the supplied action and/or parameters.
+`self_url()` | Return the URL of the current page.
+`module_enabled()` | Return `true` if the supplied module is enabled.
+`feather_enabled()` | Return `true` if the supplied feather is enabled.
+`password_strength()` | Returns a numeric score for strength of the supplied password.
+`paginate()` | Paginate the supplied array.
 
 Modules may also provide Twig functions as callable methods in the form `twig_<<name>>()`.
 
