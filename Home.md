@@ -3,3 +3,6 @@ Make sure your server setup meets the minimum [requirements](Requirements-and-Pr
 
 ## Further reading
 This wiki contains comprehensive documentation for users and developers. If you want to modify or create a theme, start by reading [Tour of a Theme](Tour-of-a-theme). If you want to create a Feather or Module, start by reading [Anatomy of a Module](Anatomy-of-a-Module) and [Anatomy of a Feather](Anatomy-of-a-Feather).
+
+## Did you know?
+Chyrp Lite's release code names are all species of Sparrow, a very social little bird.
