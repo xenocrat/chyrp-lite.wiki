@@ -1,3 +1,5 @@
+Welcome to the documentation wiki for Chyrp Lite, an ultra-lightweight blogging engine.
+
 ## Get me started!
 Make sure your server setup meets the minimum [requirements](Requirements-and-Procedures) and then read the [Quick Start Guide](Quick-Start-Guide) for step-by-step illustrated instructions to get you blogging. You can find definitions for terms commonly used throughout this wiki in the [Glossary of Terms](Glossary-of-Terms).
 
