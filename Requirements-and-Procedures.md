@@ -3,13 +3,10 @@
 * PHP 5.3.2+
 * MySQL:
   - MySQL 4.1+
-  - MySQLi or PDO
+  - [MySQLi](http://php.net/manual/en/book.mysqli.php) or [PDO](http://php.net/manual/en/ref.pdo-sqlite.php)
 * SQLite:
   - SQLite 3+
-  - PDO
-* PostgreSQL:
-  - PostgreSQL 7.1+
-  - PDO
+  - [PDO](http://php.net/manual/en/ref.pdo-sqlite.php)
 
 ## Installation
 You can install Chyrp Lite in four steps:
