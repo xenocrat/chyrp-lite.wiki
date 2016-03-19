@@ -52,13 +52,13 @@ Multiple comma-separated routes can be added to the object:
 
 #### Adding Custom Routes Programatically
 
-Modules can add a custom route by calling the `add()` method of the Route class. When a route is added programatically, it will be saved to `config.json.php` therefore routes should be added one time only in your module's [`__install()`](Anatomy-of-a-Module#public-static-function-__install) function and removed in the [`__uninstall()`](Anatomy-of-a-Module#public-static-function-__uninstall) function. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php#L10) module for an example:
+Modules can add a custom route by calling the `add()` method of the Route class. When a route is added programatically, it will be saved to `config.json.php` therefore routes should be added one time only in your module's [`__install()`](Anatomy-of-a-Module#public-static-function-__install) function and removed in the [`__uninstall()`](Anatomy-of-a-Module#public-static-function-__uninstall) function. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php) module for an example:
 
     Route::current()->add("tag/(name)/", "tag");
 
 As part of the routing process, the route will search for [trigger](Introduction-to-Triggers) functions with names that match the current controller and action. The Tags module implements a `main_tag()` trigger function to enable it to respond when the __Main__ controller is initiated with the __tag__ action.
 
-If your module adds custom routes it should also implement the `parse_urls($urls)` function. This function provides the controller with a regular expression it can use to parse your custom route, to determine if the URL is intended for you and also to translate a prettified "clean" URL into a "dirty" argument set. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php#L120) module for an example:
+If your module adds custom routes it should also implement the `parse_urls($urls)` function. This function provides the controller with a regular expression it can use to parse your custom route, to determine if the URL is intended for you and also to translate a prettified "clean" URL into a "dirty" argument set. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php) module for an example:
 
     public function parse_urls($urls) {
         $urls["|/tag/([^/]+)/|"] = "/?action=tag&name=$1";
