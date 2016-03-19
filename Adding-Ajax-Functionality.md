@@ -9,6 +9,7 @@ The routing process is as follows:
 1. Offer request to core ajax functions for processing.
 2. Call `ajax()` trigger functions in enabled modules.
 3. Call `$_POST['action']` trigger functions in enabled modules.
+4. Report a 400 error if no responders are found.
 
 ## Responding to Ajax Requests
 
@@ -20,10 +21,10 @@ Adding an `ajax()` trigger function to your module will allow it to intercept al
 
 Throwing errors can impede the functionality of other modules by terminating the routing process, therefore your trigger function should remain silent when encountering an anomalous request. If your module needs to be able to throw errors in response to anomalous requests, you should create a trigger function to respond to your unique route action (see below).
 
-On success your trigger function should return the requested object.
+On success your trigger function should return the requested object and then `exit`.
 
 #### With a Route Action
 
 By providing a unique route action in your ajax [POST request](http://en.wikipedia.org/wiki/POST_(HTTP)), you can ensure exclusive access to the request for your module. Adding an `ajax_foobarbaz()` trigger function to your module will enable it to respond to requests sent with `$_POST['action'] == foobarbaz`.
 
-Your trigger function should return an appropriate response object to your JavaScript on either success or failure.
+Your trigger function should return an appropriate response object to your JavaScript on either success or failure, and then `exit`.
