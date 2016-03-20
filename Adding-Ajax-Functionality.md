@@ -9,7 +9,7 @@ The routing process is as follows:
 1. Offer request to core ajax functions for processing.
 2. Call `ajax()` trigger functions in enabled modules.
 3. Call `$_POST['action']` trigger functions in enabled modules.
-4. Report a 400 error if no responders are found.
+4. Serve a 400 error if no responders are found.
 
 ## Responding to Ajax Requests
 
