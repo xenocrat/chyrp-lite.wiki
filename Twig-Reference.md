@@ -35,16 +35,16 @@ Name | Description
 `decamelize` | Remove camelcase from a string.
 `depluralize` | Undo pluralization.
 `download` | Return a download link for a file in the uploads directory.
-`fix` | Escape HTML, and optionally quotes, in the string.
+`fix` | Neutralize HTML, and optionally quotes, in the string.
 `filesizeformat` | Takes a number of bytes and displays it as "n KB", "n MB", or "n GB".
 `gravatar` | Retrieve an avatar image for the user, optionally within an `<img>` tag.
 `inspect` | Does `var_export()` on the variable and displays the result for inspection.
 `match` | Does a `preg_match()` on the subject with the supplied pattern or array of patterns.
 `normalize` | Convert all excessive whitespace (including linebreaks) into a single space.
-`oneof` | Returns the first of the supplied values that is not empty.
+`oneof` | Returns the first of the supplied values that has a substantial value.
 `pluralize` | Return the pluralization of a string, or if the supplied number is 1, don’t pluralize.
 `repeat` | Repeat the string n times.
-`sanitize` | Remove special characters from a string.
+`sanitize` | Remove troublesome characters from a string, typically for class names.
 `sanitize_html` | Disable scripts and obnoxious attributes in HTML.
 `selected` | Outputs a HTML `selected` attribute if the subject matches any of the supplied arguments.
 `strftimeformat` | Format the timestamp using standard [strftime rules](http://php.net/strftime).
