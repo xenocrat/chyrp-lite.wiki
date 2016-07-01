@@ -1,26 +1,43 @@
 The file [helpers.php](https://github.com/xenocrat/chyrp-lite/blob/master/includes/helpers.php) contains a cornucopia of useful helper functions to assist feather and module development. Each function is fully documented in the source file.
 
+### Sessions
+
 Name | Description
 -------- | -----------
- | __Sessions:__
 `logged_in()` | Returns whether or not the visitor is logged in.
 `same_origin()` | Returns whether or not the request was referred from another resource on this site.
- | __Routing:__
+
+### Routing
+
+Name | Description
+-------- | -----------
 `redirect()` | Redirects to the supplied URL and exits immediately.
 `show_403()` | Shows an error message with a 403 HTTP header.
 `show_404()` | Shows an error message with a 404 HTTP header.
-`url()` | Mask for `Route->url()`.
+`url()` | Mask for `Route->url()`. Use it to generate the URL for a supplied action e.g. `url('controls')`.
 `self_url()` | Returns the current URL.
 `admin_url()` | Generates an admin URL from the supplied components.
- | __Localization:__
+
+### Localization
+
+Name | Description
+-------- | -----------
 `__()` | Translates a string using PHP-gettext.
 `_p()` | Translates a plural (or not) form of a string.
-`_f()` | Translates a string with sprintf() formatting.
- | __Time/Date:__
+`_f()` | Translates a string with `sprintf()` formatting.
+
+### Time/Date
+
+Name | Description
+-------- | -----------
 `when()` | Formats a string that isn't a regular time() value.
 `datetime()` | Formats datetime for MySQL queries.
 `now()` | Alias to `strtotime`, for prettiness like now("+1 day").
- | __Variable Manipulation:__
+
+### Variable Manipulation
+
+Name | Description
+-------- | -----------
 `fallback()` | Sets the supplied variable if it is not already set, using the supplied arguments as candidates.
 `oneof()` | Crawls the supplied set of arguments in search of a candidate that has a substantial value.
 `token()` | Salt and hash a unique token using the supplied data.
@@ -32,7 +49,11 @@ Name | Description
 `list_notate()` | Notates an array as a list of things.
 `comma_sep()` | Converts a comma-seperated string into an array of the listed values.
 `keywords()` | Parse keyword searches for values in specific database columns.
- | __String Manipulation:__
+
+### String Manipulation
+
+Name | Description
+-------- | -----------
 `pluralize()` | Pluralizes a word.
 `depluralize()` | Singularizes a word.
 `normalize()` | Attempts to normalize all newlines and whitespace into single spaces.
@@ -43,27 +64,47 @@ Name | Description
 `unfix()` | Undoes neutralization of HTML and quotes in strings.
 `sanitize()` | Sanitizes a string of troublesome characters, typically for use in URLs.
 `sanitize_html()` | Sanitize HTML to disable scripts and obnoxious attributes.
- | __Remote Fetches:__
+
+### Remote Fetches
+
+Name | Description
+-------- | -----------
 `get_remote()` | Retrieve the contents of a URL.
 `grab_urls()` | Crawls a string and grabs hyperlinks from it.
- | __Modules and Feathers:__
+
+### Modules and Feathers
+
+Name | Description
+-------- | -----------
 `module_enabled()` | Determines if a module is currently enabled.
 `feather_enabled()` | Determines if a feather is currently enabled.
 `cancel_module()` | Temporarily declares a module cancelled (disabled).
 `cancel_feather()` | Temporarily declares a feather cancelled (disabled).
- | __Upload Management:__
+
+### Upload Management
+
+Name | Description
+-------- | -----------
 `upload()` | Validates and moves an uploaded file to the uploads directory.
 `upload_from_url()` | Copy a file from a remote URL to the uploads directory.
 `uploaded()` | Generates an absolute URL or filesystem path to an uploaded file.
 `upload_tester()` | Tests uploaded file information to determine if the upload was successful.
 `unique_filename()` | Generates a unique name for the supplied file in the uploads directory.
- | __Input Validation and Processing:__
+
+### Input Validation and Processing
+
+Name | Description
+-------- | -----------
 `password_strength()` | Award a numeric score for the strength of a password.
 `is_url()` | Does the string look like a web URL?
 `add_scheme()` | Prefixes a URL with a scheme if none was detected.
 `is_email()` | Does the string look like an email address?
 `get_gravatar()` | Get either a Gravatar URL or complete image tag for a specified email address.
- | __Responding to Requests:__
+
+### Responding to Requests
+
+Name | Description
+-------- | -----------
 `json_set()` | JSON encodes a value and checks for errors.
 `json_get()` | JSON decodes a value and checks for errors.
 `json_response()` | Sends a structured JSON response and exits immediately.
