@@ -22,7 +22,7 @@ Name | Description
 
 Name | Description
 -------- | -----------
-`__()` | Translates a string using PHP-gettext.
+`__()` | Translates a string using PHP-gettext. Returns the original string if no translation was found.
 `_p()` | Translates a plural (or not) form of a string.
 `_f()` | Translates a string with `sprintf()` formatting.
 
@@ -30,9 +30,9 @@ Name | Description
 
 Name | Description
 -------- | -----------
-`when()` | Formats a string that isn't a regular time() value.
+`when()` | Formats a string that isn't a regular `time()` value.
 `datetime()` | Formats datetime for MySQL queries.
-`now()` | Alias to `strtotime`, for prettiness like now("+1 day").
+`now()` | Alias to `strtotime`, for prettiness like `now("+1 day")`.
 
 ### Variable Manipulation
 
@@ -69,7 +69,7 @@ Name | Description
 
 Name | Description
 -------- | -----------
-`get_remote()` | Retrieve the contents of a URL.
+`get_remote()` | Retrieve the contents of a URL, using whatever method is available in the current environment.
 `grab_urls()` | Crawls a string and grabs hyperlinks from it.
 
 ### Modules and Feathers
