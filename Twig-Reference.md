@@ -6,19 +6,21 @@ Please read the [Twig Reference (Legacy)](Twig-Reference-(Legacy)) for further i
 
 ## Leaf
 
-Leaf is Chyrp Lite's Twig extension class. Leaf adds many useful functions and filters to the default set provided by the Twig template engine:
+[Leaf](https://github.com/xenocrat/chyrp-lite/blob/master/includes/lib/Leaf.php) is Chyrp Lite's Twig extension class. Leaf adds many useful functions and filters to the default set provided by the Twig template engine:
 
 ### Functions
 
 Name | Description
 -------- | -----------
-`url()` | Return the fully qualified URL for the supplied action.
 `admin_url()` | Return the admin URL for the supplied action and/or parameters.
-`self_url()` | Return the URL of the current page.
-`module_enabled()` | Return `true` if the supplied module is enabled.
 `feather_enabled()` | Return `true` if the supplied feather is enabled.
+`is_url()` | Does the string look like a web URL?
+`is_email()` | Does the string look like an email address?
+`module_enabled()` | Return `true` if the supplied module is enabled.
 `password_strength()` | Returns a numeric score for strength of the supplied password.
 `paginate()` | Paginate the supplied array.
+`self_url()` | Return the URL of the current page.
+`url()` | Return the fully qualified URL for the supplied action.
 
 Modules may also provide Twig functions as callable methods in the form `twig_<<name>>()`.
 
@@ -26,6 +28,7 @@ Modules may also provide Twig functions as callable methods in the form `twig_<<
 
 Name | Description
 ---- | -----------
+`add_scheme` | Prefixes a URL with a scheme if none was detected.
 `camelize` | Convert string to camelcase.
 `checked` | Outputs a HTML `checked` attribute if the subject evaluates to `true`.
 `contains` | Searches a string, array, or object and returns `true` if it contains the supplied string.
