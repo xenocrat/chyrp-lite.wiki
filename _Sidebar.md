@@ -16,6 +16,7 @@
 
 ## Development:
 * [Debug and Tester Modes](https://github.com/xenocrat/chyrp-lite/wiki/Debug-and-Tester-Modes)
+* [Introduction to Helpers](https://github.com/xenocrat/chyrp-lite/wiki/Introduction-to-Helpers)
 * [Anatomy of info.php Files](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-info.php-Files)
 * [Anatomy of a Feather](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-a-Feather)
 * [Anatomy of a Module](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-a-Module)
