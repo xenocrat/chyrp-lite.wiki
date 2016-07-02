@@ -1,4 +1,4 @@
-The file [helpers.php](https://github.com/xenocrat/chyrp-lite/blob/master/includes/helpers.php) contains a cornucopia of useful helper functions to assist feather and module development. Each function is fully documented in the source file.
+The file _[helpers.php](https://github.com/xenocrat/chyrp-lite/blob/master/includes/helpers.php)_ contains a cornucopia of useful helper functions to assist feather and module development. Each function is fully documented in the source file.
 
 ### Sessions
 
@@ -14,7 +14,7 @@ Name | Description
 `redirect()` | Redirects to the supplied URL and exits immediately.
 `show_403()` | Shows an error message with a 403 HTTP header.
 `show_404()` | Shows an error message with a 404 HTTP header.
-`url()` | Mask for `Route->url()`. Use it to generate the URL for a supplied action e.g. `url('controls')`.
+`url()` | Generate the URL for a supplied action e.g. `url('controls')`.
 `self_url()` | Returns the current URL.
 `admin_url()` | Generates an admin URL from the supplied components.
 
@@ -22,9 +22,9 @@ Name | Description
 
 Name | Description
 -------- | -----------
-`__()` | Translates a string using PHP-gettext. Returns the original string if no translation was found.
-`_p()` | Translates a plural (or not) form of a string.
-`_f()` | Translates a string with `sprintf()` formatting.
+[`__()`](Localizing-Extensions#__text-domain) | Translates a string using PHP-gettext (see [Localizing Extensions](Localizing-Extensions) for more information)
+[`_p()`](Localizing-Extensions#_psingle-plural-number-domain) | Translates a plural (or not) form of a string.
+[`_f()`](Localizing-Extensions#_fstring-args-domain) | Translates a string with `sprintf()` formatting.
 
 ### Time/Date
 
