@@ -13,19 +13,18 @@ Name | Description
 -------- | -----------
 `admin_url()` | Generates an admin URL from the supplied components.
 `redirect()` | Redirects to the supplied URL and exits immediately.
+`self_url()` | Returns the current URL.
 `show_403()` | Shows an error message with a 403 HTTP header.
 `show_404()` | Shows an error message with a 404 HTTP header.
-`self_url()` | Returns the current URL.
 `url()` | Generate the URL for a supplied action e.g. `url('controls')`.
 
 ### Localization
 
 Name | Description
 -------- | -----------
-[`__()`](Localizing-Extensions#__text-domain) | Translates a string using PHP-gettext (see [Localizing Extensions](Localizing-Extensions))
+[`__()`](Localizing-Extensions#__text-domain) | Translates a string using PHP-gettext. See [Localizing Extensions](Localizing-Extensions) for more information on localization.
 [`_f()`](Localizing-Extensions#_fstring-args-domain) | Translates a string with `sprintf()` formatting.
 [`_p()`](Localizing-Extensions#_psingle-plural-number-domain) | Translates a plural (or not) form of a string.
-
 
 ### Time/Date
 
@@ -98,9 +97,9 @@ Name | Description
 -------- | -----------
 `add_scheme()` | Prefixes a URL with a scheme if none was detected.
 `get_gravatar()` | Get either a Gravatar URL or complete image tag for a specified email address.
-`is_email()` | Does the string look like an email address?
-`is_url()` | Does the string look like a web URL?
-`password_strength()` | Award a numeric score for the strength of a password.
+`is_email()` | Does the string look like an email address? `isEmail()` is the client-side equivalent.
+`is_url()` | Does the string look like a web URL? `isURL()` is the client-side equivalent.
+`password_strength()` | Award a numeric score for the strength of a password. `passwordStrength()` is the client-side equivalent.
 
 ### Responding to Requests
 
@@ -108,6 +107,6 @@ Name | Description
 -------- | -----------
 `correspond()` | Send an email correspondence to a user about an action we took.
 `file_attachment()` | Send a file attachment to the visitor.
-`json_response()` | Sends a structured JSON response and exits immediately.
+`json_response()` | Sends a structured JSON response and exits immediately. See [Adding Ajax Functionality](Adding-Ajax-Functionality) for more on responding to ajax requests.
 `json_get()` | JSON decodes a value and checks for errors.
 `json_set()` | JSON encodes a value and checks for errors.
