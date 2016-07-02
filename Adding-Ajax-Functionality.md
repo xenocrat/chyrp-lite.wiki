@@ -28,3 +28,7 @@ On success your trigger function should return the requested object and then `ex
 By providing a unique route action in your ajax [POST request](http://en.wikipedia.org/wiki/POST_(HTTP)), you can ensure exclusive access to the request for your module. Adding an `ajax_foobarbaz()` trigger function to your module will enable it to respond to requests sent with `$_POST['action'] == foobarbaz`.
 
 Your trigger function should return an appropriate response object to your JavaScript on either success or failure, and then `exit`.
+
+## JSON responses
+
+Module authors are encouraged to use the [helper function](Introduction-to-Helpers#responding-to-requests) `json_response()` when responding to ajax requests. `json_response()` encodes a response object containing two properties: `text` and `data`. Authors are encouraged to always populate the text property with a human-readable response message. The data property can contain any arbitrary JSON encodable data.
