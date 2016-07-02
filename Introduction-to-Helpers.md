@@ -22,7 +22,7 @@ Name | Description
 
 Name | Description
 -------- | -----------
-[`__()`](Localizing-Extensions#__text-domain) | Translates a string using PHP-gettext (see [Localizing Extensions](Localizing-Extensions) for more information)
+[`__()`](Localizing-Extensions#__text-domain) | Translates a string using PHP-gettext (see [Localizing Extensions](Localizing-Extensions))
 [`_p()`](Localizing-Extensions#_psingle-plural-number-domain) | Translates a plural (or not) form of a string.
 [`_f()`](Localizing-Extensions#_fstring-args-domain) | Translates a string with `sprintf()` formatting.
 
