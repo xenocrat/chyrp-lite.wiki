@@ -4,14 +4,11 @@ Chyrp Lite allows you to extend your blog with powerful themes that can radicall
 
 These are the minimum required items for a Chyrp Lite theme:
 
-* _name of theme_
-    * _info.php_
-    * _screenshot.png_
-    * content
-        * _comment.twig_
+* theme
+    * _[content](#content)_
         * _post.twig_
         * _preview.twig_
-    * feathers
+    * _[feathers](#feathers)_
         * _audio.twig_
         * _link.twig_
         * _photo.twig_
@@ -19,28 +16,19 @@ These are the minimum required items for a Chyrp Lite theme:
         * _text.twig_
         * _uploader.twig_
         * _video.twig_
-    * forms
-        * comment
-            * _edit.twig_
-            * _new.twig_
-        * post
-            * _edit.twig_
+    * _[forms](#forms)_
         * user
             * _controls.twig_
             * _login.twig_
             * _lost_password.twig_
             * _register.twig_
-    * images
-        * _content not required_
-    * javascripts
+    * _[info.php](#infophp)_
+    * _[javascripts](#javascripts-or-js)_
         * JavaScript files.
-    * js
-        * JavaScript files.
-    * layouts
+    * _[layouts](#layouts)_
         * _default.twig_
-    * locale
-        * __content not required__
-    * pages
+    * _[pages](#pages)_
+        * _403.twig_
         * _404.twig_
         * _archive.twig_
         * _drafts.twig_
@@ -48,9 +36,8 @@ These are the minimum required items for a Chyrp Lite theme:
         * _page.twig_
         * _search.twig_
         * _view.twig_
-    * css
-        * CSS files.
-    * stylesheets
+    * _[screenshot.png](#screenshotpng)_
+    * _[stylesheets](#stylesheets-or-css)_
         * CSS files.
 
 ## Metadata
@@ -63,51 +50,9 @@ This file contains attribution and version information that Chyrp Lite will disp
 
 This image is a preview of the theme. Ideally the dimensions should be 256x192 or multiples thereof.
 
-## _javaScripts_ or _js_
-
-The _javascripts_ and _js_ directories contain JavaScript files that will be loaded by the theme's pages.
-
-## _locale_
-
-The _locale_ directory contains [localized](Extensions#localization) translations of text elements in the theme, providing themes with an easily extensible method to support multiple languages.
-
 ## _layouts_
 
 The _layouts_ directory contains _default.twig_ that provides the container for every blog page rendered by Chyrp Lite.
-
-## _stylesheets_ or _css_
-
-The _stylesheets_ and _css_ directories contain CSS files that will be loaded by the theme's pages. Any file named with a _.inc.css_ suffix will not be served to the visitor, allowing you to `@import` the file in one of your other stylesheets.
-
-##### _all.css_
-
-This stylesheet will be used by all devices.
-
-##### _screen.css_
-
-This stylesheet will be used by screen-based devices.
-
-##### _print.css_
-
-This stylesheet will be used by print-based devices.
-
-##### _speech.css_
-
-This stylesheet will be used by speech synthesizers.
-
-## _content_
-
-##### _post.twig_
-
-This twig renders blog posts. It is extended by whichever [Feather](Glossary-of-Terms#feather) was used to create the post.
-
-##### _comment.twig_
-
-This twig renders comments for your blog posts, if the comments module is enabled.
-
-##### _preview.twig_
-
-This twig renders previews in an iframe on the __Write__ pages. The twig will be supplied the variable `content` containing the text to be previewed. The twig should display an approximation of how the text will appear in a published post or page.
 
 ## _pages_
 
@@ -143,10 +88,25 @@ extends: _layouts/default.twig_
 
 This twig is the template for a page that displays a chronological archive of blog posts.
 
+##### _403.twig_
+extends: _layouts/default.twig_
+
+This twig is the template for a 403 (forbidden) error page.
+
 ##### _404.twig_
 extends: _layouts/default.twig_
 
 This twig is the template for a 404 (resource not found) error page.
+
+## _content_
+
+##### _post.twig_
+
+This twig renders blog posts. It is extended by whichever [Feather](Glossary-of-Terms#feather) was used to create the post.
+
+##### _preview.twig_
+
+This twig renders previews in an iframe on the __Write__ pages. The twig should display an approximation of how the text will appear in a published post or page.
 
 ## _feathers_
 
@@ -191,18 +151,6 @@ This twig allows Chyrp Lite to render blog posts with attached files handled by 
 
 The _forms_ directory contains twigs that contain HTML forms for various purposes.
 
-##### _comment/new.twig_
-
-This twig allows visitors to comment on blog posts.
-
-##### _comment/edit.twig_
-
-This twig allows visitors and moderators to perform in-place edits on comments.
-
-##### _post/edit.twig_
-
-This twig allows a logged-in user to perform in-place edits on their blog posts.
-
 ##### _user/register.twig_
 extends: _layouts/default.twig_
 
@@ -222,3 +170,27 @@ This twig allows a registered user to reset their password.
 extends: _layouts/default.twig_
 
 This twig allows a registered user to change various details, including their password.
+
+## _javascripts_ (or _js_)
+
+The _javascripts_ and _js_ directories contain JavaScript files that will be loaded by the theme's pages.
+
+## _stylesheets_ (or _css_)
+
+The _stylesheets_ and _css_ directories contain CSS files that will be loaded by the theme's pages. Any file named with a _.inc.css_ suffix will not be served to the visitor, allowing you to `@import` the file in one of your other stylesheets.
+
+##### _all.css_
+
+This stylesheet will be used by all devices.
+
+##### _screen.css_
+
+This stylesheet will be used by screen-based devices.
+
+##### _print.css_
+
+This stylesheet will be used by print-based devices.
+
+##### _speech.css_
+
+This stylesheet will be used by speech synthesizers.
