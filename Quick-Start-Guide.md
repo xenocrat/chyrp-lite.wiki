@@ -6,7 +6,7 @@ Download the latest [stable release of Chyrp Lite](https://github.com/xenocrat/c
 
 ### Upload the Files
 
-Chyrp Lite can be installed in your server's [web root directory](http://httpd.apache.org/docs/current/mod/core.html#documentroot) or in a subdirectory of your choice. The web root is the directory containing the HTML file your server will display if a visitor goes to http://www.yourdomain.com/ in a web browser. We'll be installing Chyrp Lite in a subdirectory named _chyrp_.
+Chyrp Lite can be installed in your server's [web root directory](http://httpd.apache.org/docs/current/mod/core.html#documentroot) or in a subdirectory of your choice. The web root is the directory containing the HTML file your server will display if a visitor types \[your domain\] into the address bar of a web browser. We'll be installing Chyrp Lite in a subdirectory named _chyrp_.
 
 1. Via FTP or your preferred method, Create a _chyrp_ directory in your server's web root directory.
 2. Upload the contents of the _chyrp-lite-\[version\]_ folder on your computer to the _chyrp_ directory on your server.
@@ -22,7 +22,7 @@ The process of creating a new database is different depending on your administra
 
 ### Install Chyrp Lite
 
-Open your favourite desktop or mobile web browser. In your browser's address bar, type http://www.yourdomain.com/chyrp/ to get started. You'll be greeted with Chyrp Lite's super simple installer:
+Open your favourite desktop or mobile web browser. In your browser's address bar, type \[your domain\]/chyrp/ to get started. You'll be greeted with Chyrp Lite's super simple installer:
 
 [![A screenshot of Chyrp Lite's super simple installer](images/install_lo-res.png)](images/install_hi-res.png)
 
