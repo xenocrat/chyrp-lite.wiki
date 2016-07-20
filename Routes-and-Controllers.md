@@ -23,7 +23,7 @@ The ultimate aim of routing is to determine an action: the action corresponds to
 * Route gives the controller the opportunity to determine the action.
 * Route loops through all potential actions until one returns `true`.
 
-Once a solution returns `true` the Route class will stop trying alternatives. The responding function uses the controller to display the page for the visitor. If Route tries all the possibilities and all return `false` it will direct the visitor to a fallback page or the 404 (not found) error page as a last resort.
+Once a solution returns something equating to `true` the Route class will stop trying alternatives. The responding function uses the controller to display the page for the visitor. If Route tries all the possibilities and all return `false` it will direct the visitor to a fallback page or the 404 (not found) error page as a last resort.
 
 ## Custom Routes
 
