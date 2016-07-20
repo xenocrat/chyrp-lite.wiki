@@ -82,9 +82,9 @@ A widely used server-side scripting language. Chyrp Lite is written in [PHP](htt
 
 An entry in your weblog. Each blog post is a discrete piece of content and can be viewed as part of the blog index or in isolation. Posts can include various media such as text, images, audio etc.
 
-### Routes
+### Route
 
-The logic that analyses the URL requested by a visitor, and takes them to the page where it thinks they want to go. Interlinked with the Controller.
+The logic that matches the URL requested by a visitor with the page where they want to go. Interlinked with the Controller.
 
 ### Theme
 
