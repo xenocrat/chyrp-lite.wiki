@@ -27,17 +27,17 @@ Once a potential action returns a value that evaluates to `true` the Route class
 
 ## Custom Routes
 
-Custom routes tell Chyrp Lite to interpret a specific URL (relative to your install) as a particular combination of action and parameters. Custom routes are defined in the file _config.json.php_ which can be found in the `includes` folder of your Chyrp Lite installation.
+Custom routes tell Chyrp Lite to interpret a specific URL (relative to your install) as a particular combination of action and parameters. Custom routes are defined in the file _config.json.php_ in the _includes_ folder of your Chyrp Lite installation.
 
 #### Adding Custom Routes Manually
 
-To define a custom route manually, open the file _config.json.php_ in a text editor and add your routes to the "routes" object in the file. For example, the following would tell Chyrp Lite to interpret  http://yourdomain.com/blog as the blog's __index__ action:
+To define a custom route manually, open the file _config.json.php_ in a text editor and add your routes to the "routes" object in the file. For example, the following would tell Chyrp Lite to interpret  \[your domain\]/blog as the blog's __index__ action:
 
     "routes": {
         "blog": "index"
     },
 
-Another example – interpret http://yourdomain.com/stuff as the __tag__ action and tell the Tags module to show posts tagged with “foo”:
+Another example – interpret \[your domain\]/stuff as the __tag__ action and tell the Tags module to show posts tagged with “foo”:
 
     "routes": {
         "stuff": "tag;name=foo"
@@ -53,11 +53,11 @@ Multiple comma-separated routes can be added to the object:
 
 #### Adding Custom Routes Programatically
 
-Modules can add a custom route by calling the `add()` method of the Route class. When a route is added programatically, it will be saved to `config.json.php` therefore routes should be added one time only in your module's [`__install()`](Anatomy-of-a-Module#public-static-function-__install) function and removed in the [`__uninstall()`](Anatomy-of-a-Module#public-static-function-__uninstall) function. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php) module for an example:
+Modules can add a custom route by calling the `add()` method of the Route class. When a route is added programatically, it will be saved to _config.json.php_ therefore routes should be added one time only in your module's [`__install()`](Anatomy-of-a-Module#public-static-function-__install) function and removed in the [`__uninstall()`](Anatomy-of-a-Module#public-static-function-__uninstall) function. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php) module for an example:
 
     Route::current()->add("tag/(name)/", "tag");
 
-As part of the routing process, the route will search for [trigger](Introduction-to-Triggers) functions with names that match the current controller and action. The Tags module implements a `main_tag()` trigger function to enable it to respond when the __Main__ controller is initiated with the __tag__ action.
+As part of the routing process, the Route class will search for [trigger](Introduction-to-Triggers) functions with names that match the current controller and action. The Tags module implements a `main_tag()` trigger function to enable it to respond when the __Main__ controller is initiated with the __tag__ action.
 
 If your module adds custom routes it should also implement the `parse_urls($urls)` function. This function provides the controller with a regular expression it can use to parse your custom route, to determine if the URL is intended for you and also to translate a prettified "clean" URL into a "dirty" argument set. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php) module for an example:
 
