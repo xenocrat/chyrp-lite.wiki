@@ -1,4 +1,4 @@
-A route is the logic that analyses the URL requested by a visitor, and takes them to the page where it thinks they want to go. Routes are handled by controllers. In a standard Chyrp Lite installation, there are two controllers: __Main__ and __Admin__. The main controller handles all the actions a visitor to your blog might want to take, such as viewing pages and doing searches, whilst the admin controller handles all the actions a logged-in administrator might want to take. Below is a list of actions handled by the Main controller.
+A route is the logic that matches the URL requested by a visitor with the page where they want to go. The __Route__ class handles the routing process, delegating authority to a designated controller. In a standard Chyrp Lite installation, there are two controllers: __Main__ and __Admin__. The main controller can determine all the actions a visitor to your blog might want to take, such as viewing pages and doing searches, whilst the admin controller determines the actions a logged-in administrator might want to take. Below is a list of actions handled by the Main controller.
 
 Action | Description
 --------|--------------
@@ -14,19 +14,20 @@ _feed_ | Redirects to the RSS feed
 
 ## How do routes work?
 
-Routes determine what you want to do or where you want to go by analysing the URL you have requested. Often a URL will be ambiguous – especially so if you have enabled Chyrp Lite's prettified "clean" URLs – it will not be clear what you want to do or where you want to go. It's the job of the controller to parse the URL and figure out what to do by trying actions that “look like” the URL should go to them. Here is the workflow Chyrp Lite uses when you request a URL:
+The ultimate aim of routing is to determine an action: the action corresponds to a PHP function that will be called and expected to serve the page the visitor wants to see. Firstly the Route class will decompose the requested URL and make an initial attempt to determine the action. Next the Route class will hand over to the controller. It's the job of the controller to parse the URL and build a list of actions that "look like" the URL should go to them. The controller then hands back to the Route class to try each action in turn. Here is the workflow Chyrp Lite uses when you request a URL:
 
 1. Receive URL request.
 * Controller is prepared.
 * Route is initiated with the prepared controller.
-* Route determines based on the requested URL which actions to attempt.
-* Route loops through all possible actions until one returns `true`.
+* Route makes an initial attempt at determining the action.
+* Route gives the controller the opportunity to determine the action.
+* Route loops through all potential actions until one returns `true`.
 
-Once a solution returns `true` the route will stop trying alternatives. It is the job of the controller to display the page. If the route tries all the possibilities and all return `false` it will direct the visitor to the 404 (not found) error page as a last resort.
+Once a solution returns `true` the Route class will stop trying alternatives. The responding function uses the controller to display the page for the visitor. If Route tries all the possibilities and all return `false` it will direct the visitor to a fallback page or the 404 (not found) error page as a last resort.
 
 ## Custom Routes
 
-Custom routes tell Chyrp Lite to interpret a specific URL (relative to your install) as a particular action. Custom routes are defined in the file _config.json.php_ which can be found in the `includes` folder of your Chyrp Lite installation.
+Custom routes tell Chyrp Lite to interpret a specific URL (relative to your install) as a particular combination of action and parameters. Custom routes are defined in the file _config.json.php_ which can be found in the `includes` folder of your Chyrp Lite installation.
 
 #### Adding Custom Routes Manually
 
