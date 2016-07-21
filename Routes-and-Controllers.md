@@ -14,7 +14,7 @@ _feed_ | Redirects to the RSS feed
 
 ## How do routes work?
 
-The ultimate aim of routing is to determine an action: the action corresponds to a PHP function that will be called and expected to serve the page the visitor wants to see. Firstly the Route class will decompose the requested URL and make an initial attempt to determine the action. Next the Route class will hand over to the controller. It's the job of the controller to parse the URL and build a list of actions that "look like" the URL should go to them. The controller then hands back to the Route class to try each action in turn. Here is the workflow Chyrp Lite uses when you request a URL:
+The ultimate aim of routing is to determine an action: the action corresponds to a PHP function that will be called and expected to serve the page the visitor wants to see; that function might reside in the controller (a "native" responder) or in an extension. Firstly the Route class will decompose the requested URL and make an initial attempt to determine the action. Next the Route class will hand over to the controller. It's the job of the controller to parse the URL and build a list of actions that "look like" the URL should go to them. The controller then hands back to the Route class to try each action in turn. Here is the workflow Chyrp Lite uses when you request a URL:
 
 1. Receive URL request.
 * Controller is prepared.
@@ -23,7 +23,7 @@ The ultimate aim of routing is to determine an action: the action corresponds to
 * Route gives the controller the opportunity to determine the action.
 * Route loops through all potential actions until one returns `true`.
 
-Once a potential action returns a value that evaluates to `true` the Route class will stop trying alternatives. The responding function uses the controller to display the page for the visitor. If Route tries all the possibilities and all return `false` it will direct the visitor to a fallback page or the 404 (not found) error page as a last resort.
+Once a potential action responds by returning a value that evaluates to `true` the Route class will stop trying alternatives. The responding function uses the controller to display the page for the visitor. If Route tries all the possibilities and all return `false` it will direct the visitor to a fallback page or the 404 (not found) error page as a last resort.
 
 ## Custom Routes
 
