@@ -80,7 +80,7 @@ The following statement will evaluate to `true` only if the current page is the 
 
     {% if route.action == "index" %}
 
-You can use Twig to insert the correct URL for a particular action into your blog pages:
+You can use Twig's [`url()`](Twig-Reference#functions) function to insert the correct URL for a particular action into your blog pages:
 
     {{ url('archive') }}
 
@@ -90,6 +90,6 @@ The following statement will evaluate to `true` only if the current page is the 
 
     if (Route::current()->action == "index")
 
-You can also request the correct URL for an action by supplying the action to the [`url()` helper function](Introduction-to-Helpers#routing):
+You can also request the correct URL for an action by supplying the action to the [`url()`](Introduction-to-Helpers#routing) helper function:
 
     url("archive");
