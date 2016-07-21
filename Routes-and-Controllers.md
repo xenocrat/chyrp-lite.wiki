@@ -14,7 +14,7 @@ _feed_ | Redirects to the RSS feed
 
 ## How do routes work?
 
-The ultimate aim of routing is to determine an action: the action corresponds to a PHP function that will be called and expected to serve the page the visitor wants to see; that function might reside in the controller (a "native" responder) or in an extension. Firstly the Route class will decompose the requested URL and make an initial attempt to determine the action. Next the Route class will hand over to the controller. It's the job of the controller to parse the URL and build a list of actions that "look like" the URL should go to them. The controller then hands back to the Route class to try each action in turn. Here is the workflow Chyrp Lite uses when you request a URL:
+The ultimate aim of routing is to determine an action. The route action corresponds to a PHP function that will be called and expected to serve the page the visitor wants to see; that function might reside in the controller (a "native" responder) or in an extension. Firstly the Route class will decompose the requested URL and make an initial attempt to determine the action. Next the Route class will hand over to the controller. It's the job of the controller to parse the URL and build a list of actions that "look like" the URL should go to them. The controller then hands back to the Route class to try each action in turn. Here is the workflow Chyrp Lite uses when you request a URL:
 
 1. Receive URL request.
 * Controller is prepared.
@@ -90,6 +90,6 @@ The following statement will evaluate to `true` only if the current page is the 
 
     if (Route::current()->action == "index")
 
-You can also request the correct URL for an action by supplying the action to the `url()` helper function:
+You can also request the correct URL for an action by supplying the action to the [`url()` helper function](Introduction-to-Helpers#routing):
 
     url("archive");
