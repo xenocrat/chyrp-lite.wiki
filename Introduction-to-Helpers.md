@@ -47,6 +47,7 @@ Name | Description
 `oneof()` | Crawls the supplied set of arguments in search of a candidate that has a substantial value.
 `random()` | Generates a string of alphanumeric random characters.
 `shorthand_bytes()` | Decode shorthand bytes notation from php.ini.
+`slug()` | Generates a random slug value for posts and pages.
 `token()` | Salt and hash a unique token using the supplied data.
 `xml2arr()` | Recursively converts a SimpleXML object to an array.
 
