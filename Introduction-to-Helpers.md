@@ -77,10 +77,10 @@ Name | Description
 
 Name | Description
 -------- | -----------
-`feather_enabled()` | Determines if a feather is currently enabled.
+`feather_enabled()` | Determines if a feather is currently enabled and not cancelled.
 `cancel_module()` | Temporarily declares a module cancelled (disabled).
 `cancel_feather()` | Temporarily declares a feather cancelled (disabled).
-`module_enabled()` | Determines if a module is currently enabled.
+`module_enabled()` | Determines if a module is currently enabled and not cancelled.
 
 ### Upload Management
 
