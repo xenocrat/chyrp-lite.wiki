@@ -12,7 +12,6 @@ Please read the [Twig Reference (Legacy)](Twig-Reference-(Legacy)) for further i
 
 Name | Description
 -------- | -----------
-`admin_url()` | Return the admin URL for the supplied action and/or parameters.
 `feather_enabled()` | Return `true` if the supplied feather is enabled.
 `is_url()` | Does the string look like a web URL?
 `is_email()` | Does the string look like an email address?
@@ -20,7 +19,7 @@ Name | Description
 `password_strength()` | Returns a numeric score for strength of the supplied password.
 `paginate()` | Paginate the supplied array.
 `self_url()` | Return the URL of the current page.
-`url()` | Return the fully qualified URL for the supplied action.
+`url()` | Return the canonical URL for an action, optionally using the named Controller.
 
 Modules may also provide Twig functions as callable methods in the form `twig_<<name>>()`.
 
@@ -53,6 +52,6 @@ Name | Description
 `translate_plural` | Translate the singular or supplied plural string, judged by the supplied number.
 `translate_search` | Search registered l10n domains for a translation of the string.
 `truncate` | Truncate a string to the supplied maximum length.
-`uploaded` | Return a fully qualified URL for a file in the uploads directory.
+`uploaded` | Return an absolute URL for a file in the uploads directory.
 
 Modules may also provide Twig filters as callable methods in the form `twig_<<name>>()`.
