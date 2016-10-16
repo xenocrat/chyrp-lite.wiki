@@ -11,7 +11,6 @@ Name | Description
 
 Name | Description
 -------- | -----------
-`admin_url()` | Generates an admin URL from the supplied components.
 `redirect()` | Redirects to the supplied URL and exits immediately.
 `self_url()` | Returns the current URL.
 `show_403()` | Shows an error message with a 403 HTTP header.
