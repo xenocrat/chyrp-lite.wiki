@@ -15,7 +15,7 @@ Name | Description
 `self_url()` | Returns the current URL.
 `show_403()` | Shows an error message with a 403 HTTP header.
 `show_404()` | Shows an error message with a 404 HTTP header.
-`url()` | Generate the URL for a supplied action e.g. `url('controls')`.
+`url()` | Generate the canonical URL for an action e.g. `url('controls')`.
 
 ### Localization
 
