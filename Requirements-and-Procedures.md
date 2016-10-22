@@ -15,8 +15,6 @@ You can install Chyrp Lite in three steps:
 2. Download the [latest release](https://github.com/xenocrat/chyrp-lite/releases), unzip, and upload to your web server.
 3. Run the installation process by visiting __install.php__ in your web browser.
 
-That's it! Chyrp Lite will be up and running and ready for you to use.
-
 ## Upgrading
 Chyrp Lite will tell you when a new version is available. You can update in six steps:
 
