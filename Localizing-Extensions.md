@@ -13,7 +13,7 @@ This helper function passes your text string through the localizer and additiona
 
 ## Twig Filters
 
-Localization in Twig is implemented using the [filter](Twig-Reference#filters) system.
+Localization in Twig is implemented using the filter system.
 
 ##### {{ "string" | translate }}
 This filter passes your text string through the localizer. The return value is the translated string if a translation file has been loaded for your domain, otherwise your original string will be returned to you. 
