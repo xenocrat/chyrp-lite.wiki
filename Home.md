@@ -6,5 +6,9 @@ Make sure your server setup meets the minimum [requirements](Requirements-and-Pr
 ## Further reading
 This wiki contains comprehensive documentation for users and developers looking to do more with Chyrp Lite. If you want to modify an existing theme or create a new theme, start by reading [Tour of a Theme](Tour-of-a-theme). If you want to create a Feather or Module, start by reading [Anatomy of a Module](Anatomy-of-a-Module) and [Anatomy of a Feather](Anatomy-of-a-Feather).
 
+## Konnichi wa!
+
+Chyrp Lite is fully localized. If you would like to create a translation, read [Introduction to Translations](Introduction-to-Translations). If you are developing a theme, a Feather or a Module for Chyrp Lite, learn about [Localizing Extensions](Localizing-Extensions).
+
 ## Did you know?
 Chyrp Lite's release code names are all species of Sparrow, a very social little bird.
