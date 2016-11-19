@@ -2,7 +2,7 @@ Where available, Chyrp Lite uses PHP's [gettext](http://php.net/manual/en/book.g
 
 ## Translation Domains
 
-Chyrp Lite use different translation "domains" for its core, administration console, feathers and modules; each domain has its own _locale_ folder containing a template file you can use to create a translation file for the corresponding component.
+Chyrp Lite use multiple translation domains for its core, administration console, feathers and modules; each domain has its own _locale_ folder containing a template file you can use to create a translation file for the corresponding component.
 
 ## Setting the Locale
 
