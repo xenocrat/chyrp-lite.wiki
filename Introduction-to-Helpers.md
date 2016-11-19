@@ -29,7 +29,7 @@ Name | Description
 
 Name | Description
 -------- | -----------
-`datetime()` | Formats datetime for MySQL queries.
+`datetime()` | Formats datetime for SQL queries.
 `now()` | Alias to `strtotime()`, for prettiness like `now("+1 day")`.
 `when()` | Formats a string that isn't a regular `time()` value.
 
