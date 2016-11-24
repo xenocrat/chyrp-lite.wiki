@@ -13,7 +13,7 @@ You can install Chyrp Lite in three steps:
 
 1. If using MySQL, create a MySQL database with a username and password.
 2. Download the [latest release](https://github.com/xenocrat/chyrp-lite/releases), unzip, and upload to your web server.
-3. Run the installation process by visiting __install.php__ in your web browser.
+3. Run the installation process by visiting _install.php_ in your web browser.
 
 ## Upgrading
 You can upgrade Chyrp Lite in six steps:
@@ -23,4 +23,4 @@ You can upgrade Chyrp Lite in six steps:
 3. Copy your config file from _includes/config.json.php_ to somewhere safe.
 4. Overwrite your current version with the new one, making sure to retain your _uploads_ folder.
 5. Restore your config file to _includes_.
-6. Run the upgrade process by visiting __upgrade.php__ in your web browser.
+6. Run the upgrade process by visiting _upgrade.php_ in your web browser.
