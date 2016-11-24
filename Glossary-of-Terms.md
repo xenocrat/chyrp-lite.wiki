@@ -20,7 +20,7 @@ Chyrp Lite stores all your blog content in a [database](https://en.wikipedia.org
 
 ### Extensions
 
-Add features that change the presentation or behaviour of your blog. There are four types of extension: [Feathers](#feather), [Modules](#module), [Themes](#theme), and [localization](#localization).
+Add features that change the presentation or behaviour of your blog. There are four types of extension: [feathers](#feather), [modules](#module), [themes](#theme), and [translations](#localization).
 
 ### Feather
 
@@ -28,7 +28,7 @@ An extension that enables Chyrp Lite to support different types of content in bl
 
 ### Flash
 
-Not to be confused with the browser plug-in of the same name, the Flash system is how Chyrp Lite delivers notifications to blog visitors. You will see a Flash notification near the top of the web page after you take an action such as logging in or publishing a blog post.
+Not to be confused with the browser plug-in of the same name, the Flash (as in “newsflash”) system is how Chyrp Lite delivers notifications to blog visitors. You will see a flash notification near the top of the web page after you take an action such as logging in or publishing a blog post.
 
 ### Group
 
@@ -64,11 +64,11 @@ A package that extends the functionality of your Chyrp Lite install.
 
 ### MySQL
 
-A database format. [MySQL](http://www.mysql.com) is one of three database formats [supported](Requirements-and-Procedures#requirements) by Chyrp Lite.
+A database format. [MySQL](http://www.mysql.com) is one of two database formats [supported](Requirements-and-Procedures#requirements) by Chyrp Lite.
 
 ### Page
 
-A static page added to your blog. Pages are similar to textual blog posts, but they are kept separate from posts. Pages can be organised in a hierarchy – each page can have a "parent" page and multiple "children".
+An article published separate from your blog content. Pages are similar to textual blog posts, but they do not appear in the blog index. Pages can be organised in a hierarchy – each page can have a "parent" page and multiple "children".
 
 ### Permissions
 
@@ -86,9 +86,13 @@ An entry in your weblog. Each blog post is a discrete piece of content and can b
 
 The logic that matches the URL requested by a visitor with the page where they want to go. Interlinked with the Controller.
 
+### SQLite
+
+A database format. [SQLite](https://sqlite.org) is one of two database formats [supported](Requirements-and-Procedures#requirements) by Chyrp Lite.
+
 ### Theme
 
-An extension that can radically alter the presentation and behaviour of your blog. Themes use a purpose-built template engine named Twig.
+An extension that can radically alter the presentation and behaviour of your blog. Themes use the [Twig](#Twig) template engine.
 
 ### Translation
 
