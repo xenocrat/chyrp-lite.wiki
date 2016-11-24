@@ -48,26 +48,6 @@ This twig displays a form that allows visitors to your blog to log in, if they a
 
 Firstly _login.twig_ declares it's here to extend _layouts/default.twig_. This means any HTML this twig outputs will be inserted in default.twig's content block. The rest of the twig is a fairly straightforward HTML form with just a few variables such as `{{ url('login') }}` that will be replaced with the correct URL for logging in, and some translation filters such as `{{ "Username" | translate }}`. You will see translation filters quite often as we continue our tour of the Blossom theme.
 
-### forms/post/edit.twig
-
-Wow, that's a big form. It's scary but we're going to look at it closely and once we're done everything will make sense. Firstly, what is this thing? Let's say you are a logged-in user and you are viewing a blog post that you have the right to edit or delete. You'll see some buttons (added by _post.twig_) that offer you those options. If you click on the edit button, the blog post will disappear, and in it's place will appear this form occupying exactly the same place on the page where the blog post had been.
-
-The first new discovery here is a __[trigger](Introduction-to-Triggers)__. There's one near the top of  this twig:
-
-    {{ trigger.call("before_ajax_edit_post_fields", feather) }}
-
-The trigger will “fire” when the template engine processes this line in the twig. Think of a trigger like a JavaScript event. Triggers are used by Chyrp Lite and its extensions to do clever things in response to certain situations - and unless you know what you're doing it's probably best to reproduce each trigger in your custom theme exactly as you find it in the default theme.
-
-After the trigger, there's a new type of Twig statement: a loop. The statement is `{% for field in feather.fields %}` and it works in a similar way to a JavaScript `for` or PHP `foreach` loop. For every field of data a feather has added to the post, the loop will inspect the field and add an appropriate form element to the page. For a plain text post, this will result in a `<input>` field for the post's title and a `<textarea>` containing the body of the post. There's a little conditional statement in this loop that adds the text “(optional)” to the label of form elements that are not required.
-
-Next the twig adds a `<select>` element if the user has the right to set the status of a post. Then follow several form elements that will always be present no matter the type of post, such as pinned status, timestamp, and so on.
-
-Next is another loop that creates elements for post options.
-
-Finally, there's "Save" and "Cancel" buttons with translation filters, and some hidden `<input>` fields to hold other data needed by Chyrp Lite to process the form.
-
-When the "Save" or "Cancel" buttons are clicked, this form and the entire contents of this twig will disappear and be replaced by the freshly updated blog post. It's important that the form element in this twig is the outermost element and has the attribute `id="post_edit_form_{{ post.id }}"` in order for inline editing to function correctly.
-
 ### pages/view.twig
 
 The _pages_ directory contains many twigs of a type distinctly different from _feathers_ and _forms_. All these twigs are templates that extend default.twig for different viewing contexts. What do I mean by a context? Well, let's say a visitor lands on the index page of your blog – that's one context. After the index page, perhaps the most commonly seen context is the "permalink" or `view` context; this is a page that displays just one particular blog post in isolation, and _view.twig_ is responsible for that context.
