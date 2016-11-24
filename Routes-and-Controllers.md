@@ -14,7 +14,7 @@ _feed_ | Redirects to the RSS feed
 
 ## How do routes work?
 
-The ultimate aim of routing is to determine an action. The route action corresponds to a PHP function that will be called and expected to serve the page the visitor wants to see; that function might reside in the controller (a "native" responder) or in an extension. Firstly the Route class will decompose the requested URL and make an initial attempt to determine the action. Next the Route class will hand over to the controller. It's the job of the controller to parse the URL and build a list of actions that "look like" the URL should go to them. The controller then hands back to the Route class to try each action in turn. Here is the workflow Chyrp Lite uses when you request a URL:
+The ultimate aim of routing is to determine an action. The route action corresponds to a PHP function that will be called and expected to serve the page the visitor wants to see; that function might reside in the controller (a "native" responder) or it might be a [trigger](Introduction-to-Triggers) function existing in an extension, matching the pattern `route_<<action>>()` or `[controller]_<<action>>()`. Firstly the Route class will decompose the requested URL and make an initial attempt to determine the action. Next the Route class will hand over to the controller. It's the job of the controller to parse the URL and build a list of actions that "look like" the URL should go to them. The controller then hands back to the Route class to try each action in turn. Here is the workflow Chyrp Lite uses when you request a URL:
 
 1. Receive URL request.
 * Controller is prepared.
@@ -23,7 +23,7 @@ The ultimate aim of routing is to determine an action. The route action correspo
 * Route gives the controller the opportunity to determine the action.
 * Route loops through all potential actions until one returns `true`.
 
-Once a potential action responds by returning a value that evaluates to `true` the Route class will stop trying alternatives. The responding function uses the controller to display the page for the visitor. If Route tries all the possibilities and all return `false` it will direct the visitor to a fallback page or the 404 (not found) error page as a last resort.
+Once a potential action responds by returning a value that evaluates to `true` the Route class will stop trying alternatives. The responding function uses the controller's `display()` method to render the page for the visitor. If Route tries all the possibilities and all return `false` it will direct the visitor to a fallback page or the 404 (not found) error page as a last resort.
 
 ## Custom Routes
 
@@ -61,7 +61,7 @@ Modules can add a custom route by calling the `add()` method of the Route class.
 
     Route::current()->add("tag/(name)/", "tag");
 
-As part of the routing process, the Route class will search for [trigger](Introduction-to-Triggers) functions with names that match the current controller and action. The Tags module implements a `main_tag()` trigger function to enable it to respond when the __Main__ controller is initiated with the __tag__ action.
+As part of the routing process, the Route class will search for trigger functions with names that match the current controller and action. The Tags module implements a `main_tag()` trigger function to enable it to respond when the __Main__ controller is initiated with the __tag__ action.
 
 If your module adds custom routes it should also implement the `parse_urls($urls)` function. This function provides the controller with a regular expression it can use to translate a prettified "clean" URL into a "dirty" argument set when the [`url()`](Introduction-to-Helpers#routing) helper is called. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php) module for an example:
 
@@ -72,7 +72,7 @@ If your module adds custom routes it should also implement the `parse_urls($urls
 
 #### Responding to Actions Without a Custom Route
 
-Your module can also respond to an action using a [trigger](Introduction-to-Triggers) function even if it has not added a custom route. As part of the routing process, the route will search for matching trigger functions of the pattern `route_<<action>>()` and your module will be able to respond if it has a function named after the corresponding action. For example, the Likes module uses a `route_like()` trigger function to respond when a visitor clicks on a "Like!" link with the URL `/?action=like`. This method should be used only for actions that do not display content, because it does not allow for clean to dirty URL translation.
+Your module can also respond to an action using a [trigger](Introduction-to-Triggers) function even if it has not added a custom route, but it will be restricted to using a dirty URL. For example, the Likes module uses a `route_like()` trigger function to respond when a visitor clicks on a "Like!" link with the URL `/?action=like`. This method should be used only for actions that do not display content to avoid exposing dirty URLs to visitors.
 
 ## Targeting Actions
 
