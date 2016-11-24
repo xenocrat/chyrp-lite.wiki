@@ -14,7 +14,7 @@ You can now use the feather by navigating to the __Write__ tab and choosing the 
 
 ### Modules
 1. Download and unzip the module.
-2. Upload the module to the __modules__ folder.
+2. Upload the module to the _modules_ folder.
 3. Open your web browser and navigate to your Chyrp Lite administration console.
 4. Click on the __Extend__ tab.
 5. Find the Module you wish to install and click the __Enable__ button.
@@ -30,7 +30,7 @@ The module is now installed and is ready for action. Keep in mind that some modu
 
 ### Localization
 1. Download and the localization.
-2. Upload the _.mo_ file to the _includes/locale/_ folder.
+2. Upload the _.mo_ file to the _includes/locale/[subfolder](Introduction-to-Translations#setting-the-locale)/LC\_MESSAGES_ folder.
 3. Open your web browser and navigate to your Chyrp Lite administration console.
 4. Click on the __Settings__ tab, and change the __Language__ option.
 
