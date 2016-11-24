@@ -2,9 +2,9 @@ This article will take a tour of a Chyrp theme, to help you understand the thing
 
 ## Twigs
 
-If you're making a theme, __twigs__ are what it's all about. Twigs are text files filled mostly with HTML but also with some instructions for Chyrp to follow, so that the twig can tell Chyrp what to do with it. When a user visits your website, Chyrp will build a web page by combining twigs together in various ways.
+If you're making a theme, __twigs__ are what it's all about. Twigs are text files filled mostly with HTML but also with some instructions for Chyrp to follow, so that the twig can tell Chyrp what to do with it. When someone visits your website, Chyrp will build a web page by combining twigs together in various ways.
 
-You can think of a twig as a fragment of a web page, just like a twig in real life is a fragment of a tree. The final product of every twig will be a page fragment. When you view a twig, bear that in mind: nothing but the HTML will remain in the final web page served to the visitor.
+You can think of a twig as a fragment of a web page, just like a twig in real life is a fragment of a tree. The final product of every twig will be a piece of the page to be served to the visitor. When you view a twig, bear that in mind: nothing but the HTML will remain in the final web page served to the visitor.
 
 ## The Tour
 
