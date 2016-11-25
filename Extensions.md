@@ -1,7 +1,7 @@
 Chyrp Lite isn't complete without activating a few extensions. Many useful extensions come bundled with Chyrp Lite, and you can also create your own extensions or download extensions created by other users.
 
 ##Installing Extensions
-To install extensions, you have to determine what type of extension it is. It can be a [module](Glossary-of-Terms#module), a [feather](Glossary-of-Terms#feather), a [theme](Glossary-of-Terms#theme), or a [localization](Glossary-of-Terms#localization). There's a different setup process for each type.
+To install extensions, you have to determine what type of extension it is. It can be a [module](Glossary-of-Terms#module), a [feather](Glossary-of-Terms#feather), a [theme](Glossary-of-Terms#theme), or a [translation](Glossary-of-Terms#localization). There's a different setup process for each type.
 
 ### Feathers
 1. Download and unzip the feather
@@ -28,8 +28,8 @@ The module is now installed and is ready for action. Keep in mind that some modu
 4. Click on the __Extend__ tab, and then the __Themes__ sub tab.
 5. Find the theme you wish to select and click on the __Select__ button.
 
-### Localization
-1. Download and the localization.
+### Translations
+1. Download and the translation.
 2. Upload the _.mo_ file to the _includes/locale/[subfolder](Introduction-to-Translations#setting-the-locale)/LC\_MESSAGES_ folder.
 3. Open your web browser and navigate to your Chyrp Lite administration console.
 4. Click on the __Settings__ tab, and change the __Language__ option.
