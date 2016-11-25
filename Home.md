@@ -8,7 +8,7 @@ This wiki contains comprehensive documentation for users and developers looking 
 
 ## Konnichi wa!
 
-Chyrp Lite is fully localized. If you would like to create a translation, read the [Introduction to Translations](Introduction-to-Translations). If you are developing a theme, a Feather or a Module for Chyrp Lite, learn about [Localizing Extensions](Localizing-Extensions).
+Chyrp Lite is fully localized. If you would like to create a translation, read the [Introduction to Translations](Introduction-to-Translations). If you are developing a theme, a feather or a module for Chyrp Lite, learn about [Localizing Extensions](Localizing-Extensions).
 
 ## Did you know?
 Chyrp Lite's release code names are all species of [Sparrow](https://en.wikipedia.org/wiki/Sparrow#Species), a very social little bird.
