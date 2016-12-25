@@ -35,7 +35,7 @@ There are a few functions that the `Modules` class provides to modules, mainly t
 This function is used for aliasing a [Trigger](Introduction-to-Triggers) to a different function name in your module:
 
     function __construct() {
-        $this→addAlias(“markup_post_text”, “foo_bar”);
+        $this→addAlias(“markup_post_text", “foo_bar");
     }
 
 ##### $this->setPriority()
@@ -44,5 +44,5 @@ This function is used for setting a priority for a [Trigger](Introduction-to-Tri
 A typical use of this function is ensuring your module’s function is called before another. For example, a _Markup_ Module that supports external references (typically at the bottom of your post) might be truncated by a _Read More_ Module. To prevent this from happening, simply set the priority of the filter function for the _Markup_ Module (typically “markup_post_text” or some variation thereof) to a lower number value, such as 8, in order to assign a higher priority:
 
     function __construct() {
-        $this→setPriority(“markup_post_text”, 8);
+        $this→setPriority(“markup_post_text", 8);
     }
