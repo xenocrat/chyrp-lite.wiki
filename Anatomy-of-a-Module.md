@@ -1,4 +1,4 @@
-Modules are the most powerful and general-purpose of the four types of [extensions](Extensions). Modules are structurally very simple – they’re just a class named after the directory that contains the module components, camelized (a directory named _foo\_bar_ or _foo-bar_ would yield the class name `FooBar`), with functions corresponding to Trigger [calls](Introduction-to-Triggers#calls) and [filters](Introduction-to-Triggers#filters).
+Modules are the most powerful and general-purpose of the four types of [extensions](Extensions). Modules are structurally very simple – they're just a class named after the directory that contains the module components, camelized (a directory named _foo\_bar_ or _foo-bar_ would yield the class name `FooBar`), with functions corresponding to Trigger [calls](Introduction-to-Triggers#calls) and [filters](Introduction-to-Triggers#filters).
 
     class CamelizedFolderName extends Modules {
         # Camelization accepts hyphens and underscores: foo-bar and foo_bar
@@ -22,9 +22,9 @@ This function is called after all of the Modules and Feathers are instantiated. 
 This function is called when the Module is enabled. Use this for setting up configuration settings, creating database tables, adding group permissions, whatever you want.
 
 ##### public static function __uninstall($confirm = false)
-This function is called when the Module is disabled. There is one possible argument, and that’s if your Module has a `confirm` [metadata item](Anatomy-of-info.php-Files#modules); the argument will be a boolean of whether or not the user confirmed the dialogue.
+This function is called when the Module is disabled. There is one possible argument, and that's if your Module has a `confirm` [metadata item](Anatomy-of-info.php-Files#modules); the argument will be a boolean of whether or not the user confirmed the dialogue.
 
-In typical usage, `__uninstall()` drops any database tables (if `$confirm` is `true`, but that’s up to you), removes configuration settings, and removes group permissions that the Module added.
+In typical usage, `__uninstall()` drops any database tables (if `$confirm` is `true`, but that's up to you), removes configuration settings, and removes group permissions that the Module added.
 
 ## Module Construct Functions
 
@@ -34,15 +34,15 @@ There are a few functions that the `Modules` class provides to modules, mainly t
 
 This function is used for aliasing a [Trigger](Introduction-to-Triggers) to a different function name in your module:
 
-    function __construct() {
+    function __init() {
         $this→addAlias("markup_post_text", "foo_bar");
     }
 
 ##### $this->setPriority()
 This function is used for setting a priority for a [Trigger](Introduction-to-Triggers) in your module. The default priority is 10; this default is set even if this function is not called.
 
-A typical use of this function is ensuring your module’s function is called before another. For example, a _Markup_ Module that supports external references (typically at the bottom of your post) might be truncated by a _Read More_ Module. To prevent this from happening, simply set the priority of the filter function for the _Markup_ Module (typically “markup_post_text” or some variation thereof) to a lower number value, such as 8, in order to assign a higher priority:
+A typical use of this function is ensuring your module's function is called before another. For example, a _Foo_ module that supports external references (typically at the bottom of your post) might be truncated by a _Bar_ Module. To prevent this from happening, simply set the priority of the filter function for the _Foo_ module (typically “markup_post_text” or some variation thereof) to a lower number value, such as 8, in order to assign a higher priority:
 
-    function __construct() {
+    function __init() {
         $this→setPriority("markup_post_text", 8);
     }
