@@ -13,15 +13,10 @@ This function is called when the Feather is enabled.
 This function is called when the Feather is disabled. There is one possible argument, and that’s if your Feather has a `confirm` [metadata item](Anatomy-of-info.php-Files#feathers); the argument will be a boolean of whether or not the user confirmed the dialogue.
 
 ##### submit()
-This is the function called when submitting a post. Note that this controls the entirety of adding posts.
-
-Tasks to be completed here:
-
-1. Create the post.
-2. Redirect to either the bookmarklet “Done!” page or to the post’s URL, depending on where they submitted from.
+This is the function called when submitting a post. Note that this controls the entirety of the operation.
 
 ##### update($post)
-This function handles updating the post. That is the only task.
+This function handles updating the post.
 
 ##### title($post)
 This function should return the most logical title for the post. If there is no obvious title field that you can return, use `$post->title_from_excerpt()`.
@@ -30,7 +25,7 @@ This function should return the most logical title for the post. If there is no 
 This returns the source for the excerpt. You do not need to do any truncation, it’s handled automatically by wherever it was called from.
 
 ##### feed_content($post)
-This returns the content for the feed entry.
+This returns the content for a feed entry.
 
 ## Feather Construct Functions
 There are a few functions that the `Feathers` class provides to Feathers, mainly to be used in the `__construct()` or `__init()` function.
@@ -41,15 +36,11 @@ This sets a field for your Feather, for use on Write/Edit pages.
 
 ##### $this->setFilter()
 
-This function is used for applying a filter to a given attribute:
-
-    function __construct() {
-        $this->setFilter(“body”, “markup_post_text”);
-    }
+This function is used for applying a filter to a given attribute.
 
 ##### $this->customFilter()
 
-Much like like setFilter, but the function passed as the second argument is a function your Feather provides.
+Much like `setFilter`, but the function passed as the second argument is a function your Feather provides.
 
 ##### $this->respondTo()
 
