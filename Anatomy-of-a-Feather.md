@@ -34,14 +34,47 @@ There are a few functions that the `Feathers` class provides to feathers, mainly
 
 This sets a field for your feather, for use on Write/Edit pages.
 
+    function __init() {
+            $this->setField(array(# The name of the post attribute.
+                                  "attr" => "body",
+                                  # One of text, text_block, file, checkbox, select.
+                                  "type" => "text_block",
+                                  # The label for the field on the Write/Edit page.
+                                  "label" => __("Body", "my_feather"),
+                                  # If set, this will appear alongside the label.
+                                  "note" => __("I am a note!", "my_feather"),
+                                  # Can the field be blank?
+                                  "optional" => true,
+                                  # Can the field be previewed?
+                                  "preview" => true),
+                                  # For file fields: allow multiple files?
+                                  "multiple" => false,
+                                  # For select fields: an array of options.
+                                  "options" => array(array("name" => $name,
+                                                           "value" => $value,
+                                                           "selected" => true)));
+    }
+
 ##### $this->setFilter()
 
 This function is used for applying a filter to a given attribute.
+
+    function __init() {
+        $this->setFilter("body", array("markup_text", "markup_post_text"));
+    }
 
 ##### $this->customFilter()
 
 Much like `setFilter`, but the second argument is a function your feather provides.
 
+    function __init() {
+        $this->customFilter("body", "my_filter_function", (int) $priority);
+    }
+
 ##### $this->respondTo()
 
 Calling this sets your feather up to respond to a [Trigger](Introduction-to-Triggers) like a Module would.
+
+    function __init() {
+        $this->respondTo("feed_item", "my_filter_function", (int) $priority);
+    }
