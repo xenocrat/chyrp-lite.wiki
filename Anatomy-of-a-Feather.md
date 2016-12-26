@@ -46,13 +46,13 @@ This sets a field for your feather, for use on Write/Edit pages.
                                   # Can the field be blank?
                                   "optional" => true,
                                   # Can the field be previewed?
-                                  "preview" => true),
+                                  "preview" => true,
                                   # For file fields: allow multiple files?
                                   "multiple" => false,
                                   # For select fields: an array of options.
                                   "options" => array(array("name" => $name,
                                                            "value" => $value,
-                                                           "selected" => true)));
+                                                           "selected" => true))));
     }
 
 ##### $this->setFilter()
