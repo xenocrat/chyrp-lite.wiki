@@ -58,6 +58,9 @@ You can configure Chyrp Lite to display text in your preferred language by placi
 
 A markup language designed to be easily readable as plain text.
 
+### MetaWeblog
+See [XML-RPC](#XML-RPC).
+
 ### Module
 
 A package that extends the functionality of your Chyrp Lite install.
@@ -111,4 +114,4 @@ A computer connected to the internet that serves web pages to visitors on reques
 
 ### XML-RPC
 
-[XML-RPC](http://xmlrpc.scripting.com/default.html) allows you to do many blogging tasks remotely without having to visit your blog's website. Chyrp Lite implements the WordPress flavour of [MetaWeblog API](https://codex.wordpress.org/XML-RPC_MetaWeblog_API).
+[XML-RPC](http://xmlrpc.scripting.com/default.html) allows you to do many blogging tasks remotely without having to visit your blog's website. Chyrp Lite implements a WordPress-compatible [MetaWeblog API](https://codex.wordpress.org/XML-RPC_MetaWeblog_API).
