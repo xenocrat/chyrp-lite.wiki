@@ -14,3 +14,8 @@ An unobtrusive tumbleblog theme for Chyrp Lite.
 A minimalist responsive theme for Chyrp Lite.
 
 ![Topaz theme in desktop mode](images/topaz_desktop_hi-res.jpg)
+
+## Umbra
+A dark tumbleblog theme for Chyrp Lite.
+
+![Umbra theme in desktop mode](images/umbra_desktop_hi-res.jpg)
