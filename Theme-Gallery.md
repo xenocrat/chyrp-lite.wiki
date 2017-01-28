@@ -1,4 +1,4 @@
-Chyrp Lite provides three beautiful blog themes, all fully navigable on desktop computers and mobile devices, thanks to the power of responsive HTML5. Semantic markup and comprehensive ARIA labelling ensure your blog will be accessible to visitors who use assistive technologies.
+Chyrp Lite provides four beautiful blog themes, all fully navigable on desktop computers and mobile devices, thanks to the power of responsive HTML5. Semantic markup and comprehensive ARIA labelling ensure your blog will be accessible to visitors who use assistive technologies.
 
 ## Blossom
 The default theme provided with Chyrp Lite.
