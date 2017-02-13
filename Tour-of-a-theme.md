@@ -1,17 +1,14 @@
 This article will take a tour of a Chyrp theme, to help you understand the things you'll need to know before developing a theme of your own or customising an existing theme. For this article, we will be taking a tour of [_Blossom_](Theme-Gallery#blossom), the default theme for Chyrp Lite, however many of the elements we will encounter are common to all Chyrp themes.
 
 ## Twigs
-
 If you're making a theme, __twigs__ are what it's all about. Twigs are text files filled mostly with HTML but also with some instructions for Chyrp to follow, so that the twig can tell Chyrp what to do with it. When someone visits your website, Chyrp will build a web page by combining twigs together in various ways.
 
 You can think of a twig as a fragment of a web page, just like a twig in real life is a fragment of a tree. The final product of every twig will be a piece of the page to be served to the visitor. When you view a twig, bear that in mind: nothing but the HTML will remain in the final web page served to the visitor.
 
 ## The Tour
-
 Download the [latest release](https://github.com/xenocrat/chyrp-lite/releases) of Chyrp Lite and expand the zip archive. Now take a look inside the expanded _chyrp-lite/themes/blossom/_ folder. We're going to take a tour of the key elements in here.
 
 ### layouts/default.twig
-
 The first twig we'll look at is _default.twig_ in the _layouts_ directory. Open the file in your favourite text editor. If you have a text editor with syntax highlighting, switching it to HTML mode will make it a lot easier to inspect twigs.
 
 _default.twig_ is different from most twigs: the contents of this twig look almost like a normal web page with a head and a body. That's because _default.twig_ is the basis for all the other twigs, like the trunk of a tree. No matter what page a user visits on your website, _default.twig_ will be used as the basis to build it.
@@ -25,7 +22,6 @@ You'll also see __conditional statements:__ `{% if this %}` `{% else %}` `{% end
 The other oddity you'll see repeated in twigs is text inside a set of double curly brackets like this: `{{ }}`. These are variables that will result in the template engine replacing this bit of text with a corresponding value. For example, `{{ theme.stylesheets }}` will be replaced with a set of `<link>` tags to the theme's stylesheets, and `{{ "Search" | translate }}` will be replaced with the word “Search” possibly translated into another language if a translation file is available.
 
 ### content/post.twig
-
 You'll be seeing this twig a lot on your site, it's the twig that outputs the basic markup that surrounds all blog posts. The obvious choice with post.twig is to have it output an `<article>` element to contain each of your blog posts, so that you can easily arrange and style your posts using a stylesheet – and that's exactly what Blossom does.
 
 A few lines into the twig, you'll see something familiar: `{% block content %}` `{% endblock %}`. What's going on here? Content blocks can be nested, so default.twig tells Chyrp where in the page to insert the next twig, and that next twig might be post.twig, in which case _post.twig_ adds a few elements of its own to the page and also provides a place for the next twig to be inserted. That next twig will be different depending on the kind of post this is: text, photo, etc.
@@ -35,7 +31,6 @@ After the content block, this twig adds some metadata that are useful for any ty
 If you're building a custom theme just for your own use and you don't want some of these features, don't include them – it's that simple. You can rearrange, add, remove, and customise the appearance of your blog as much as you like.
 
 ### feathers/text.twig
-
 Let's suppose a visitor to your site lands on the index page of your blog. The template engine will fill the page with several instances of _post.twig_ (how many posts are displayed depends on your administration settings). We've seen that _post.twig_ reserves a content block for the blog post but itself doesn't display blog posts, so what twig _is_ responsible for that task? Well, if your post is plain text then _text.twig_ is responsible.
 
 _text.twig_ is a special kind of twig that allows the template engine to render different types of content in your blog posts. Each twig in this folder corresponds to a Chyrp Lite __[Feather](Glossary-of-Terms#feather)__: an extension that enables Chyrp to support different content types in blog posts. Take a look in the _feathers_ directory and you'll see the names of several other twigs dedicated to certain types of content – photos, quotes, links, and so on. The simplest kind of blog post is plain text, and that's what _text.twig_ is here to display. First of all, this twig declares which twig it's here to extend: `{% extends "content/post.twig" %}`. Then we get down to business. Plain text is so simple that text.twig is very simple too. It adds a title element to the page if one exists, and it tells Chyrp where to insert the content of the post using the variable `{{ post.body }}`.
@@ -43,13 +38,11 @@ _text.twig_ is a special kind of twig that allows the template engine to render 
 I'm not going to cover the other feathers. I think you'll be able to figure them out. Next up, we'll check out some forms.
 
 ### forms/user/login.twig
-
 This twig displays a form that allows visitors to your blog to log in, if they are registered users. Even if your blog doesn't allow users to register you'll still see this form every time you log in to write a post.
 
 Firstly _login.twig_ declares it's here to extend _layouts/default.twig_. This means any HTML this twig outputs will be inserted in default.twig's content block. The rest of the twig is a fairly straightforward HTML form with just a few variables such as `{{ url('login') }}` that will be replaced with the correct URL for logging in, and some translation filters such as `{{ "Username" | translate }}`. You will see translation filters quite often as we continue our tour of the Blossom theme.
 
 ### pages/view.twig
-
 The _pages_ directory contains many twigs of a type distinctly different from _feathers_ and _forms_. All these twigs are templates that extend default.twig for different viewing contexts. What do I mean by a context? Well, let's say a visitor lands on the index page of your blog – that's one context. After the index page, perhaps the most commonly seen context is the "permalink" or `view` context; this is a page that displays just one particular blog post in isolation, and _view.twig_ is responsible for that context.
 
 Firstly _view.twig_ announces that it's here to extend _default.twig_ then it gets started adding content to the page. If the blog post being viewed has other posts before and after it chronologically, the twig adds links to them.
@@ -66,7 +59,6 @@ In this case the twig is telling Chyrp to inject the suitable twig for the Feath
 After the _include_ statement, _view.twig_ adds some content to the page only if Chyrp Lite's commenting module is enabled.
 
 ### pages/index.twig
-
 This is your blog's index, a very simple twig that fills the page with blog posts. The index is what visitors will see when they arrive at your blog. The number of posts on the page is controlled in the administration console, and if there is more than one page of posts, _default.twig_ will add hyperlinks to the next and previous pages of the index (if applicable). If your blog is configured to display 4 blog posts per page, your page will be constructed as follows:
 
 * _default.twig_
@@ -81,11 +73,9 @@ This is your blog's index, a very simple twig that fills the page with blog post
             * _text.twig_
 
 ### pages/search.twig
-
 This is another simple twig that displays the results of a search. If your blog has a search bar, this is the page where visitors will come to view the search results. A `for` loop iterates through the search results and includes the appropriate twig for each of the blog posts to be displayed on the page.
 
 ### javascripts/theme.js.php
-
 The _javascripts_ directory contains all the JavaScripts you want to make available to your theme's pages. Chyrp Lite will create a `<link>` to each stylesheet found in this directory and the template engine will add these to the head of _default.twig_.
 
 You can add as many scripts as you like, and adding files with a “.js” file extension is ok. However the Blossom theme does something a little different. The one file in the _Javascripts_ directory of this theme is _theme.js.php_. What's going on here? This is a normal JavaScript wrapped in PHP, which allows the file to be processed on the server before it is delivered to the visitor. Here's the structure:
@@ -102,5 +92,4 @@ You don't need to wrap your scripts in PHP if you don't want to, but it can be u
 While we're on the subject, it's also worth noting that Chyrp Lite uses the [jQuery](http://jquery.com) JavaScript library. jQuery comes bundled with Chyrp and is automatically available on every page of your blog, so you won't need to add it to the _javascripts_ directory.
 
 ## Further Reading
-
 Here our tour ends. You haven't seen everything that's needed to build a Chyrp Lite theme, but you've seen enough to figure out the rest on your own. If you want more technical detail about themes, read the article [Anatomy of a Theme](Anatomy-of-a-Theme) and if you want to learn more about Twig read the [Twig Reference](Twig-Reference).
