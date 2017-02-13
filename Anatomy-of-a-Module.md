@@ -27,11 +27,9 @@ This function is called when the module is disabled. There is one possible argum
 In typical usage, `__uninstall()` drops any database tables (if `$confirm` is `true` – but that's up to you), removes configuration settings, and removes group permissions that the module added.
 
 ## Module Construct Functions
-
 There are a few functions that the `Modules` class provides to modules, mainly to be used in the `__construct()` or `__init()` function.
 
 ##### $this->addAlias()
-
 This function is used for aliasing a [Trigger](Introduction-to-Triggers) to a different function name in your module:
 
     function __init() {
