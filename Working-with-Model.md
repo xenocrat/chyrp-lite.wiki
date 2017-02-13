@@ -21,19 +21,19 @@ If the search returns no results, an empty array will be returned.
 
 ### Editing and Deletion
 
-FooBar inherits the methods `editable()` and `deletable()` from Model. These methods can be used by callers to determine if a FooBar can be edited or deleted by a user. In the case of FooBar, the user must have the privileges "edit_foobar" and "delete_foobar" in order for these methods to return true.
+FooBar inherits the methods `editable()` and `deletable()` from Model. These methods can be used by callers to determine if a `FooBar` can be edited or deleted by a user. In the case of FooBar, the user must have the privileges "edit_foobar" and "delete_foobar" in order for these methods to return `true`.
 
 FooBar also inherits the methods `edit_link()` and `delete_link()` that can be used to generate a hyperlink to corresponding edit/delete pages in the administration console. In the case of FooBar, the URLs will have route actions of "edit_foobar" and "delete_foobar", to which our extension must respond.
 
 ### Destroying an Object
 
-FooBar can provide a `delete()` method that calls `parent::destroy(get_class(), $foobar_id)`. Before deleting the specified row from the database table, Model's `destroy()` method will check for the existence of and call the trigger "delete_foobar" so that extensions can respond to the deletion if necessary.
+FooBar can provide a `delete()` method that calls `parent::destroy(get_class(), $foobar_id)`. Before deleting the specified row from the database table, `destroy()` will check for the existence of and call the trigger "delete_foobar" so that extensions can respond to the deletion if necessary.
 
 ### Deferred Attributes and Object Interrelations
 
 Model implements the magic `__isset()` and `__get()` methods so that FooBar can have attributes that are added at runtime by trigger responders, or attributes that are based on its relationship to other data models. When these magic methods are called, they will first check for the existence of a trigger that can provide the value for the requested attribute.
 
-For example, our extension can provide a method named "foobar_baz_attr" method that will be called when the value of the object attribute FooBar->baz is requested. The Categorize and Likes modules use this functionality to provide `Category->post_count` and `Post->like_count` as deferred attributes, thus avoiding the need for wasteful SQL queries if the attributes are never requested.
+For example, our extension can provide a method named `foobar_baz_attr()` that will be called when the value of the object attribute FooBar->baz is requested. The Categorize and Likes modules use this functionality to provide `Category->post_count` and `Post->like_count` as deferred attributes, thus avoiding the need for wasteful SQL queries if the attributes are never requested.
 
 Attributes can be also be populated based on FooBar's relationship to other models. FooBar can specify either "belongs_to", "has_one", or "has_many" attributes containing the names of other data models with which it has a relationship.
 
