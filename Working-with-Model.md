@@ -20,7 +20,7 @@ If the search returns no results, an empty array will be returned.
 ### Editing and Deletion
 FooBar inherits the methods `editable()` and `deletable()` from Model. These methods can be used by callers to determine if a `FooBar` can be edited or deleted by a user. In the case of FooBar, the user must have the privileges "edit_foobar" and "delete_foobar" in order for these methods to return `true`.
 
-FooBar also inherits the methods `edit_link()` and `delete_link()` that can be used to generate a hyperlink to corresponding edit/delete pages in the administration console. In the case of FooBar, the URLs will have route actions of "edit_foobar" and "delete_foobar", to which our extension must respond.
+FooBar also inherits the methods `edit_link()` and `delete_link()` that can be used to generate a hyperlink to corresponding edit/delete pages in the administration console. In the case of FooBar, the URLs will have [route actions](Routes-and-Controllers#how-do-routes-work) of "edit_foobar" and "delete_foobar", to which our extension must respond.
 
 ### Destroying an Object
 FooBar can provide a `delete()` method that simply calls `parent::destroy(get_class(), $foobar_id)`. Before deleting the specified row from the table, the trigger "delete_foobar" will be called if it exists.
