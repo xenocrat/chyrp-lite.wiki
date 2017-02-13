@@ -37,4 +37,4 @@ For example, our extension can provide a method named `foobar_baz_attr()` that w
 
 Attributes can be also be populated based on FooBar's relationship to other models. FooBar can specify either "belongs_to", "has_one", or "has_many" attributes containing the names of other data models with which it has a relationship.
 
-For example, FooBar can specify `FooBar->belongs_to["post"]` and when the attribute `FooBar->post` is requested, the magic getter will return the Post to which this instance of FooBar belongs. In order for this to work, `FooBar->post_id` must exist and contain the ID of the owner.
+For example, FooBar can specify `FooBar->belongs_to["post"]` and when the attribute name `FooBar->post` is requested, the magic getter will return the Post object to which this instance of FooBar belongs. In order for this to work, `FooBar->post_id` must exist and contain the unique Post ID.
