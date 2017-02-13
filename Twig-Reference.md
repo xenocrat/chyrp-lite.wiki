@@ -5,7 +5,6 @@ The Twig template engine was originally created for Chyrp by [Armin Ronacher](ht
 Please read the [Twig Reference (Legacy)](Twig-Reference-(Legacy)) for further information on the version of Twig integrated with Chyrp Lite's "Saxaul" and "Kordofan" releases.
 
 ## Leaf
-
 [Leaf](https://github.com/xenocrat/chyrp-lite/blob/master/includes/lib/Leaf.php) is Chyrp Lite's Twig extension class. Leaf adds many useful functions and filters to the default set provided by the Twig template engine:
 
 ### Functions
