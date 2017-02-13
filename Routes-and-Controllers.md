@@ -13,7 +13,6 @@ _archive_ | The blog archive pages
 _feed_ | Redirects to the RSS feed
 
 ## How do routes work?
-
 The ultimate aim of routing is to determine an action. The route action corresponds to a PHP function that will be called and expected to serve the page the visitor wants to see; that function might reside in the controller (a "native" responder) or it might be a [trigger](Introduction-to-Triggers) function existing in an extension, matching the pattern `route_<<action>>()` or `<<controller>>_<<action>>()`. Firstly the Route class will decompose the requested URL and make an initial attempt to determine the action. Next the Route class will hand over to the controller. It's the job of the controller to parse the URL and build a list of actions that "look like" the URL should go to them. The controller then hands back to the Route class to try each action in turn. Here is the workflow Chyrp Lite uses when you request a URL:
 
 1. Receive URL request.
@@ -26,15 +25,12 @@ The ultimate aim of routing is to determine an action. The route action correspo
 Once a potential action responds by returning a value that evaluates to `true` the Route class will stop trying alternatives. The responding function uses the controller's `display()` method to render the page for the visitor. If Route tries all the possibilities and all return `false` it will direct the visitor to a fallback page or the 404 (not found) error page as a last resort.
 
 ## Custom Routes
-
 Custom routes tell Chyrp Lite to interpret a specific URL (relative to your install) as a particular combination of action and parameters. Custom routes are defined in the file _config.json.php_ in the _includes_ folder of your Chyrp Lite installation.
 
 #### When is a custom route necessary?
-
 Custom routes are necessary only for actions that accept arguments, or actions that do not map directly to a responder function.
 
 #### Adding Custom Routes Manually
-
 To define a custom route manually, open the file _config.json.php_ in a text editor and add your routes to the "routes" object in the file. For example, the following would tell Chyrp Lite to interpret  \[your domain\]/blog as the blog's __index__ action:
 
     "routes": {
@@ -56,7 +52,6 @@ Multiple comma-separated routes can be added to the object:
 
 
 #### Adding Custom Routes Programatically
-
 Modules can add a custom route by calling the `add()` method of the Route class. When a route is added programatically, it will be saved to _config.json.php_ therefore routes should be added one time only in your module's [`__install()`](Anatomy-of-a-Module#public-static-function-__install) function and removed in the [`__uninstall()`](Anatomy-of-a-Module#public-static-function-__uninstall) function. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php) module for an example:
 
     Route::current()->add("tag/(name)/", "tag");
@@ -71,15 +66,12 @@ If your module adds custom routes it should also implement the `parse_urls($urls
     }
 
 #### Responding to Actions Without a Custom Route
-
 Your module can also respond to an action using a [trigger](Introduction-to-Triggers) function even if it has not added a custom route, but it will be restricted to using a dirty URL. For example, the Likes module uses a `route_like()` trigger function to respond when a visitor clicks on a "Like!" link with the URL `/?action=like`. This method should be used only for actions that do not display content to avoid exposing dirty URLs to visitors.
 
 ## Targeting Actions
-
 When you browse your blog, route actions will appear in your web browser's address bar as part of the URL path. Your blog themes and modules can inspect the action and respond differently to different actions.
 
 #### Actions in Twig
-
 The following statement will evaluate to `true` only if the current page is the blog index:
 
     {% if route.action == "index" %}
@@ -89,7 +81,6 @@ You can use Twig's [`url()`](Twig-Reference#functions) function to insert the co
     {{ url('archive') }}
 
 #### Actions in PHP
-
 The following statement will evaluate to `true` only if the current page is the blog index:
 
     if (Route::current()->action == "index")
