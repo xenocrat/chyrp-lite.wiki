@@ -28,7 +28,7 @@ FooBar can provide a `delete()` method that simply calls `parent::destroy(get_cl
 ### Deferred Attributes and Object Interrelations
 Model implements the magic `__isset()` and `__get()` methods, enabling FooBar to have attributes that are added at runtime by trigger responders, or attributes that are based on its relationship to other data models. When these magic methods are called, they will first check for the existence of a trigger that can provide the value for the requested attribute.
 
-For example, our extension can provide a method named `foobar_baz_attr()` that will be called when the value of the object attribute FooBar->baz is requested. The Categorize and Likes modules use this functionality to provide `Category->post_count` and `Post->like_count` as deferred attributes, thus avoiding the need for wasteful SQL queries if the attributes are never requested.
+For example, our extension can provide a method named `foobar_baz_attr()` that will be called when the value of the object attribute `FooBar->baz` is requested. The Categorize and Likes modules use this functionality to provide `Category->post_count` and `Post->like_count` as deferred attributes, thus avoiding the need for wasteful SQL queries if the attributes are never requested.
 
 Attributes can also be populated based on FooBar's relationship to other models. FooBar can specify either "belongs_to", "has_one", or "has_many" attributes containing the names of other data models with which it has a relationship.
 
