@@ -3,7 +3,7 @@ Chyrp Lite's __[Model](https://github.com/xenocrat/chyrp-lite/blob/master/includ
 Let's take a look at what Model can do for a hypothetical __FooBar__ class that extends Model.
 
 ### Constructing an Object
-FooBar's `__construct()` method can call `parent::grab($this, $foobar_id)` to handle the SQL query and populate the new object's attributes using the results. The object will be cached so that subsequent requests for the same object will not cause duplicate SQL queries. The query option "read_from" allows an object to be populated from a supplied associative array of values instead of query results.
+FooBar's `__construct()` method can call `parent::grab($this, $foobar_id)` to handle the SQL query and populate the new object's attributes using the results. The object will be cached so that instantiating the same object repeatedly will not cause duplicate SQL queries. The query option "read_from" allows an object to be populated from a supplied associative array of values instead of query results.
 
 There are two requirements for `grab()` to work:
 
