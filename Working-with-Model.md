@@ -11,7 +11,7 @@ There are two requirements for `grab()` to work:
 1. The database table name must be the pluralised version of the model name (e.g. "foobars").
 2. The database table must have an "id" column that uniquely identifies each row.
 
-If the SQL query returns no results, the object attribute `$this->no_results` will be set to `true`.
+If the query returns no results, the attribute `FooBar->no_results` will be set to `true`.
 
 ### Searching for Objects
 
@@ -23,11 +23,11 @@ If the search returns no results, an empty array will be returned.
 
 FooBar inherits the methods `editable()` and `deletable()` from Model. These methods can be used by callers to determine if a FooBar can be edited or deleted by a user. In the case of FooBar, the user must have the privileges "edit_foobar" and "delete_foobar" in order for these methods to return true.
 
-FooBar also inherits the methods `edit_link()` and `delete_link()` from Model. These methods can be used to construct a hyperlink to edit/delete pages in the administration console. In the case of FooBar, the URLs will have route actions of "edit_foobar" and "delete_foobar", to which our extension must respond.
+FooBar also inherits the methods `edit_link()` and `delete_link()` that can be used to generate a hyperlink to corresponding edit/delete pages in the administration console. In the case of FooBar, the URLs will have route actions of "edit_foobar" and "delete_foobar", to which our extension must respond.
 
 ### Destroying an Object
 
-FooBar can provide a `delete()` method that calls `parent::destroy(get_class(), $foobar_id)`. Before deleting the specified row from the database table "foobar", Model's `destroy()` method will check for the existence of and call the trigger "delete_foobar" so that extensions can respond to the deletion if necessary.
+FooBar can provide a `delete()` method that calls `parent::destroy(get_class(), $foobar_id)`. Before deleting the specified row from the database table, Model's `destroy()` method will check for the existence of and call the trigger "delete_foobar" so that extensions can respond to the deletion if necessary.
 
 ### Deferred Attributes and Object Interrelations
 
