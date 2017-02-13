@@ -31,7 +31,6 @@ This returns the content for a feed entry.
 There are a few functions that the `Feathers` class provides to feathers, mainly to be used in the `__construct()` or `__init()` function.
 
 ##### $this->setField()
-
 This sets a field for your feather, for use on Write/Edit pages.
 
     function __init() {
@@ -56,7 +55,6 @@ This sets a field for your feather, for use on Write/Edit pages.
     }
 
 ##### $this->setFilter()
-
 This function is used for applying a filter to a given attribute.
 
     function __init() {
@@ -64,7 +62,6 @@ This function is used for applying a filter to a given attribute.
     }
 
 ##### $this->customFilter()
-
 Much like `setFilter`, but the second argument is a function your feather provides.
 
     function __init() {
@@ -72,7 +69,6 @@ Much like `setFilter`, but the second argument is a function your feather provid
     }
 
 ##### $this->respondTo()
-
 Calling this sets your feather up to respond to a [Trigger](Introduction-to-Triggers) like a Module would.
 
     function __init() {
