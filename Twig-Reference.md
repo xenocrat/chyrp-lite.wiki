@@ -46,6 +46,7 @@ Name | Description
 `sanitize_html` | Disable scripts and obnoxious attributes in HTML.
 `selected` | Outputs a HTML `selected` attribute if the subject matches any of the supplied arguments.
 `strftimeformat` | Format the timestamp using standard [strftime rules](http://php.net/strftime).
+`thumbnail` | Returns a thumbnail `<img>` tag for an uploaded image, optionally with enclosing `<a>` tag.
 `token` | Return a salted and hashed SHA1 token using the string or array of strings.
 `translate` | Translate the string using the default l10n domain, or optionally the supplied domain.
 `translate_plural` | Translate the singular or supplied plural string, judged by the supplied number.
