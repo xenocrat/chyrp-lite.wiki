@@ -55,10 +55,10 @@ This sets a field for your feather, for use on Write/Edit pages.
     }
 
 ##### $this->setFilter()
-This function is used for applying a filter to a given attribute.
+This function is used for applying a filter to a given attribute. Filters will be stacked and executed in the order that they are specified, therefore it is usually appropriate to specify the most specialised filter first.
 
     function __init() {
-        $this->setFilter("body", array("markup_text", "markup_post_text"));
+        $this->setFilter("body", array("markup_post_text", "markup_text"));
     }
 
 ##### $this->customFilter()
