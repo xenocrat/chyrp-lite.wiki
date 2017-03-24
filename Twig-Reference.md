@@ -20,7 +20,7 @@ Name | Description
 `self_url()` | Return the URL of the current page.
 `url()` | Return the canonical URL for an action, optionally using the named Controller.
 
-Modules may also provide Twig functions as callable methods in the form `twig_<<name>>()`.
+Modules may provide functions as callable methods in the form `twig_function_<<name>>()`.
 
 ### Filters
 
@@ -54,4 +54,4 @@ Name | Description
 `truncate` | Truncate a string to the supplied maximum length.
 `uploaded` | Return an absolute URL for a file in the uploads directory.
 
-Modules may also provide Twig filters as callable methods in the form `twig_<<name>>()`.
+Modules may provide filters as callable methods in the form `twig_filter_<<name>>()`.
