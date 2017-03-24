@@ -2,8 +2,6 @@ Twig is Chyrp Lite's template engine. Each page of a Chyrp Lite website is const
 
 The Twig template engine was originally created for Chyrp by [Armin Ronacher](https://github.com/mitsuhiko). In the years since its creation, Twig has been actively developed as a standalone project so that it has gained in features and performance over the original. Chyrp Lite has adopted this standalone version, maintained by [Fabien Potencier](https://github.com/twigphp) at SensioLabs. Whether creating new templates or updating old ones, be sure to read the extensive documentation for designers and developers available at the [Twig homepage](http://twig.sensiolabs.org).
 
-Please read the [Twig Reference (Legacy)](Twig-Reference-(Legacy)) for further information on the version of Twig integrated with Chyrp Lite's "Saxaul" and "Kordofan" releases.
-
 ## Leaf
 [Leaf](https://github.com/xenocrat/chyrp-lite/blob/master/includes/lib/Leaf.php) is Chyrp Lite's Twig extension class. Leaf adds many useful functions and filters to the default set provided by the Twig template engine:
 
