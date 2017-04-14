@@ -26,3 +26,4 @@
 * [Introduction to Triggers](https://github.com/xenocrat/chyrp-lite/wiki/Introduction-to-Triggers)
 * [Adding Ajax Functionality](https://github.com/xenocrat/chyrp-lite/wiki/Adding-Ajax-Functionality)
 * [Working with Model](https://github.com/xenocrat/chyrp-lite/wiki/Working-with-Model)
+* [Working with Config](https://github.com/xenocrat/chyrp-lite/wiki/Working-with-Config)
