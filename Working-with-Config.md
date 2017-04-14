@@ -7,7 +7,7 @@ You can access a singleton reference to the __Config__ class using `Config::curr
 Upon instantiation, the class will read the configuration from the file _includes/config.json.php_ and create a public attribute for each named configuration setting discovered in the file. This means that getting the value of a setting is as simple as accessing the desired attribute of the __Config__ class, e.g. `Config::current()->name`. Note that modifying an attribute directly will not result in a permanent change to the modified value; use the `set()` method instead.
 
 ### Set
-Use the `set()` method to add a new configuration setting or update the value of a setting. The name can be any non-numeric string, and the value can be any JSON-encodable data, e.g. `Config::current()->set("name", "My Awesome Site")`. The method will return `true` for success and `false` for failure.
+Use the `set()` method to add a new setting to the configuration file or update the value of a setting. The name can be any non-numeric string, and the value can be any JSON-encodable data, e.g. `Config::current()->set("name", "My Awesome Site")`. The method will return `true` for success and `false` for failure.
 
 ### Remove
 Use the `remove()` method to permanently remove a setting from the configuration file, e.g. `Config::current()->remove("name")`. The method will return `true` for success and `false` for failure.
