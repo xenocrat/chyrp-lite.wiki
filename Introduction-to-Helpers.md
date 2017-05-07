@@ -37,7 +37,6 @@ Name | Description
 
 Name | Description
 -------- | -----------
-`arr2xml()` | Recursively adds an array to a SimpleXML object.
 `comma_sep()` | Converts a comma-seperated string into an array of the listed values.
 `fallback()` | Sets the supplied variable if it is not already set, using the supplied arguments as candidates.
 `keywords()` | Parse keyword searches for values in specific database columns.
@@ -48,7 +47,6 @@ Name | Description
 `shorthand_bytes()` | Decode shorthand bytes notation from php.ini.
 `slug()` | Generates a random slug value for posts and pages.
 `token()` | Salt and hash a unique token using the supplied data.
-`xml2arr()` | Recursively converts a SimpleXML object to an array.
 
 ### String Manipulation
 
