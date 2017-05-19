@@ -18,7 +18,7 @@ The process of creating a new database is different depending on your administra
 2. Add a user to your new database, and note the username and password.
 
 ### Install Chyrp Lite
-Open your favourite desktop or mobile web browser. In your browser's address bar, type \[your domain\]/chyrp/ to get started. You'll be greeted with Chyrp Lite's super simple installer:
+Open your favourite desktop or mobile web browser. In your browser's address bar, type _\[your domain\]/chyrp/install.php_ to get started. You'll be greeted with Chyrp Lite's super simple installer:
 
 [![A screenshot of Chyrp Lite's super simple installer](images/install_lo-res.png)](images/install_hi-res.png)
 
