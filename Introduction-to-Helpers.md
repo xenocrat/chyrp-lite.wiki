@@ -12,7 +12,7 @@ Name | Description
 Name | Description
 -------- | -----------
 `redirect()` | Redirects to the supplied URL and exits immediately.
-`self_url()` | Returns the current URL.
+`self_url()` | Returns an absolute URL for the current request.
 `show_403()` | Shows an error message with a 403 HTTP header.
 `show_404()` | Shows an error message with a 404 HTTP header.
 `url()` | Generate the canonical URL for an action e.g. `url('controls')`.
