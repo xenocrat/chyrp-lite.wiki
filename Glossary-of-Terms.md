@@ -23,7 +23,7 @@ An extension that enables Chyrp Lite to support different types of content in bl
 Not to be confused with the browser plug-in of the same name, the Flash (as in “newsflash”) system is how Chyrp Lite delivers notifications to blog visitors. You will see a flash notification near the top of the web page after you take an action such as logging in or publishing a blog post.
 
 ### Group
-Registered users of your blog can be categorised into different groups, with corresponding permissions.
+Registered users of your blog can be categorised into groups with differing permissions.
 
 ### jQuery
 A widely-used JavaScript library that comes bundled with Chyrp Lite. [jQuery](http://jquery.com/) makes it easy to add powerful scripting features and it ensures compatibility with a wide variety of web browsers. Chyrp Lite can function without jQuery, but it's much nicer with it!
@@ -77,7 +77,7 @@ An extension that can radically alter the presentation and behaviour of your blo
 See [localization](#localization).
 
 ### Trigger
-A trigger is a function invoked by Chyrp Lite at a certain point in time. Triggers come in two flavours, calls and filters.
+A trigger is a function invoked by Chyrp Lite at a certain point in time. Triggers come in two flavours: calls and filters.
 
 ### Twig
 Twig is Chyrp Lite's template engine. Your site's pages are constructed by processing one or more template files known as twigs.
