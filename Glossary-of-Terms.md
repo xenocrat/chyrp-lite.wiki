@@ -5,7 +5,7 @@ A special area of your Chyrp Lite website only accessible by certain groups of p
 A very popular and widely available flavour of web server software. [Apache](http://httpd.apache.org/) is usually deployed on a [Linux OS](#linux).
 
 ### AJAX
-The name for [several techniques](http://en.wikipedia.org/wiki/Ajax_(programming)) that when combined enable Chyrp Lite to provide features such as inline post editing and infinite scrolling.
+The name for [several techniques](http://en.wikipedia.org/wiki/Ajax_(programming)) that when combined enable Chyrp Lite to provide features such as inline post management and infinite scrolling.
 
 ### Controller
 Handler for URLs. The two built-in controllers are Main and Admin.
@@ -17,7 +17,7 @@ Chyrp Lite stores all your blog content in a [database](https://en.wikipedia.org
 Add features that change the presentation or behaviour of your blog. There are four types of extension: [feathers](#feather), [modules](#module), [themes](#theme), and [translations](#localization).
 
 ### Feather
-An extension that enables Chyrp Lite to support different types of content in blog posts. A feather can make it easier for you to add a certain content type to your blog posts and make it possible for your theme to render the posts in a way tailored to the content.
+An extension that enables Chyrp Lite to support different types of content in blog posts.
 
 ### Flash
 Not to be confused with the browser plug-in of the same name, the Flash (as in “newsflash”) system is how Chyrp Lite delivers notifications to blog visitors. You will see a flash notification near the top of the web page after you take an action such as logging in or publishing a blog post.
@@ -26,13 +26,13 @@ Not to be confused with the browser plug-in of the same name, the Flash (as in �
 Registered users of your blog can be categorised into different groups, with corresponding permissions.
 
 ### jQuery
-A widely-used JavaScript library that comes bundled with Chyrp Lite. [jQuery](http://jquery.com/) enables many powerful scripting features and ensures compatibility with a wide variety of web browsers. Chyrp Lite can function without jQuery, but it's much nicer with it!
+A widely-used JavaScript library that comes bundled with Chyrp Lite. [jQuery](http://jquery.com/) makes it easy to add powerful scripting features and it ensures compatibility with a wide variety of web browsers. Chyrp Lite can function without jQuery, but it's much nicer with it!
 
 ### JSON
 A human-readable data serialization [format](http://www.json.org/) used by Chyrp Lite to store your blog's configuration and for importing/exporting users and groups.
 
 ### Leaf
-Leaf is Chyrp Lite's [Twig](#twig) extension class. Leaf adds many useful functions and filters to the default set provided by the Twig template engine
+Leaf is Chyrp Lite's [Twig](#twig) extension class. Leaf adds many useful functions and filters to the default set provided by the Twig template engine.
 
 ### Linux
 A Unix-like computer operating system. [Linux](http://www.linux.org/) is commonly used as a platform for hosting web server software.
@@ -53,7 +53,7 @@ A package that extends the functionality of your Chyrp Lite install.
 A database format. [MySQL](http://www.mysql.com) is one of two database formats [supported](Requirements-and-Procedures#requirements) by Chyrp Lite.
 
 ### Page
-An article published separate from your blog content. Pages are similar to textual blog posts, but they do not appear in the blog index. Pages can be organised in a hierarchy – each page can have a "parent" page and multiple "children".
+An article published separate from your blog content. Pages are similar to textual blog posts, but they do not appear in the blog index. Pages can be organised in a hierarchy with each page having a "parent" and multiple "children".
 
 ### Permissions
 Things a group of users can do, such as adding or editing posts, adding drafts, etc.
