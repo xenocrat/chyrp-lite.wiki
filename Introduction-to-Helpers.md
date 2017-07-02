@@ -40,7 +40,6 @@ Name | Description
 `comma_sep()` | Converts a comma-seperated string into an array of the listed values.
 `fallback()` | Sets the supplied variable if it is not already set, using the supplied arguments as candidates.
 `keywords()` | Parse keyword searches for values in specific database columns.
-`list_notate()` | Notates an array as a list of things.
 `match()` | Try to match a string against an array of regular expressions.
 `oneof()` | Crawls the supplied set of arguments in search of a candidate that has a substantial value.
 `random()` | Generates a string of alphanumeric random characters.
