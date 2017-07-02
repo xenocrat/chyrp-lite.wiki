@@ -37,7 +37,6 @@ Name | Description
 
 Name | Description
 -------- | -----------
-`comma_sep()` | Converts a comma-seperated string into an array of the listed values.
 `fallback()` | Sets the supplied variable if it is not already set, using the supplied arguments as candidates.
 `keywords()` | Parse keyword searches for values in specific database columns.
 `match()` | Try to match a string against an array of regular expressions.
