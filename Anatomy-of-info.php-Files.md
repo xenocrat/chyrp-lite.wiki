@@ -5,6 +5,7 @@ The return value is an array containing the extension metadata.
 At the discretion of the extension author, metadata strings can be localised using the [`__()`](Localizing-Extensions#__text-domain) helper function. Chyrp Lite will attempt to load an appropriate translator from the extension's *locale* folder prior to scanning.
 
 ## Modules
+Here is an example _info.php_ file for modules:
 
     <?php
     return array(
@@ -26,11 +27,10 @@ At the discretion of the extension author, metadata strings can be localised usi
         "uploader"      => true
     );
 
-An example _info.php_ file for modules can be seen above. `notifications`, `conflicts`, `dependencies`, `confirm`, and `uploader` are all optional.
-
-`conflicts` is an array of modules (based on their directory name) that this module conflicts with. The user will be warned on the Extend page about conflicts a module has with any enabled modules. Set `uploader` to true if your module offers a file upload facility. `dependencies` is an array of modules that must be installed and enabled for this module to function.
+`notifications`, `conflicts`, `dependencies`, `confirm`, and `uploader` are all optional. `conflicts` is an array of modules (based on their directory name) that this module conflicts with. The user will be warned on the Extend page about conflicts a module has with any enabled modules. Set `uploader` to true if your module offers a file upload facility. `dependencies` is an array of modules that must be installed and enabled for this module to function.
 
 ## Feathers
+Here is an example _info.php_ file for feathers:
 
     <?php
     return array(
@@ -48,9 +48,10 @@ An example _info.php_ file for modules can be seen above. `notifications`, `conf
         "uploader"      => true
     );
 
-An example _info.php_ file for feathers can be seen above. `notifications`, `confirm`, and `uploader` are optional. Set `uploader` to true if your feather offers a file upload facility.
+`notifications`, `confirm`, and `uploader` are optional. Set `uploader` to true if your feather offers a file upload facility.
 
 ## Themes
+Here is an example _info.php_ file for themes:
 
     <?php
     return array(
@@ -62,5 +63,3 @@ An example _info.php_ file for feathers can be seen above. `notifications`, `con
             "name"    	=> "Anonymous Coward",
             "url"     	=> "http://myhomepage.com/")
     );
-
-An example _info.php_ file for themes can be seen above.
