@@ -27,7 +27,7 @@ Here is an example _info.php_ file for modules:
         "uploader"      => true
     );
 
-The items `notifications`, `conflicts`, `dependencies`, `confirm`, and `uploader` are all optional. `conflicts` is an array of modules (based on their directory name) that this module conflicts with. The user will be warned on the Extend page about conflicts a module has with any enabled modules. Set `uploader` to true if your module offers a file upload facility. `dependencies` is an array of modules that must be installed and enabled for this module to function.
+The items `notifications`, `conflicts`, `dependencies`, `confirm`, and `uploader` are all optional. `conflicts` is an array of modules (based on their directory name) that this module conflicts with. The user will be warned on the Extend page about conflicts a module has with any enabled modules. `dependencies` is an array of modules that must be installed and enabled for this module to function. Set `uploader` to true if your module offers a file upload facility.
 
 ## Feathers
 Here is an example _info.php_ file for feathers:
