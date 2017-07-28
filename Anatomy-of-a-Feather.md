@@ -12,13 +12,13 @@ This function is called when the Feather is enabled.
 ##### __uninstall($confirm)
 This function is called when the feather is disabled. There is one possible argument, and that's if your feather has a `confirm` [metadata item](Anatomy-of-info.php-Files#feathers); the argument will be a boolean of whether or not the user confirmed the dialogue.
 
-##### submit()
+##### submit()
 This is the function called when submitting a post.
 
 ##### update($post)
 This is the function called when updating a post.
 
-##### title($post)
+##### title($post)
 This function should return the most logical title for the post. If there is no obvious title field that you can return, use `$post->title_from_excerpt()`.
 
 ##### excerpt($post)
