@@ -16,11 +16,11 @@ _feed_ | Redirects to the RSS feed
 The ultimate aim of routing is to determine an action. The route action corresponds to a PHP function that will be called and expected to serve the page the visitor wants to see; that function might reside in the controller (a "native" responder) or it might be a [trigger](Introduction-to-Triggers) function existing in an extension, matching the pattern `route_<<action>>()` or `<<controller>>_<<action>>()`. Firstly the Route class will decompose the requested URL and make an initial attempt to determine the action. Next the Route class will hand over to the controller. It's the job of the controller to parse the URL and build a list of actions that "look like" the URL should go to them. The controller then hands back to the Route class to try each action in turn. Here is the workflow Chyrp Lite uses when you request a URL:
 
 1. Receive URL request.
-* Controller is prepared.
-* Route is initiated with the prepared controller.
-* Route makes an initial attempt at determining the action.
-* Route gives the controller the opportunity to determine the action.
-* Route loops through all potential actions until one returns `true`.
+2. Controller is prepared.
+3. Route is initiated with the prepared controller.
+4. Route makes an initial attempt at determining the action.
+5. Route gives the controller the opportunity to determine the action.
+6. Route loops through all potential actions until one returns `true`.
 
 Once a potential action responds by returning a value that evaluates to `!false` the Route class will stop trying alternatives. The responding function uses the controller's `display()` method to render the page for the visitor. If Route tries all the possibilities and all return `false` it will direct the visitor to a fallback page or the 404 (not found) error page as a last resort.
 
