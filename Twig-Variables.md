@@ -17,9 +17,9 @@ Variable | Description
 `theme.related_posts(post)` | Returns an array of 5 posts related to the supplied post.
 `theme.pages_list()` | Returns an array of the site's pages.
 `theme.archives_list()` | Returns an array of links to the monthly blog archives.
-`theme.feeds` | Generates a `<link>` for each of your blog's RSS feeds.
-`theme.stylesheets` | Generates a `<link>` for every file in the _stylesheets_ directory.
-`theme.javascripts` | Generates a `<link>` for every file in the _javascripts_ directory.
+`theme.feeds()` | Generates a `<link>` for each of your blog's RSS feeds.
+`theme.stylesheets()` | Generates a `<link>` for every file in the _stylesheets_ directory.
+`theme.javascripts()` | Generates a `<link>` for every file in the _javascripts_ directory.
 `theme.load_time` | Total server load time to complete this page request.
 `posts.prev_link()` | Generates `<a>` tag for earlier posts in the index.
 `posts.next_link()` | Generates `<a>` tag for newer posts in the index.
@@ -39,6 +39,7 @@ Variable | Description
 `page.created_at` | Timestamp for the creation of a page.
 `page.updated_at` | Timestamp for the most recent update of a page.
 `page.url` | The unique URL (slug) for a page.
+`page.slug` | Synonym for `page.url`.
 `page.url()` | Generates a fully qualified URL permalink for a page.
 `page.title` | Title of a page.
 `page.public` | Can the page be viewed without permission?
