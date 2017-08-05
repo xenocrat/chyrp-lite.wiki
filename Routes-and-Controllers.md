@@ -52,7 +52,11 @@ Multiple comma-separated routes can be added to the object:
 
 
 #### Adding Custom Routes Programatically
-Modules can add a custom route by calling the `add()` method of the Route class. When a route is added programatically, it will be saved to _config.json.php_ therefore routes should be added one time only in your module's [`__install()`](Anatomy-of-a-Module#public-static-function-__install) function and removed in the [`__uninstall()`](Anatomy-of-a-Module#public-static-function-__uninstall) function. Your custom route can also specify named GET parameters in parentheses, and if your route matches the URL requested by the visitor, those parameters will be populated by the controller and will be ready for use by your responder function. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php) module for an example:
+Modules can add a custom route by calling the `add()` method of the Route class. When a route is added programatically, it will be saved to _config.json.php_ therefore routes should be added one time only in your module's [`__install()`](Anatomy-of-a-Module#public-static-function-__install) function and removed in the [`__uninstall()`](Anatomy-of-a-Module#public-static-function-__uninstall) function.
+
+    Route::current()->add("blog", "index");
+
+Your custom route can also specify named `$_GET` parameters using parentheses, and if your route matches the URL requested by the visitor, those parameters will be populated by the controller and will be ready for use by your responder function. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php) module for an example:
 
     Route::current()->add("tag/(name)/", "tag");
 
