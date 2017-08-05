@@ -20,7 +20,7 @@ The ultimate aim of routing is to determine an action. The route action correspo
 3. Route is initiated with the prepared controller.
 4. Route makes an initial attempt at determining the action.
 5. Route gives the controller the opportunity to determine the action.
-6. Route loops through all potential actions until one returns `true`.
+6. Route loops through all potential actions until one returns `!false`.
 
 Once a potential action responds by returning a value that evaluates to `!false` the Route class will stop trying alternatives. The responding function uses the controller's `display()` method to render the page for the visitor. If Route tries all the possibilities and all return `false` it will direct the visitor to a fallback page or the 404 (not found) error page as a last resort.
 
@@ -28,7 +28,7 @@ Once a potential action responds by returning a value that evaluates to `!false`
 Custom routes tell Chyrp Lite to interpret a specific URL (relative to your install) as a particular combination of action and parameters. Custom routes are defined in the file _config.json.php_ in the _includes_ folder of your Chyrp Lite installation.
 
 #### When is a custom route necessary?
-Custom routes are necessary only for actions that accept arguments, or actions that do not map directly to a responder function.
+Custom routes are necessary only for actions that accept arguments via clean URLs, or actions that do not map directly to a responder function.
 
 #### Adding Custom Routes Manually
 To define a custom route manually, open the file _config.json.php_ in a text editor and add your routes to the "routes" object in the file. For example, the following would tell Chyrp Lite to interpret  \[your domain\]/blog as the blog's __index__ action:
@@ -52,7 +52,7 @@ Multiple comma-separated routes can be added to the object:
 
 
 #### Adding Custom Routes Programatically
-Modules can add a custom route by calling the `add()` method of the Route class. When a route is added programatically, it will be saved to _config.json.php_ therefore routes should be added one time only in your module's [`__install()`](Anatomy-of-a-Module#public-static-function-__install) function and removed in the [`__uninstall()`](Anatomy-of-a-Module#public-static-function-__uninstall) function. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php) module for an example:
+Modules can add a custom route by calling the `add()` method of the Route class. When a route is added programatically, it will be saved to _config.json.php_ therefore routes should be added one time only in your module's [`__install()`](Anatomy-of-a-Module#public-static-function-__install) function and removed in the [`__uninstall()`](Anatomy-of-a-Module#public-static-function-__uninstall) function. Your custom route can also specify named GET parameters in parentheses, and if your route matches the URL requested by the visitor, those parameters will be populated by the controller and will be ready for use by your responder function. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php) module for an example:
 
     Route::current()->add("tag/(name)/", "tag");
 
