@@ -17,6 +17,8 @@ Name | Description
 `paginate()` | Paginate the supplied array.
 `self_url()` | Return the URL of the current page.
 `url()` | Return the canonical URL for an action, optionally using the named Controller.
+`authenticate()` | Generates an authentication token for the visitor.
+`generate_captcha()` | Generates a captcha form element.
 
 Modules may provide functions as callable methods in the form `twig_function_<<name>>()`.
 
