@@ -19,6 +19,7 @@ Name | Description
 `url()` | Return the canonical URL for an action, optionally using the named Controller.
 `authenticate()` | Generates an authentication token for the visitor.
 `generate_captcha()` | Generates a captcha form element.
+`mailto()` | Returns the `<a>` attributes for obfuscated mailto.
 
 Modules may provide functions as callable methods in the form `twig_function_<<name>>()`.
 
