@@ -19,7 +19,7 @@ Name | Description
 `is_email()` | Does the string look like an email address?
 `generate_captcha()` | Generates a captcha form element.
 `paginate()` | Paginate the supplied array.
-`mailto()` | Returns the `<a>` attributes for obfuscated mailto: the supplied address.
+`mailto()` | Returns an obfuscated mailto: URL.
 
 Modules may provide functions as callable methods in the form `twig_function_<<name>>()`.
 
