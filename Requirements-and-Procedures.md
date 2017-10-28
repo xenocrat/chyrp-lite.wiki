@@ -1,6 +1,6 @@
 ## Requirements
 
-* PHP 5.3.2+
+* PHP 5.4+
 * MySQL:
   - MySQL 4.1+
   - [MySQLi](http://php.net/manual/en/book.mysqli.php) or [PDO](http://php.net/manual/en/ref.pdo-sqlite.php)
