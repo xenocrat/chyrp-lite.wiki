@@ -1,5 +1,10 @@
 Where available, Chyrp Lite uses PHP's [gettext](http://php.net/manual/en/book.gettext.php) extension to translate all the text it displays to visitors. If you would like to create a translation for Chyrp Lite, you can use the template files provided with each release to do a translation using any [gettext](http://www.gnu.org/software/gettext/manual/gettext.html)-compatible software such as [Poedit](http://poedit.net).
 
+Three things are needed for translations to work:
+1. Your server must have installed support for your choice of locale.
+2. Your PHP environment must be built with GNU gettext support.
+3. You must create a compiled translation file (ending in .mo extension).
+
 ## Translation Domains
 Chyrp Lite use multiple translation domains for its core, administration console, feathers and modules; each domain has its own _locale_ folder containing a template file you can use to create a translation file for the corresponding component.
 
