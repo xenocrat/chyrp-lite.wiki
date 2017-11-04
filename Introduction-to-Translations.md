@@ -6,7 +6,7 @@ Three things are needed for translations to work:
 3. You must create a compiled translation file (ending in .mo extension).
 
 ## Translation Domains
-Chyrp Lite use multiple translation domains for its core, administration console, feathers and modules; each domain has its own _locale_ folder containing a template file (ending in .pot extension) you can use to create a translation file (ending in .mo extension) for the corresponding component.
+Chyrp Lite use multiple translation domains for its core, administration console, feathers and modules; each domain has its own _locale_ folder containing a template file (.pot) you can use to create a translation file (.mo) for the corresponding component.
 
 ## Setting the Locale
 Locales will be available for selection on the __Settings > General__ page of the administration console if a valid locale subfolder is present within _includes/locale/_. A subfolder is not required to contain a translation file, so you will be able to install or test the translation file for a module, feather, or theme, even without a corresponding translation loaded for the core "chyrp" domain – just be sure to create the necessary subfolder within _includes/locale/_ before you test.
