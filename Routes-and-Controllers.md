@@ -1,4 +1,4 @@
-A route is the logic that matches the URL requested by a visitor with the page where they want to go. The __Route__ class handles the routing process, delegating authority to a designated controller. In a standard Chyrp Lite installation, there are two controllers: __Main__ and __Admin__. The main controller can determine all the actions a visitor to your blog might want to take, such as viewing pages and doing searches, whilst the admin controller determines the actions a logged-in administrator might want to take. Below is a list of actions handled by the Main controller.
+A route is the logic that matches the URL requested by a visitor with the web page they want to visit. The __Route__ class handles the routing process, delegating authority to a designated controller. In a standard Chyrp Lite installation, there are three controllers: __Main__, __Admin__, and __Ajax__. The main controller can determine all the actions a visitor to your blog might want to take, such as viewing pages and doing searches, whilst the admin controller determines the actions a logged-in administrator might want to take. Here are some of the actions handled by the Main controller:
 
 Action | Description
 --------|--------------
@@ -22,7 +22,7 @@ The ultimate aim of routing is to determine an action. The route action correspo
 5. Route gives the controller the opportunity to determine the action.
 6. Route loops through all potential actions until one returns `!false`.
 
-Once a potential action responds by returning a value that evaluates to `!false` the Route class will stop trying alternatives. The responding function uses the controller's `display()` method to render the page for the visitor. If Route tries all the possibilities and all return `false` it will direct the visitor to a fallback page or the 404 (not found) error page as a last resort.
+Once a potential action responds by returning a value that evaluates to `!false` the Route class will stop trying alternatives. The responding function uses the controller's `display()` method to render the page for the visitor. If Route tries all the possibilities and all return `false` it will direct the visitor to a pre-prepared failure page or the 404 (not found) error page as a last resort.
 
 ## Custom Routes
 Custom routes tell Chyrp Lite to interpret a specific URL (relative to your install) as a particular combination of action and parameters. Custom routes are defined in the file _config.json.php_ in the _includes_ folder of your Chyrp Lite installation.
