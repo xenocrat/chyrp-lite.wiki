@@ -1,16 +1,4 @@
-A route is the logic that matches the URL requested by a visitor with the web page they want to visit. The __Route__ class handles the routing process, delegating authority to a designated controller. In a standard Chyrp Lite installation, there are three controllers: __Main__, __Admin__, and __Ajax__. The main controller can determine all the actions a visitor to your blog might want to take, such as viewing pages and doing searches, whilst the admin controller determines the actions a logged-in administrator might want to take. Here are some of the actions handled by the main controller:
-
-Action | Description
---------|--------------
-_index_ | The blog index (also default action)
-_view_ | Viewing an individual blog post
-_login_ | Log-in page for registered users
-_logout_ | Log-out the current user
-_register_ | User registration page
-_lost_password_ | Password recovery page
-_search_ | Results page for searches
-_archive_ | The blog archive pages
-_feed_ | Redirects to the RSS feed
+A route is the logic that matches the URL requested by a visitor with the web page they want to visit. The __Route__ class handles the routing process, delegating authority to a designated controller. In a standard Chyrp Lite installation, there are three controllers: __Main__, __Admin__, and __Ajax__. The main controller can determine all the actions a visitor to your blog might want to take, such as viewing pages and doing searches, whilst the admin controller determines the actions a logged-in administrator might want to take.
 
 ## How do routes work?
 The ultimate aim of routing is to determine an action. The route action corresponds to a PHP function that will be called and expected to serve a page to the visitor; that function might reside in the controller (a "native" responder) or it might be a [trigger](Introduction-to-Triggers) function existing in an extension, matching the pattern `route_<<action>>()` or `<<controller>>_<<action>>()`. Firstly the Route class will decompose the requested URL and make an initial attempt to determine the action. Next the Route class will hand over to the controller. It's the job of the controller to parse the URL and build a list of actions that "look like" the URL should go to them. The controller then hands back to the Route class to try each action in turn. Here is the workflow Chyrp Lite uses when you request a URL:
@@ -70,7 +58,7 @@ If your module adds custom routes it should also implement the `parse_urls($urls
     }
 
 #### Responding to Actions Without a Custom Route
-Your module can also respond to an action using a [trigger](Introduction-to-Triggers) function even if it has not added a custom route, but it will be restricted to using a dirty URL. For example, the Likes module uses a `route_like()` trigger function to respond when a visitor clicks on a "Like!" link with the URL `/?action=like`. This method should be used only for actions that do not display content to avoid exposing dirty URLs to visitors.
+Your module can also respond to an action using a [trigger](Introduction-to-Triggers) function even if it has not added a custom route, but it will be restricted to using a dirty URL. For example, the Likes module uses a `route_like()` trigger function to respond when a visitor clicks on a "Like!" link with the URL _/?action=like_. This method should be used only for actions that do not display content to avoid exposing dirty URLs to visitors.
 
 ## Targeting Actions
 When you browse your blog, route actions will appear in your web browser's address bar as part of the URL path. Your blog themes and modules can inspect the action and respond differently to different actions.
@@ -92,3 +80,7 @@ The following statement will evaluate to `true` only if the current page is the 
 You can also request the correct URL for an action by supplying the action to the [`url()`](Introduction-to-Helpers#routing) helper function:
 
     url("archive");
+
+## Overloading Native Responders
+
+You can overload a native responder by creating a module that defines a correctly named trigger function. For example, you can overload MainController's native `login()` responder by adding a function named `main_login()` to your module. Your module's responder will be called before the one in MainController and you can decide whether or not to respond to the request. If your function returns `false` the routing process will continue and the native responder will handle the response.
