@@ -1,4 +1,4 @@
-Authors of themes, feathers, and modules are encouraged to put an _info.php_ file in the extension's folder to provide metadata about the extension. The file is used to store attribution, version, and other information that is presented to blog administrators. Chyrp Lite will `include` _info.php_ files when scanning and initializing extensions.
+Authors of themes, feathers, and modules are encouraged to put an _info.php_ file in the extension's folder. This file is used to store attribution, version, and other information that is presented to blog administrators. Chyrp Lite will `include` _info.php_ files when scanning extensions in the administration console.
 
 The return value is an array containing the extension metadata.
 
