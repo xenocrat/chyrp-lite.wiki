@@ -1,4 +1,4 @@
-Twig is Chyrp Lite's template engine. Each page of a Chyrp Lite website is constructed by processing one or more template files known as __twigs__, each of which provides a piece of the web page that will eventually be displayed to the visitor. Twig files use a ".twig" file extension.
+Twig is Chyrp Lite's template engine. Each page of a Chyrp Lite website is constructed by processing one or more template files known as __twigs__, each of which provides a piece of the web page that will eventually be displayed to the visitor. Twig template files use a ".twig" file extension.
 
 The Twig template engine was originally created for Chyrp by [Armin Ronacher](https://github.com/mitsuhiko). In the years since its creation, Twig has been actively developed as a standalone project so that it has gained in features and performance over the original. Chyrp Lite has adopted this standalone version, maintained by [Fabien Potencier](https://github.com/twigphp) at SensioLabs. Whether creating new templates or updating old ones, be sure to read the extensive documentation for designers and developers available at the [Twig homepage](http://twig.sensiolabs.org).
 
