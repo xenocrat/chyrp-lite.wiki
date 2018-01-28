@@ -13,7 +13,7 @@ The ultimate aim of routing is to determine an action. The route action correspo
 Once a potential action responds by returning a value that evaluates to `!false` the Route class will stop trying alternatives. The responding function uses the controller's `display()` method to render the page for the visitor. If Route tries all the possibilities and all return `false` it will direct the visitor to a pre-prepared failure page or the 404 (not found) error page as a last resort.
 
 ## Custom Routes
-Custom routes tell Chyrp Lite to interpret a specific URL (relative to your install) as a particular combination of action and parameters. Custom routes are defined in the file _config.json.php_ in the _includes_ folder of your Chyrp Lite installation.
+Custom routes tell MainController to interpret a specific URL (relative to your blog's index) as a particular combination of action and parameters. Custom routes are defined in the file _config.json.php_ in the _includes_ folder of your Chyrp Lite installation.
 
 #### When is a custom route necessary?
 Custom routes are necessary only for actions that accept arguments via clean URLs, or actions that do not map directly to a responder function.
@@ -40,7 +40,7 @@ Multiple comma-separated routes can be added to the object:
 
 
 #### Adding Custom Routes Programatically
-Modules can add a custom route by calling the `add()` method of the Route class. When a route is added programatically, it will be saved to _config.json.php_ therefore routes should be added one time only in your module's [`__install()`](Anatomy-of-a-Module#public-static-function-__install) function and removed in the [`__uninstall()`](Anatomy-of-a-Module#public-static-function-__uninstall) function.
+Modules can add a custom route by calling the `add()` method of the Route class. When a route is added programatically, it will be saved permanently to _config.json.php_ therefore routes should be added one time only in your module's [`__install()`](Anatomy-of-a-Module#public-static-function-__install) function and removed in the [`__uninstall()`](Anatomy-of-a-Module#public-static-function-__uninstall) function.
 
     Route::current()->add("blog", "index");
 
