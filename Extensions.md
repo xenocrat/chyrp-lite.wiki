@@ -1,11 +1,11 @@
-Chyrp Lite isn't complete without activating a few extensions. Many useful extensions come bundled with Chyrp Lite, and you can also create your own extensions or download extensions created by other users.
+There are four types of extensions: [modules](Glossary-of-Terms#module), [feathers](Glossary-of-Terms#feather), [themes](Glossary-of-Terms#theme), and [translations](Glossary-of-Terms#localization). Many useful extensions come bundled with Chyrp Lite, and you can also create your own extensions or download extensions created by other users.
 
-##Installing Extensions
-To install extensions, you have to determine what type of extension it is. It can be a [module](Glossary-of-Terms#module), a [feather](Glossary-of-Terms#feather), a [theme](Glossary-of-Terms#theme), or a [translation](Glossary-of-Terms#localization). There's a different setup process for each type.
+## Installing Extensions
+Installation varies slightly depending on what type of extension you are installing.
 
 ### Feathers
 1. Download and unzip the feather
-2. Upload the feather to the _feathers_ folder.
+2. Upload the feather's containing folder into the _feathers_ folder.
 3. Open your web browser and navigate to your Chyrp Lite administration console.
 4. Click on the __Extend__ tab, and then the __Feathers__ sub tab.
 5. Find the Feather you wish to install and click the __Enable__ button.
@@ -14,7 +14,7 @@ You can now use the feather by navigating to the __Write__ tab and choosing the 
 
 ### Modules
 1. Download and unzip the module.
-2. Upload the module to the _modules_ folder.
+2. Upload the module's containing folder into the _modules_ folder.
 3. Open your web browser and navigate to your Chyrp Lite administration console.
 4. Click on the __Extend__ tab.
 5. Find the Module you wish to install and click the __Enable__ button.
@@ -23,7 +23,7 @@ The module is now installed and is ready for action. Keep in mind that some modu
 
 ### Themes
 1. Download and unzip the theme.
-2. Upload the theme to the _themes_ folder. Make sure that it is contained in its own folder.
+2. Upload the theme's containing folder into the _themes_ folder.
 3. Open your web browser and navigate to your Chyrp Lite administration console.
 4. Click on the __Extend__ tab, and then the __Themes__ sub tab.
 5. Find the theme you wish to select and click on the __Select__ button.
