@@ -1,4 +1,4 @@
-There are four types of extensions: [modules](Glossary-of-Terms#module), [feathers](Glossary-of-Terms#feather), [themes](Glossary-of-Terms#theme), and [translations](Glossary-of-Terms#localization). Many useful extensions come bundled with Chyrp Lite, and you can also create your own or download extensions created by other users.
+There are four types of extensions: [modules](Glossary-of-Terms#module), [feathers](Glossary-of-Terms#feather), [themes](Glossary-of-Terms#theme), and [translations](Glossary-of-Terms#localization). Many useful extensions come bundled with Chyrp Lite, and you can also create your own.
 
 ## Installing Extensions
 Installation varies slightly depending on what type of extension you are installing.
