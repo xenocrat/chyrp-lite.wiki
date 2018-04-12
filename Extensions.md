@@ -8,7 +8,7 @@ Installation varies slightly depending on what type of extension you are install
 2. Upload the feather's containing folder into the _feathers_ folder.
 3. Open your web browser and navigate to your Chyrp Lite administration console.
 4. Click on the __Extend__ tab, and then the __Feathers__ sub tab.
-5. Find the Feather you wish to install and click the __Enable__ button.
+5. Find the feather in the list and click the __Enable__ button.
 
 You can now use the feather by navigating to the __Write__ tab and choosing the feather you uploaded.
 
@@ -17,7 +17,7 @@ You can now use the feather by navigating to the __Write__ tab and choosing the 
 2. Upload the module's containing folder into the _modules_ folder.
 3. Open your web browser and navigate to your Chyrp Lite administration console.
 4. Click on the __Extend__ tab.
-5. Find the Module you wish to install and click the __Enable__ button.
+5. Find the the module in the list and click the __Enable__ button.
 
 The module is now installed and is ready for action. Keep in mind that some modules may conflict with each other if they do similar tasks. If a module conflicts with another module that is enabled, the conflict will be reported beneath the module's description.
 
