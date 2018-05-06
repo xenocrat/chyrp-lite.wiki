@@ -42,6 +42,7 @@ Name | Description
 `keywords()` | Parse keyword searches for values in specific database columns.
 `match()` | Try to match a string against an array of regular expressions.
 `oneof()` | Crawls the supplied set of arguments in search of a candidate that has a substantial value.
+`derezz()` | Strips tags from the supplied variable and tests it for emptiness.
 `random()` | Generates a string of alphanumeric random characters.
 `shorthand_bytes()` | Decode shorthand bytes notation from php.ini.
 `slug()` | Generates a random slug value for posts and pages.
