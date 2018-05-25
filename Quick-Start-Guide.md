@@ -17,7 +17,7 @@ The process of creating a new database is different depending on your administra
 1. Create a new MySQL database and make a note of the name you give it.
 2. Add a user to your new database, and note the username and password.
 
-If you prefer to use SQLite instead of MySQL, you don't need to prepare anything in advance. In the installer, you simply change the adapter type and then enter the filesystem path and name for the SQLite database file; it will be created automatically during installation.
+If you prefer to use SQLite instead of MySQL, you don't need to prepare anything in advance. In the installer, simply change the database adapter type and then enter the filesystem path and file name on your server where you would like the SQLite database file to be stored; it will be created automatically during installation.
 
 ### Install Chyrp Lite
 Open your favourite desktop or mobile web browser. In your browser's address bar, go to the URL _\[your domain\]/chyrp/install.php_ to get started. You'll be greeted with Chyrp Lite's super simple installer:
