@@ -8,7 +8,7 @@ A very popular and widely available flavour of web server software. [Apache](htt
 The name for [several techniques](http://en.wikipedia.org/wiki/Ajax_(programming)) that when combined enable Chyrp Lite to provide features such as inline post management and infinite scrolling.
 
 ### Controller
-Handler for URLs. The two built-in controllers are Main and Admin.
+Handler for URLs. The three built-in controllers are Main, Admin, and Ajax.
 
 ### Database
 Chyrp Lite stores all your blog content in a [database](https://en.wikipedia.org/wiki/Database) file on your web server. When a visitor views a blog post, the content is retrieved from the database and inserted into the web page.
