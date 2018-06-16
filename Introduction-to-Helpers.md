@@ -60,7 +60,7 @@ Name | Description
 `pluralize()` | Pluralizes a word.
 `sanitize()` | Sanitizes a string of troublesome characters, typically for use in URLs.
 `sanitize_html()` | Sanitize HTML to disable scripts and obnoxious attributes.
-`truncate()` | Truncates a string to ensure it is no longer than the requested length.
+`truncate()` | Truncates a string to the requested number of characters or less.
 `unfix()` | Undoes neutralization of HTML and quotes in strings.
 
 ### Remote Fetches
