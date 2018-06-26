@@ -8,6 +8,7 @@ Chyrp Lite can be installed in your server's [document root directory](http://ht
 
 1. Via FTP or your preferred method, Create a _chyrp_ directory in your server's document root directory.
 2. Upload the contents of the _chyrp-lite-\[version\]_ folder on your computer to the _chyrp_ directory on your server.
+3. Delete the _tools_ folder from your server – you won't need it.
 
 ### Create a Database
 Chyrp Lite stores your blog posts in a database. Before we set up Chyrp Lite we need to create a database on the server. For this guide, we'll be creating a MySQL database. We will also create a new database user. A username and password is required for anyone wishing to access the database, and these credentials are distinct from any other usernames and passwords you might use to access your web server or to log in to Chyrp Lite.
