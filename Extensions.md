@@ -4,7 +4,7 @@ There are four types of extensions: [modules](Glossary-of-Terms#module), [feathe
 Installation varies slightly depending on what type of extension you are installing.
 
 ### Feathers
-1. Download and unzip the feather
+1. Download and unzip the feather.
 2. Upload the feather's containing folder into the _feathers_ folder.
 3. Open your web browser and navigate to your Chyrp Lite administration console.
 4. Click on the __Extend__ tab, and then the __Feathers__ sub tab.
