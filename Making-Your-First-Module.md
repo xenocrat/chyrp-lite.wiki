@@ -57,3 +57,5 @@ Now you can visit the URL _\[your domain\]/\[chyrp path\]/tools/gettext.php_ in 
             * _en\_US_
                 * _LC\_MESSAGES_
                     * _my\_awesome\_module.pot_
+
+Modules can do much more than we've seen here, but this should get you started!
