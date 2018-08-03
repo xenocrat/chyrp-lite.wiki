@@ -1,7 +1,7 @@
-Welcome to the documentation wiki for Chyrp Lite, an ultra-lightweight blogging engine.
+Welcome to the documentation wiki for Chyrp Lite: an ultra-lightweight blogging engine, written in PHP.
 
 ## Get me started!
-Make sure your server setup meets the minimum [requirements](Requirements-and-Procedures) and then read the [Quick Start Guide](Quick-Start-Guide) for step-by-step illustrated instructions to get you blogging. You can find definitions for terms commonly used throughout this wiki in the [Glossary of Terms](Glossary-of-Terms).
+You can install Chyrp Lite in three steps. Make sure your server setup meets the minimum [requirements](Requirements-and-Procedures) and then read the [Quick Start Guide](Quick-Start-Guide) for step-by-step illustrated instructions to get you blogging. You can find definitions for terms commonly used throughout this wiki in the [Glossary of Terms](Glossary-of-Terms).
 
 ## Further reading
 This wiki contains comprehensive documentation for users and developers looking to do more with Chyrp Lite. If you want to modify an existing theme or create a new theme, start by reading [Tour of a Theme](Tour-of-a-theme). If you want to create a Feather or Module, start by reading [Making Your First Module](Making-Your-First-Module), [Anatomy of a Module](Anatomy-of-a-Module) and [Anatomy of a Feather](Anatomy-of-a-Feather).
