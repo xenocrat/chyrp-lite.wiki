@@ -36,7 +36,7 @@ We can add a file named [_info.php_](Anatomy-of-info.php-Files#modules) to our m
             "url"       => "http://myhomepage.com/")
     );
 
-This file is particularly useful if you plan to distribute your module for other people to use. The other nicety that can be useful for distribution is a [.pot](Introduction-to-Translations#translation-domains) translation template file. To generate one of these, first you need to create the directory structure to contain it:
+This file is particularly useful if you plan to distribute your module for other people to use. The other nicety that can be useful for distribution is a [.pot](Introduction-to-Translations#translation-domains) template file. The .pot file is a template that can be used to create translation files. To generate one of these, first you need to create the directory structure to contain it:
 
 * _modules_
     * _my\_awesome\_module_
