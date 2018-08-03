@@ -1,4 +1,4 @@
-[Modules](Anatomy-of-a-Module) are the most powerful and general-purpose of the four types of [extensions](Extensions), but a module does not have to be complicated for it to be useful. This article will teach you how to make a very simple module that greats the user with a message when they log in.
+[Modules](Anatomy-of-a-Module) are the most powerful and general-purpose of the four types of [extensions](Extensions), but a module does not have to be complicated for it to be useful. This article will teach you how to make a very simple module that greets the user with a message when they log in.
 
 ## The Basics
 The bare minimum required to make a functioning module is this: a sub-directory located in your installation's _modules_ directory containing a PHP file with a matching name. For this example, we will create a directory named _my_awesome_module_ that contains a file named _my_awesome_module.php_. The contents of the PHP file will be as follows:
