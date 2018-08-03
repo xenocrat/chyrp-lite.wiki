@@ -11,12 +11,12 @@ The bare minimum required to make a functioning module is this: a sub-directory 
         }
     
 
-The most important thing to note in this file is that it extends the Modules class with a class named after the file and its containing directory (using [camelization](Introduction-to-Helpers#string-manipulation) rules). The class has only one public function; this is a [trigger](Introduction-to-Triggers) responder that will be called when the user logs in and the call "user_logged_in" is triggered. The function calls Chyrp Lite's [Flash](Glossary-of-Terms#flash) class and tells it to display a notice to the user; the notice is defined using the [__()](Localizing-Extensions#__text-domain) helper that will translate the message into the blog's chosen language if our module has a suitable translation file installed.
+The most important thing to note in this file is that it extends the Modules class with a class named after the file and its containing directory (using [camelization](Introduction-to-Helpers#string-manipulation) rules). The class has only one public function; this is a [trigger](Introduction-to-Triggers) responder that will be called when the user logs in and the call "user_logged_in" is triggered. The function calls Chyrp Lite's [Flash](Glossary-of-Terms#flash) class and tells it to display a notice to the user; the notice is defined using the [__()](Localizing-Extensions#__text-domain) helper that will translate the greeting into the blog's chosen language if our module has a suitable translation file installed.
 
 That's all we need to make the most basic module, but we can add some niceties.
 
 ## The Niceties
-We can add a file named [_info.php_](Anatomy-of-info.php-Files#modules) to our module's directory. This is a PHP file that contains metadata about our module, some of which will be displayed in the admin console. The contents are as follows:
+We can add a file named [_info.php_](Anatomy-of-info.php-Files#modules) to our module's directory. This is a PHP file that contains metadata about our module, some of which will be displayed when the module is listed in the admin console. The contents are as follows:
 
     <?php
     return array(
