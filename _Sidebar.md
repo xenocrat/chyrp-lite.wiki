@@ -13,6 +13,7 @@
 * [Twig Variables](https://github.com/xenocrat/chyrp-lite/wiki/Twig-Variables)
 * [Routes and Controllers](https://github.com/xenocrat/chyrp-lite/wiki/Routes-and-Controllers)
 * [Tour of a Theme](https://github.com/xenocrat/chyrp-lite/wiki/Tour-of-a-theme)
+* [Making Your First Module](https://github.com/xenocrat/chyrp-lite/wiki/Making-Your-First-Module)
 
 ## Development:
 * [Debug and Tester Modes](https://github.com/xenocrat/chyrp-lite/wiki/Debug-and-Tester-Modes)
