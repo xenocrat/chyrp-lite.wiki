@@ -36,7 +36,7 @@ We can add a file named [_info.php_](Anatomy-of-info.php-Files#modules) to our m
             "url"       => "http://myhomepage.com/")
     );
 
-This file is particularly useful if you plan to distribute your module for other people to use. The other nicety that can be useful for distribution is a [.pot](Introduction-to-Translations#translation-domains) template file. The .pot file is a template that can be used to create translation files. To generate one of these, first you need to create the directory structure to contain it:
+This file is particularly useful if you plan to distribute your module for other people to use. The other nicety that can be useful for distribution is a [.pot](Introduction-to-Translations#translation-domains) file. The .pot file is a template that can be used to create translation files for your module. To generate one of these, first you need to create the directory structure to contain it:
 
 * _modules_
     * _my\_awesome\_module_
@@ -47,7 +47,7 @@ This file is particularly useful if you plan to distribute your module for other
                 * _LC\_MESSAGES_
                     * (empty)
 
-Now you can visit the URL _\[your domain\]/\[chyrp path\]/tools/gettext.php_ to scan the installation and create .pot files for all translated strings. Once this is done you will find a new file in your module:
+Now you can visit the URL _\[your domain\]/\[chyrp path\]/tools/gettext.php_ in your web browser to scan the installation and create .pot files for all translated strings. Once this is done you will find a new file in your module:
 
 * _modules_
     * _my\_awesome\_module_
