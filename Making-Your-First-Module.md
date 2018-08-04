@@ -18,7 +18,6 @@ Here's the structure of our module:
 * _modules_
     * _my\_awesome\_module_
         * _my\_awesome\_module.php_
-        * _info.php_
 
 That's all we need to make the most basic module, but we can add some niceties.
 
@@ -30,7 +29,7 @@ We can add a file named [_info.php_](Anatomy-of-info.php-Files#modules) to our m
         "name"          => __("My Awesome Module", "my_awesome_module"),
         "url"           => "http://example.com/",
         "version"       => 1.0,
-        "description"   => __("Greetings, users!", "my_awesome_module"),
+        "description"   => __("Greetings, user!", "my_awesome_module"),
         "author"        => array(
             "name"      => "Anonymous Coward",
             "url"       => "http://myhomepage.com/")
