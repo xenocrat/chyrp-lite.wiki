@@ -9,8 +9,8 @@ The Twig template engine was originally created for Chyrp by [Armin Ronacher](ht
 
 Name | Description
 -------- | -----------
-`url()` | Return the canonical URL for an action, optionally using the named Controller.
-`self_url()` | Return the URL of the current page.
+`url()` | Return the canonical URL<sup>\[[note](About-URLs)\]</sup> for an action, optionally using the named Controller.
+`self_url()` | Return the URL<sup>\[[note](About-URLs)\]</sup> of the current page.
 `authenticate()` | Generates an authentication token for the visitor.
 `module_enabled()` | Return `true` if the supplied module is enabled.
 `feather_enabled()` | Return `true` if the supplied feather is enabled.
@@ -55,7 +55,7 @@ Name | Description
 `inspect` | Does `var_export()` on the variable and displays the result for inspection.
 `selected` | Outputs a HTML `selected` attribute if the subject matches any of the supplied arguments.
 `checked` | Outputs a HTML `checked` attribute if the subject evaluates to `true`.
-`download` | Returns a download link for a file in the uploads directory.
+`download` | Returns a download link<sup>\[[note](About-URLs)\]</sup> for a file in the uploads directory.
 `thumbnail` | Returns a thumbnail `<img>` tag for an uploaded image, optionally with enclosing `<a>` tag.
 
 Modules may provide filters as callable methods in the form `twig_filter_<<name>>()`.
