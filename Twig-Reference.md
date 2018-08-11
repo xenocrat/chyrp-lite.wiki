@@ -35,6 +35,7 @@ Name | Description
 `truncate` | Truncates a string to the supplied maximum length.
 `pluralize` | Returns the pluralization of a string, or if the supplied number is 1, don't pluralize.
 `depluralize` | Undoes pluralization.
+`markdown` | Applies Markdown formatting to the supplied text.
 `emote` | Converts emoticons in the supplied text to Unicode emoji HTML entities.
 `oneof` | Returns the first of the supplied values that has a substantial value.
 `fix` | Neutralizes HTML, and optionally quotes, in the string.
