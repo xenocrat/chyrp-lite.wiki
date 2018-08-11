@@ -12,10 +12,10 @@ Name | Description
 Name | Description
 -------- | -----------
 `redirect()` | Redirects to the supplied URL and exits immediately.
-`self_url()` | Returns an absolute URL for the current request.
+`self_url()` | Returns an absolute URL<sup>\[[note](About-URLs)\]</sup> for the current request.
 `show_403()` | Shows an error message with a 403 HTTP header.
 `show_404()` | Shows an error message with a 404 HTTP header.
-`url()` | Generate the canonical URL for an action e.g. `url('controls')`.
+`url()` | Generate the canonical URL<sup>\[[note](About-URLs)\]</sup> for an action e.g. `url('controls')`.
 
 ### Localization
 
@@ -85,7 +85,7 @@ Name | Description
 -------- | -----------
 `unique_filename()` | Generates a unique name for the supplied file in the uploads directory.
 `upload()` | Validates and moves an uploaded file to the uploads directory.
-`uploaded()` | Generates an absolute URL or filesystem path to an uploaded file.
+`uploaded()` | Generates an absolute URL<sup>\[[note](About-URLs)\]</sup> or filesystem path to an uploaded file.
 `upload_from_url()` | Copy a file from a remote URL to the uploads directory.
 `upload_tester()` | Tests uploaded file information to determine if the upload was successful.
 
