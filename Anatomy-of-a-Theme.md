@@ -45,7 +45,7 @@ These are the minimum required items for a Chyrp Lite theme:
 This file contains attribution and version information that Chyrp Lite will display in the administration console.
 
 ##### _screenshot.png_
-This image is a preview of the theme. Ideally the dimensions should be 256x192 or multiples thereof.
+This image is a preview of the theme. Ideally the dimensions should be 256x320 or multiples thereof.
 
 ## _layouts_
 The _layouts_ directory contains _default.twig_ that provides the container for every blog page rendered by Chyrp Lite.
