@@ -2,13 +2,15 @@ Modules are the most powerful and general-purpose of the four types of [extensio
 
     class CamelizedFolderName extends Modules {
         # Camelization accepts hyphens and underscores: foo-bar and foo_bar
+    
         public function this_is_a_callback($arg) {
             # Do your thing
         }
+    
         public function this_is_a_filter($target, $arg) {
             # Do your thing to $target
-        return $target;
-        # You may also take $target by reference and not have to return it.
+            return $target;
+            # You may also take $target by reference and not have to return it.
         }
     }
 
