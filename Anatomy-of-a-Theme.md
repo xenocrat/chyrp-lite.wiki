@@ -167,15 +167,3 @@ The _javascripts_ and _js_ directories contain JavaScript files that will be loa
 
 ## _stylesheets_ (or _css_)
 The _stylesheets_ and _css_ directories contain CSS files that will be loaded by the theme's pages. Any file named with a _.inc.css_ suffix will not be served to the visitor, allowing you to `@import` the file in one of your other stylesheets.
-
-##### _all.css_
-This stylesheet will be used by all devices.
-
-##### _screen.css_
-This stylesheet will be used by screen-based devices.
-
-##### _print.css_
-This stylesheet will be used by print-based devices.
-
-##### _speech.css_
-This stylesheet will be used by speech synthesizers.
