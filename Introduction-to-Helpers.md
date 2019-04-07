@@ -93,7 +93,9 @@ Name | Description
 
 Name | Description
 -------- | -----------
-`add_scheme()` | Prefixes a URL with a scheme if none was detected.
+`add_scheme()` | Prefixes a URL with a scheme if none was detected. `addScheme()` is the client-side equivalent.
+`check_captcha` | Checks the response to a captcha.
+`generate_captcha()` | Generates a captcha form element.
 `get_gravatar()` | Get either a Gravatar URL or complete image tag for a specified email address.
 `is_email()` | Does the string look like an email address? `isEmail()` is the client-side equivalent.
 `is_url()` | Does the string look like a web URL? `isURL()` is the client-side equivalent.
