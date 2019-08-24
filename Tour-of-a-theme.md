@@ -75,21 +75,5 @@ This is your blog's index, a very simple twig that fills the page with blog post
 ### pages/search.twig
 This is another simple twig that displays the results of a search. If your blog has a search bar, this is the page where visitors will come to view the search results. A `for` loop iterates through the search results and includes the appropriate twig for each of the blog posts to be displayed on the page.
 
-### javascripts/theme.js.php
-The _javascripts_ directory contains all the JavaScripts you want to make available to your theme's pages. Chyrp Lite will create a `<link>` to each stylesheet found in this directory and the template engine will add these to the head of _default.twig_.
-
-You can add as many scripts as you like, and adding files with a “.js” file extension is ok. However the Blossom theme does something a little different. The one file in the _Javascripts_ directory of this theme is _theme.js.php_. What's going on here? This is a normal JavaScript wrapped in PHP, which allows the file to be processed on the server before it is delivered to the visitor. Here's the structure:
-
-    <?php
-        define('JAVASCRIPT', true);
-        require_once dirname(dirname(dirname(dirname(__FILE__)))).DIRECTORY_SEPARATOR."includes".DIRECTORY_SEPARATOR."common.php";
-    ?>    
-    // Insert your JavaScript below this line.
-    
-
-You don't need to wrap your scripts in PHP if you don't want to, but it can be useful if you are familiar with PHP and you want to add some server-side magic to your JavaScripts. Blossom uses PHP to translate the alt-text of the HTML elements it injects into the page.
-
-While we're on the subject, it's also worth noting that Chyrp Lite uses the [jQuery](http://jquery.com) JavaScript library. jQuery comes bundled with Chyrp and is automatically available on every page of your blog, so you won't need to add it to the _javascripts_ directory.
-
 ## Further Reading
 Here our tour ends. You haven't seen everything that's needed to build a Chyrp Lite theme, but you've seen enough to figure out the rest on your own. If you want more technical detail about themes, read the article [Anatomy of a Theme](Anatomy-of-a-Theme) and if you want to learn more about Twig read the [Twig Reference](Twig-Reference).
