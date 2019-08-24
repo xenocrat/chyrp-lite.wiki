@@ -166,4 +166,4 @@ This twig allows a registered user to change various details, including their pa
 The _javascripts_ and _js_ directories contain JavaScript files that will be loaded by the theme's pages.
 
 ## _stylesheets_ (or _css_)
-The _stylesheets_ and _css_ directories contain CSS files that will be loaded by the theme's pages. Any file named with a _.inc.css_ suffix will not be served to the visitor, allowing you to `@import` the file in one of your other stylesheets.
+The _stylesheets_ and _css_ directories contain CSS files that will be loaded by the theme's pages. Any file with a name containing _.inc.css_ will not be served to the visitor, allowing you to `@import` the file in one of your other stylesheets.
