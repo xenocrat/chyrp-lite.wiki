@@ -1,4 +1,4 @@
-If you want to give your blog prettier URLs, you can enable "Clean URLs" in the administration console. Chyrp Lite fully and transparently supports clean URLs on the Apache web server, and as of the 2019.04 release it includes experimental support for clean URLs on the Nginx and Caddy web servers.
+If you want to give your blog prettier URLs, you can enable "Clean URLs" in the administration console. Chyrp Lite fully and transparently supports clean URLs on the Apache web server, and as of the 2019.04 release it also includes experimental support for clean URLs on the Nginx and Caddy web servers.
 
 Depending on your choice of web server software, you may need to take further action after you enable clean URLs in the administration console.
 
