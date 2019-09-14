@@ -1,4 +1,4 @@
-## Introduction
+## Introduction:
 * [A Brief History](https://github.com/xenocrat/chyrp-lite/wiki/A-Brief-History-of-Chyrp-Lite)
 * [Theme Gallery](https://github.com/xenocrat/chyrp-lite/wiki/Theme-Gallery)
 
