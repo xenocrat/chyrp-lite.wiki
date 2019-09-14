@@ -7,7 +7,7 @@
 * [Quick Start Guide](https://github.com/xenocrat/chyrp-lite/wiki/Quick-Start-Guide)
 * [Glossary of Terms](https://github.com/xenocrat/chyrp-lite/wiki/Glossary-of-Terms)
 * [Installing Extensions](https://github.com/xenocrat/chyrp-lite/wiki/Extensions)
-* [Enabling Clean URLs](https://github.com/xenocrat/chyrp-lite/wiki/Enabling-Clean-URLs)
+* [Supporting Clean URLs](https://github.com/xenocrat/chyrp-lite/wiki/Supporting-Clean-URLs)
 
 ## Learn More:
 * [Twig Reference](https://github.com/xenocrat/chyrp-lite/wiki/Twig-Reference)
