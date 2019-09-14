@@ -2,6 +2,8 @@ If you want to develop an extension for Chyrp Lite, you should enable debug mode
 
     define('DEBUG', true);
 
-Debug mode sets PHP [error reporting](http://php.net/manual/en/function.error-reporting.php) to `E_ALL | E_STRICT` and sets the Twig [environment options](http://twig.sensiolabs.org/doc/api.html#environment-options) `debug` and `strict_variables` to `true` to ensure your extension is following best practices for PHP and Twig development. Debug mode also causes Chyrp Lite to be more verbose, reporting a variety of internal operations and failure states to the file _error_log.txt_ in the install directory.
+### Debug mode
+Debug mode sets PHP [error reporting](http://php.net/manual/en/function.error-reporting.php) to `E_ALL | E_STRICT` and sets the Twig [environment options](http://twig.sensiolabs.org/doc/api.html#environment-options) `debug` and `strict_variables` to `true` to ensure your extension is following best practices for PHP and Twig development. Debug mode also causes Chyrp Lite to be more verbose, reporting backtraces if errors are encountered, and logging a variety of internal operations and failure states to the file _error_log.txt_ in the install directory.
 
+### Tester mode
 In addition to debug mode, Chyrp Lite has a mode suitable for automated testing; this is enabled by supplying the user-agent string "TESTER" when requesting web pages. In tester mode, errors and [Flash](https://github.com/xenocrat/chyrp-lite/wiki/Glossary-of-Terms#flash) notifications will be reported in a simple machine-readable format.
