@@ -1,1 +1,1 @@
-Chyrp Lite is an ultra-lightweight blogging engine, written in PHP. https://chyrplite.net/
+This is the [wiki](https://github.com/xenocrat/chyrp-lite/wiki) for Chyrp Lite: An ultra-lightweight blogging engine, written in PHP.
