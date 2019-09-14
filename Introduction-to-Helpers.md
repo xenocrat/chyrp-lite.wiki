@@ -20,9 +20,11 @@ Name | Description
 
 Name | Description
 -------- | -----------
-[`__()`](Localizing-Extensions#__text-domain) | Translates a string using PHP-gettext. See [Localizing Extensions](Localizing-Extensions) for more information on localization.
+[`__()`](Localizing-Extensions#__text-domain) | Translates a string using PHP-gettext.
 [`_f()`](Localizing-Extensions#_fstring-args-domain) | Translates a string with `sprintf()` formatting.
 [`_p()`](Localizing-Extensions#_psingle-plural-number-domain) | Translates a plural (or not) form of a string.
+
+See also: [Localizing Extensions](Localizing-Extensions).
 
 ### Time/Date
 
@@ -106,6 +108,8 @@ Name | Description
 -------- | -----------
 `correspond()` | Send an email correspondence to a user about an action we took.
 `file_attachment()` | Send a file attachment to the visitor.
-`json_response()` | Sends a structured JSON response and exits immediately. See [Adding Ajax Functionality](Adding-Ajax-Functionality) for more on responding to ajax requests.
+`json_response()` | Sends a structured JSON response and exits immediately.
 `json_get()` | JSON decodes a value and checks for errors.
 `json_set()` | JSON encodes a value and checks for errors.
+
+See also: [Adding Ajax Functionality](Adding-Ajax-Functionality).
