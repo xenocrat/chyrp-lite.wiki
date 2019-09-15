@@ -2,7 +2,7 @@
 A special area of your Chyrp Lite website only accessible by certain groups of privileged users. The admin console can be reached at the url _/admin/_ or via a navigation link in your chosen blog theme. The admin console allows you to change the configuration of your blog, manage posts, install extensions, and change your blog theme.
 
 ### Apache
-A very popular and widely available flavour of web server software. [Apache](http://httpd.apache.org/) is usually deployed on a [Linux OS](#linux).
+[Apache](http://httpd.apache.org/) is a flavour of web server software.
 
 ### AJAX
 The name for [several techniques](http://en.wikipedia.org/wiki/Ajax_(programming)) that when combined enable Chyrp Lite to provide features such as inline post management and infinite scrolling.
@@ -12,6 +12,9 @@ Handler for URLs. The three built-in controllers are Main, Admin, and Ajax.
 
 ### Database
 Chyrp Lite stores all your blog content in a [database](https://en.wikipedia.org/wiki/Database) file on your web server. When a visitor views a blog post, the content is retrieved from the database and inserted into the web page.
+
+### Caddy
+[Caddy](https://caddyserver.com/) is a flavour of web server software.
 
 ### Extensions
 Add features that change the presentation or behaviour of your blog. There are four types of extension: [feathers](#feather), [modules](#module), [themes](#theme), and [translations](#localization).
@@ -38,7 +41,7 @@ Leaf is Chyrp Lite's [Twig](#twig) extension class. Leaf adds many useful functi
 A Unix-like computer operating system. [Linux](http://www.linux.org/) is commonly used as a platform for hosting web server software.
 
 ### Localization
-You can configure Chyrp Lite to display text in your preferred language by placing the necessary folder structure and translation files in the _includes/locale/_ folder of your installation and setting your preferred language in the administration console. Be aware that extensions will not be translated unless each extension also has a matching translation file in its own locale folder. 
+You can configure Chyrp Lite to display text in your preferred language if you have a suitable [translation file](https://github.com/xenocrat/chyrp-lite/wiki/Introduction-to-Translations).
 
 ### Markdown
 A markup language designed to be easily readable as plain text.
@@ -51,6 +54,9 @@ A package that extends the functionality of your Chyrp Lite install.
 
 ### MySQL
 A database format. [MySQL](http://www.mysql.com) is one of two database formats [supported](Requirements-and-Procedures#requirements) by Chyrp Lite.
+
+### Nginx
+[Nginx](https://www.nginx.com/) is a flavour of web server software.
 
 ### Page
 An article published separate from your blog content. Pages are similar to textual blog posts, but they do not appear in the blog index. Pages can be organised in a hierarchy with each page having a "parent" and multiple "children".
@@ -82,8 +88,8 @@ A trigger is a function invoked by Chyrp Lite at a certain point in time. Trigge
 ### Twig
 Twig is Chyrp Lite's template engine. Your site's pages are constructed by processing one or more template files known as twigs.
 
-### Web server
-A computer connected to the internet that serves web pages to visitors on request, using [HTTP](http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol). The term "web server" can refer to the computer hardware or to the software that is responsible for serving the web pages.
+### Web Server
+A computer connected to the internet that serves web pages to visitors on request, using [HTTP](http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol). The term "web server" can refer to the computer hardware or to the software that is responsible for serving the web pages – for example, [Apache](#apache), [Caddy](#caddy), [Nginx](#nginx).
 
 ### XML-RPC
 [XML-RPC](http://xmlrpc.scripting.com/default.html) allows you to do many blogging tasks remotely without having to visit your blog's website. Chyrp Lite implements a complete WordPress-compatible [MetaWeblog API](https://codex.wordpress.org/XML-RPC_MetaWeblog_API).
