@@ -9,5 +9,5 @@ You must provide a unique route action in your ajax [GET](http://en.wikipedia.or
 
 Your trigger function should return an appropriate response object to your JavaScript on either success or failure. If your function returns `false` the routing process will continue, and if no other responders are found, it will conclude with a 404 error.
 
-## JSON responses
+## JSON Responses
 Module authors are encouraged to use the [helper function](Introduction-to-Helpers#responding-to-requests) `json_response()` when responding to ajax requests. `json_response()` encodes a response object containing two properties: `text` and `data`. Authors are encouraged to always populate the text property with a human-readable response message. The data property can contain any arbitrary JSON-encodable data.
