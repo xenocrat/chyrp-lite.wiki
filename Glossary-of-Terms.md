@@ -35,7 +35,7 @@ A widely-used JavaScript library that comes bundled with Chyrp Lite.
 A human-readable data serialization [format](http://www.json.org/) used by Chyrp Lite to store your blog's configuration and for importing/exporting users and groups.
 
 ### Leaf
-Chyrp Lite's [Twig](#twig) extension class. Leaf adds [many useful functions](https://github.com/xenocrat/chyrp-lite/wiki/Twig-Reference#leaf) and filters to the default set provided by the Twig template engine.
+Chyrp Lite's [Twig](#twig) extension class. Leaf adds [many useful functions and filters](https://github.com/xenocrat/chyrp-lite/wiki/Twig-Reference#leaf) to the default set provided by the Twig template engine.
 
 ### Linux
 A Unix-like computer operating system. [Linux](http://www.linux.org/) is commonly used as a platform for hosting web server software.
