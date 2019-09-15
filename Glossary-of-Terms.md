@@ -17,7 +17,7 @@ Chyrp Lite stores all your blog content in a [database](https://en.wikipedia.org
 [Caddy](https://caddyserver.com/) is a flavour of web server software.
 
 ### Extensions
-Add features that change the presentation or behaviour of your blog. There are four types of extension: [feathers](#feather), [modules](#module), [themes](#theme), and [translations](#localization).
+There are four types of extension: [feathers](#feather), [modules](#module), [themes](#theme), and [translations](#localization).
 
 ### Feather
 An extension that enables Chyrp Lite to support different types of content in blog posts.
