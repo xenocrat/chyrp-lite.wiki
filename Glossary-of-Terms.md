@@ -1,5 +1,5 @@
 ### Administration Console
-A special area of your Chyrp Lite website only accessible by certain groups of privileged users. The admin console can be reached at the url _/admin/_ or via a navigation link in your chosen blog theme. The admin console allows you to change the configuration of your blog, manage posts, install extensions, and change your blog theme.
+A special area of your Chyrp Lite website only accessible by certain groups of privileged users.
 
 ### Apache
 [Apache](http://httpd.apache.org/) is a flavour of web server software.
@@ -11,7 +11,7 @@ The name for [several techniques](http://en.wikipedia.org/wiki/Ajax_(programming
 Handler for URLs. The three built-in controllers are Main, Admin, and Ajax.
 
 ### Database
-Chyrp Lite stores all your blog content in a [database](https://en.wikipedia.org/wiki/Database) file on your web server. When a visitor views a blog post, the content is retrieved from the database and inserted into the web page.
+Chyrp Lite stores all your blog content in a [database](https://en.wikipedia.org/wiki/Database).
 
 ### Caddy
 [Caddy](https://caddyserver.com/) is a flavour of web server software.
@@ -23,13 +23,13 @@ Add features that change the presentation or behaviour of your blog. There are f
 An extension that enables Chyrp Lite to support different types of content in blog posts.
 
 ### Flash
-Not to be confused with the browser plug-in of the same name, the Flash (as in “newsflash”) system is how Chyrp Lite delivers notifications to blog visitors. You will see a flash notification near the top of the web page after you take an action such as logging in or publishing a blog post.
+Not to be confused with the browser plug-in of the same name, the Flash (as in “newsflash”) system is how Chyrp Lite delivers notifications.
 
 ### Group
 Registered users of your blog can be categorised into groups with differing permissions.
 
 ### jQuery
-A widely-used JavaScript library that comes bundled with Chyrp Lite. [jQuery](http://jquery.com/) makes it easy to add powerful scripting features and it ensures compatibility with a wide variety of web browsers. Chyrp Lite can function without jQuery, but it's much nicer with it!
+A widely-used JavaScript library that comes bundled with Chyrp Lite. It can function without jQuery, but it's much nicer with it!
 
 ### JSON
 A human-readable data serialization [format](http://www.json.org/) used by Chyrp Lite to store your blog's configuration and for importing/exporting users and groups.
@@ -89,7 +89,7 @@ A trigger is a function invoked by Chyrp Lite at a certain point in time. Trigge
 Twig is Chyrp Lite's template engine. Your site's pages are constructed by processing one or more template files known as twigs.
 
 ### Web Server
-A computer connected to the internet that serves web pages to visitors on request, using [HTTP](http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol). The term "web server" can refer to the computer hardware or to the software that is responsible for serving the web pages – for example, [Apache](#apache), [Caddy](#caddy), [Nginx](#nginx).
+A computer connected to the internet that serves web pages to visitors on request. The term "web server" can refer to the computer hardware or to the software that is responsible for serving the web pages – for example, [Apache](#apache), [Caddy](#caddy), [Nginx](#nginx).
 
 ### XML-RPC
 [XML-RPC](http://xmlrpc.scripting.com/default.html) allows you to do many blogging tasks remotely without having to visit your blog's website. Chyrp Lite implements a complete WordPress-compatible [MetaWeblog API](https://codex.wordpress.org/XML-RPC_MetaWeblog_API).
