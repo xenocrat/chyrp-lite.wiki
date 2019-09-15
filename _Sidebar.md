@@ -1,22 +1,22 @@
-## Introduction:
+## Introduction
 * [A Brief History](https://github.com/xenocrat/chyrp-lite/wiki/A-Brief-History-of-Chyrp-Lite)
 * [Theme Gallery](https://github.com/xenocrat/chyrp-lite/wiki/Theme-Gallery)
 
-## Getting Started:
+## Getting Started
 * [Server Requirements](https://github.com/xenocrat/chyrp-lite/wiki/Requirements-and-Procedures)
 * [Quick Start Guide](https://github.com/xenocrat/chyrp-lite/wiki/Quick-Start-Guide)
 * [Glossary of Terms](https://github.com/xenocrat/chyrp-lite/wiki/Glossary-of-Terms)
 * [Installing Extensions](https://github.com/xenocrat/chyrp-lite/wiki/Extensions)
 * [Supporting Clean URLs](https://github.com/xenocrat/chyrp-lite/wiki/Supporting-Clean-URLs)
 
-## Learn More:
+## Learn More
 * [Twig Reference](https://github.com/xenocrat/chyrp-lite/wiki/Twig-Reference)
 * [Twig Variables](https://github.com/xenocrat/chyrp-lite/wiki/Twig-Variables)
 * [Routes and Controllers](https://github.com/xenocrat/chyrp-lite/wiki/Routes-and-Controllers)
 * [Tour of a Theme](https://github.com/xenocrat/chyrp-lite/wiki/Tour-of-a-theme)
 * [Making Your First Module](https://github.com/xenocrat/chyrp-lite/wiki/Making-Your-First-Module)
 
-## Development:
+## Development
 * [Debug and Tester Modes](https://github.com/xenocrat/chyrp-lite/wiki/Debug-and-Tester-Modes)
 * [Introduction to Helpers](https://github.com/xenocrat/chyrp-lite/wiki/Introduction-to-Helpers)
 * [Anatomy of info.php Files](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-info.php-Files)
