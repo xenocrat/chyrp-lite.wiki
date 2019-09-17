@@ -11,7 +11,7 @@ The bare minimum required to make a functioning module is this: a sub-directory 
         }
     
 
-The most important thing to note in this file is that it extends the Modules class with a class named after the file and its containing directory (using [camelization](Introduction-to-Helpers#string-manipulation) rules). The class has only one public function; this is a [trigger](Introduction-to-Triggers) responder that will be executed when the user logs in and the call "user_logged_in" is triggered. The function uses Chyrp Lite's [Flash](Glossary-of-Terms#flash) class to display a notice to the user; the notice is defined using the [__()](Localizing-Extensions#__text-domain) helper that will translate the greeting into the blog's chosen language if our module has a suitable translation file installed (more on that below).
+The most important thing to note in this file is that it extends the `Modules` class with a class named after the file and its containing directory (using [camelization](Introduction-to-Helpers#string-manipulation) rules). The class has only one public function; this is a [trigger](Introduction-to-Triggers) responder that will be executed when the user logs in and the call "user_logged_in" is triggered. The function uses Chyrp Lite's [Flash](Glossary-of-Terms#flash) class to display a notice to the user; the notice is defined using the [__()](Localizing-Extensions#__text-domain) helper that will translate the greeting into the blog's chosen language if our module has a suitable translation file installed (more on that below).
 
 Here's the structure of our module:
 
