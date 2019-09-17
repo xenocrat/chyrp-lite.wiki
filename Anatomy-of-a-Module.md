@@ -1,4 +1,4 @@
-Modules are the most powerful and general-purpose of the four types of [extensions](Extensions). Modules are structurally very simple – they're just a class named after the directory that contains the module components, camelized (a directory named _foo\_bar_ or _foo-bar_ would yield the class name `FooBar`), providing methods that correspond to trigger [calls](Introduction-to-Triggers#calls) and [filters](Introduction-to-Triggers#filters).
+Modules are the most powerful and general-purpose of the four types of [extensions](Extensions). Modules are structurally very simple – they simply extend the `Modules` class with a class named after the file and its containing directory (using [camelization](Introduction-to-Helpers#string-manipulation) rules), providing methods that correspond to trigger [calls](Introduction-to-Triggers#calls) and [filters](Introduction-to-Triggers#filters).
 
     class CamelizedFolderName extends Modules {
         # Camelization accepts hyphens and underscores: foo-bar and foo_bar
