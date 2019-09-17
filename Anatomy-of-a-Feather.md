@@ -1,4 +1,26 @@
-Feathers enable Chyrp Lite to render different types of content in blog posts. Feathers are simply a class that extends the `Feathers` class and implements the `Feather` interface, to ensure that all feathers provide the correct structure.
+Feathers enable Chyrp Lite to render different types of content in blog posts. Feathers are simply a class that extends the `Feathers` class and implements the `Feather` interface, named after the file and its containing directory (using [camelization](Introduction-to-Helpers#string-manipulation) rules).
+
+    class CamelizedFolderName extends Feathers implements Feather {
+        public function submit() {
+            # Handles post submitting.
+        }
+
+        public function update($post) {
+            # Handles updating a post.
+        }
+
+        public function title($post) {
+            # Returns the appropriate source to be treated as a "title" of a post.
+        }
+
+        public function excerpt($post) {
+            # Returns the appropriate source, unmodified, to be used as an excerpt of a post.
+        }
+
+        public function feed_content($post) {
+            # Returns the appropriate content for a feed.
+        }
+    }
 
 ## Feather Functions
 `__init(),` `__install()`, and `__uninstall()` are optional, but the rest are required.
