@@ -29,7 +29,7 @@ This function is called when the module is disabled. There is one possible argum
 In typical usage, `__uninstall()` drops any database tables (if `$confirm` is `true` – but that's up to you), removes configuration settings, and removes group permissions that the module added.
 
 ## Module Construct Functions
-The `Modules` class provides a few functions, mainly intended to be used in `__construct()` or `__init()`.
+The `Modules` class provides a few functions intended to be used in `__construct()` or `__init()`.
 
 ##### $this->setPriority()
 This function is used for registering a [trigger](Introduction-to-Triggers) in your module with a numeric priority. Prioritized triggers will be executed, in ascending order of priority, before all other trigger functions.
