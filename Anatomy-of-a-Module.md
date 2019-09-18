@@ -29,20 +29,20 @@ This function is called when the module is disabled. There is one possible argum
 In typical usage, `__uninstall()` drops any database tables (if `$confirm` is `true` – but that's up to you), removes configuration settings, and removes group permissions that the module added.
 
 ## Module Construct Functions
-There are a few functions that the `Modules` class provides to modules, mainly to be used in the `__construct()` or `__init()` function.
-
-##### $this->addAlias()
-This function is used for aliasing a [Trigger](Introduction-to-Triggers) to a different function name in your module:
-
-    function __init() {
-        $this->addAlias("markup_post_text", "foo_bar");
-    }
+The `Modules` class provides a few functions, mainly intended to be used in `__construct()` or `__init()`.
 
 ##### $this->setPriority()
-This function is used for setting a priority for a [Trigger](Introduction-to-Triggers) in your module. The default priority is 10; this default is set even if this function is not called.
+This function is used for registering a [trigger](Introduction-to-Triggers) in your module with a numeric priority. Prioritized triggers will be executed, in ascending order of priority, before all other trigger functions.
 
-A typical use of this function is ensuring your module's function is called before another. For example, a _Foo_ module that supports external references (typically at the bottom of your post) might be truncated by a _Bar_ Module. To prevent this from happening, simply set the priority of the filter function for the _Foo_ module (typically "markup_text" or "markup_post_text") to a lower number value, such as 8, in order to assign a higher priority:
+A typical use of this function is ensuring your module's trigger function is called before another:
 
     function __init() {
         $this->setPriority("markup_post_text", 8);
+    }
+
+##### $this->addAlias()
+This function is used for registering a [trigger](Introduction-to-Triggers) using a different function name in your module, with optional priority:
+
+    function __init() {
+        $this->addAlias("markup_post_text", "foo_bar", 10);
     }
