@@ -96,12 +96,12 @@ This function is used for applying a filter to a given attribute. Filters will b
 Much like `setFilter()`, but the second argument is a public function your feather provides. Custom filters will be executed before any filters added with `setFilter()`.
 
     function __init() {
-        $this->customFilter("body", "my_filter_function", (int) $priority);
+        $this->customFilter("body", "my_filter_function");
     }
 
 ##### $this->respondTo()
-Calling this sets your feather up to respond to a [trigger](Introduction-to-Triggers) like a module would.
+Calling this sets your feather up to respond to a [trigger](Introduction-to-Triggers) like a module would. The optional third parameter is a numeric priority for the trigger function.
 
     function __init() {
-        $this->respondTo("feed_item", "my_filter_function", (int) $priority);
+        $this->respondTo("feed_item", "my_filter_function", 10);
     }
