@@ -32,16 +32,16 @@ In typical usage, `__uninstall()` drops any database tables (if `$confirm` is `t
 The `Modules` class provides a few functions intended to be used in `__construct()` or `__init()`.
 
 ##### $this->setPriority()
-This function is used for registering a [trigger](Introduction-to-Triggers) in your module with a numeric priority. Prioritized functions will be executed, in ascending order of priority, before all other functions for a given trigger.
+This function is used for registering a [trigger](Introduction-to-Triggers) responder in your module with a numeric priority. Prioritized functions will be executed, in ascending order of priority, before all other functions for a given trigger.
 
-A typical use of this function is ensuring your module's trigger function is called before another:
+A typical use of this function is ensuring your module's trigger responder is called before another:
 
     function __init() {
         $this->setPriority("markup_post_text", 8);
     }
 
 ##### $this->addAlias()
-This function is used for registering a [trigger](Introduction-to-Triggers) using a different function name in your module, with optional priority:
+This function is used for registering a [trigger](Introduction-to-Triggers) responder using a different function name in your module. The optional third parameter is the numeric priority for your trigger responder; the default is 10.
 
     function __init() {
         $this->addAlias("markup_post_text", "foo_bar", 10);
