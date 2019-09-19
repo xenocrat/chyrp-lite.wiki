@@ -100,7 +100,7 @@ Much like `setFilter()`, but the second argument is a public function your feath
     }
 
 ##### $this->respondTo()
-Calling this sets your feather up to respond to a [trigger](Introduction-to-Triggers) like a module would. The optional third parameter is a numeric priority for the trigger function.
+Calling this sets your feather up to respond to a [trigger](Introduction-to-Triggers) like a module would. The optional third parameter is the numeric priority for your trigger responder; the default is 10.
 
     function __init() {
         $this->respondTo("feed_item", "my_filter_function", 10);
