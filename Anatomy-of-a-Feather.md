@@ -93,7 +93,7 @@ This function is used for applying a filter to a given attribute. Filters will b
     }
 
 ##### $this->customFilter()
-Much like `setFilter()`, but the second argument is a public function your feather provides. Custom filters will be executed before any filters added with `setFilter()`.
+This function behaves much like `setFilter()`, but the second argument is the name of a public function in your feather. Custom filters will be executed before any filters added with `setFilter()`.
 
     function __init() {
         $this->customFilter("body", "my_filter_function");
