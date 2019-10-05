@@ -1,6 +1,6 @@
 Module authors wishing to add ajax functionality should target the following URL in their JavaScripts:
 
-    "<?php echo Config::current()->chyrp_url; ?>/ajax/"
+    "<?php echo url('/', 'AjaxController'); ?>"
 
 The ajax [controller](Routes-and-Controllers) offers a [trigger](Introduction-to-Triggers)-based framework for responding to ajax requests.
 
