@@ -83,4 +83,4 @@ You can also request the correct URL for an action by supplying the action to th
 
 ## Overloading Native Responders
 
-You can overload a native responder by creating a module that defines a correctly named trigger function. For example, you can overload MainController's native `login()` responder by adding a function named `main_login()` to your module. Your module's responder will be called before the one in MainController and you can decide whether or not to respond to the request. If your function returns `false` the routing process will continue and the native responder will handle the response.
+You can overload a native responder by creating a module that defines a correctly named trigger function. For example, you can overload MainController's native `main_login()` responder by adding a function named `main_login()` to your module. Your module's responder will be called before the one in MainController and you can decide whether or not to respond to the request. If your function returns `false` the routing process will continue and the native responder will handle the response.
