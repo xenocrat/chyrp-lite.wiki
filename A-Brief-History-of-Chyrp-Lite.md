@@ -4,4 +4,4 @@ The project attracted an enthusiastic community of users over the next several y
 
 In November 2010 Arian became the lead developer of Chyrp with Alex's blessing and he restarted development. However by 2014 development progress had faltered once more.
 
-After contributing for several months to Chyrp's codebase and documentation, in 2014 Daniel Pimley decided to create his own fork of the project so that he could renovate the codebase aggressively. Daniel intended to emphasise the efficiency and leanness at the heart of Chyrp, and so he named his project Chyrp Lite.
+After contributing for several months to Chyrp's codebase and documentation, in 2014 Daniel Pimley (that's me!) decided to create his own fork of the project. My intention was to emphasise the efficiency and leanness at the heart of Chyrp, and so I named my project Chyrp Lite.
