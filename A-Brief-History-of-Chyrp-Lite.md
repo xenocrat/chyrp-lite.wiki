@@ -2,6 +2,6 @@ The story of Chyrp began in 2004 when project founder, Alex Suraci, got fed up w
 
 The project attracted an enthusiastic community of users over the next several years, but by 2009 development progress had come to a halt. In May 2010 Alex publicly announced Chyrp's death to the community. Chyrp was dormant for a short while, until Arian Xhezairi volunteered to revive it.
 
-In November 2010 Arian became the lead developer of Chyrp with Alex's blessing and he restarted development. However by 2014 development progress had faltered once more.
+In November 2010 Arian became the lead developer of Chyrp with Alex's blessing and he restarted development. However by 2014 development progress had faltered once more. After making contributions to Chyrp's codebase and documentation, Daniel Pimley (that's me!) decided to fork and continue the project.
 
-After contributing to Chyrp's codebase and documentation, in 2014 Daniel Pimley (that's me!) decided to fork the project. My intention was to emphasise the efficiency and leanness at the heart of Chyrp, and so I named my project Chyrp Lite.
+My intention was to emphasise the efficiency and leanness at the heart of Chyrp, and so I named my project Chyrp Lite.
