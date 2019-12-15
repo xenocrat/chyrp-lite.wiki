@@ -35,7 +35,6 @@ These are the minimum required items for a Chyrp Lite theme:
         * _page.twig_
         * _search.twig_
         * _view.twig_
-    * _[screenshot.png](#screenshotpng)_
     * _[stylesheets](#stylesheets-or-css)_
         * CSS files.
 
@@ -43,9 +42,6 @@ These are the minimum required items for a Chyrp Lite theme:
 
 ##### _info.php_
 This file contains attribution and version information that Chyrp Lite will display in the administration console.
-
-##### _screenshot.png_
-This image is a preview of the theme. Ideally the dimensions should be 256x320 or multiples thereof.
 
 ## _layouts_
 The _layouts_ directory contains _default.twig_ that provides the container for every blog page rendered by Chyrp Lite.
@@ -138,6 +134,11 @@ This twig allows Chyrp Lite to render quoted text blog posts handled by the quot
 extends: _content/post.twig_
 
 This twig allows Chyrp Lite to render blog posts with attached files handled by the uploader Feather.
+
+##### _missing.twig_
+extends: _content/post.twig_
+
+This twig is displayed as a fallback if the theme does not have a template to support a Feather type.
 
 ## _forms_
 The _forms_ directory contains twigs that contain HTML forms for various purposes.
