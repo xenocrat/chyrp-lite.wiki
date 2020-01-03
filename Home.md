@@ -9,4 +9,4 @@ This wiki contains documentation for users and developers looking to do more wit
 Chyrp Lite is fully localized. If you would like to create a translation, read the [Introduction to Translations](Introduction-to-Translations). If you are developing a theme, a feather or a module for Chyrp Lite, learn about [Localizing Extensions](Localizing-Extensions).
 
 ## Did You Know?
-Chyrp Lite's release code names are all species of [Sparrow](https://en.wikipedia.org/wiki/Old_World_sparrow), a very social little bird.
+Chyrp Lite's release code names are all named after species of [sparrow](https://en.wikipedia.org/wiki/Old_World_sparrow), a very social little bird.
