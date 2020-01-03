@@ -1,12 +1,12 @@
-Chyrp Lite uses PHP's [gettext](http://php.net/manual/en/book.gettext.php) extension (where available, or its own gettext shim on Windows servers) to translate all the text it displays to visitors. If you would like to create a translation for Chyrp Lite, you can use the template files provided with each release to do a translation using any [gettext](http://www.gnu.org/software/gettext/manual/gettext.html)-compatible software such as [Poedit](http://poedit.net).
+Chyrp Lite uses PHP's [gettext](http://php.net/manual/en/book.gettext.php) extension (where available, and its own gettext shim on Windows servers) to translate all the text it displays to visitors. If you would like to create a translation for Chyrp Lite, you can use the template files provided with each release to do a translation using any gettext-compatible software such as [Poedit](http://poedit.net).
 
 Three things are needed for translations to work:
-1. Your server must have installed support for your choice of locale.
+1. Your server must have support files installed for your choice of locale.
 2. Your (non-Windows) PHP environment must be built with GNU gettext support.
 3. You must create a compiled translation file (ending in .mo extension).
 
 ## Translation Domains
-Chyrp Lite use multiple translation domains for its core, administration console, feathers and modules; each domain has its own _locale_ folder containing a template file (.pot) that you can use to create a translation file (.mo) for the corresponding component.
+Chyrp Lite is split into multiple translation domains for its core, administration console, feathers and modules; each domain has its own _locale_ folder containing a template file (.pot) that you can use to create a translation file (.mo) for the corresponding component.
 
 ## Setting the Locale
 Locales will be available for selection on the __Settings > General__ page of the administration console if a valid locale subfolder is present within _includes/locale/_. A subfolder is not required to contain a translation file. This means you will be able to install or test the translation file for an extension even without having a corresponding translation loaded for the core "chyrp" domain – just be sure to create the necessary subfolder within _includes/locale/_ beforehand.
