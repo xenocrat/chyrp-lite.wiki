@@ -8,9 +8,9 @@ The ultimate aim of routing is to determine an action. The route action correspo
 3. Route is initiated with the prepared controller.
 4. Route makes an initial attempt at determining the action.
 5. Route gives the controller the opportunity to determine the action.
-6. Route loops through all potential actions until one returns `!false`.
+6. Route loops through all potential actions until one returns `!== false`.
 
-Once a potential action responds by returning a value that strictly evaluates to `!false` the Route class will stop trying alternatives. The responding function uses the controller's `display()` method to render the page for the visitor. If Route tries all the possibilities and all return `false` without displaying anything, it will direct the visitor to the 404 (not found) error page as a last resort.
+Once a potential action responds with a return value that is `!== false` the Route class will stop trying alternatives. The responding function uses the controller's `display()` method to render the page for the visitor. If Route tries all the possibilities and all return `false` without displaying anything, it will direct the visitor to the 404 (not found) error page as a last resort.
 
 ## Custom Routes
 Custom routes tell MainController to interpret a specific URL (relative to your blog's index) as a particular combination of action and parameters. Custom routes are defined in the file _config.json.php_ in the _includes_ folder of your Chyrp Lite installation.
