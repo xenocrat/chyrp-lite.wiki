@@ -13,7 +13,7 @@ The ultimate aim of routing is to determine an action. The route action correspo
 Once a potential action responds with a return value that is `!== false` the Route class will stop trying alternatives. The responding function can use the controller's `display()` method to render the page for the visitor. If Route tries all the possibilities and all return `false` without displaying anything, it will direct the visitor to the 404 (not found) error page as a last resort.
 
 ## Custom Routes
-A custom routes tells MainController to interpret a URL as a particular combination of action and parameters. Custom routes are defined in the file _config.json.php_ in the _includes_ folder of your Chyrp Lite installation.
+A custom route tells MainController to interpret a given URL as a particular combination of action and parameters. Custom routes are defined in the file _config.json.php_ in the _includes_ folder of your Chyrp Lite installation.
 
 #### When is a custom route necessary?
 Custom routes are necessary only for actions that accept arguments via clean URLs, or actions that do not map directly to a responder function.
