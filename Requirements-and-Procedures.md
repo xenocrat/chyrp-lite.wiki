@@ -1,6 +1,6 @@
 ## Requirements
 
-* PHP 5.4+
+* PHP 5.4+ with default extensions ([Session](https://www.php.net/manual/en/book.session.php), [JSON](https://www.php.net/manual/en/book.json.php), [Ctype](https://www.php.net/manual/en/book.ctype.php), [libxml](https://www.php.net/manual/en/book.libxml.php), [SimpleXML](https://www.php.net/manual/en/book.simplexml.php))
 * MySQL:
   - MySQL 4.1+
   - [MySQLi](http://php.net/manual/en/book.mysqli.php) or [PDO](http://php.net/manual/en/ref.pdo-sqlite.php)
