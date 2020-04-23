@@ -11,7 +11,7 @@ A configuration snippet named _include.conf_ will be created in your installatio
 
     include filesystem/path/to/chyrp/include.conf;
 
-### Caddy Web Server v1
+### Caddy Web Server
 A configuration snippet named _caddyfile_ will be created in your installation directory. This file contains the directives necessary to support clean URLs when Chyrp Lite is running on the Caddy web server. You must edit your Caddy configuration to import this file using the [`import`](https://caddyserver.com/docs/caddyfile#import) directive:
 
     import filesystem/path/to/chyrp/caddyfile
