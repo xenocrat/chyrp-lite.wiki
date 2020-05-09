@@ -111,5 +111,6 @@ Name | Description
 `json_response()` | Sends a structured JSON response and exits immediately.
 `json_get()` | JSON decodes a value and checks for errors.
 `json_set()` | JSON encodes a value and checks for errors.
+`zip_archive()` | Creates a basic flat Zip archive from an array of items.
 
 See also: [Adding Ajax Functionality](Adding-Ajax-Functionality).
