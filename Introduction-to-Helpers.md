@@ -108,7 +108,7 @@ Name | Description
 -------- | -----------
 `correspond()` | Send an email correspondence to a user about an action we took.
 `file_attachment()` | Send a file attachment to the visitor.
-`json_response()` | Sends a structured JSON response and exits immediately.
+`json_response()` | Send a structured JSON response.
 `json_get()` | JSON decodes a value and checks for errors.
 `json_set()` | JSON encodes a value and checks for errors.
 `zip_archive()` | Creates a basic flat Zip archive from an array of items.
