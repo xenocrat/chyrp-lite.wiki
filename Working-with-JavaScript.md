@@ -4,7 +4,7 @@ Chyrp Lite inlines all of its dynamic JavaScript for speed. A variety of [trigge
 If you want to add a dynamic script to a blog page or the admin console, the best way to do this is to respond to the trigger calls `javascript` and `admin_javascript` and send your script content to output. Several of Chyrp Lite's bundled modules do just this, for example the Cascade module.
 
 ## Adding static JavaScript
-If you want to add a static script to a blog page, you can respond to the trigger filter `scripts` and provide the absolute path to your script file. To add your own static JavaScript to the admin console you can instead respond to the trigger call `admin_head` and output a complete script tag.
+If you want to add a static script to a blog page, you can respond to the trigger filter `scripts` and provide the absolute path to your script file. To add your own static JavaScript to the admin console you can instead respond to the trigger call `admin_head` and output a complete `<script>` element.
 
 ## jQuery
 [jQuery](Glossary-of-Terms#jquery) will always be available, loaded statically from _includes/common.js_.
