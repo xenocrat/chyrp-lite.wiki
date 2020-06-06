@@ -10,4 +10,6 @@ If you want to add a static script to a blog page, you can respond to the trigge
 [jQuery](Glossary-of-Terms#jquery) will always be available, loaded statically from _includes/common.js_.
 
 ## Content Security Policy
-If you want to add a [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP) to your site, Chyrp Lites provides two triggers so that you can allow its inline JavaScript. With the trigger call `javascripts_hash` you can generate a hash from the inline JavaScript content and declare this in your policy. With the trigger filter `javascripts_nonce` you can set a nonce value for the inline JavaScript content and declare this in your policy.
+If you want to add a [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP) to your site, Chyrp Lites provides two triggers so that you can allow its inline JavaScript.
+
+With the trigger call `javascripts_hash` you can generate a hash from the inline JavaScript content and declare this in your policy. With the trigger filter `javascripts_nonce` you can set a nonce value for the inline JavaScript content and declare this in your policy.
