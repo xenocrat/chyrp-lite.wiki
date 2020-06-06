@@ -1,4 +1,4 @@
-Chyrp Lite inlines all of its dynamic JavaScript for speed. A variety of [triggers](Introduction-to-Triggers) are provided to add custom JavaScript to your site.
+Chyrp Lite inlines all of its dynamic JavaScript for speed and security. A variety of [triggers](Introduction-to-Triggers) are provided to add custom JavaScript to your site.
 
 ## Adding dynamic JavaScript
 If you want to add a dynamic script to a blog page or the admin console, the best way to do this is to respond to the trigger calls `javascript` and `admin_javascript` and send your script content to output. Several of Chyrp Lite's bundled modules use this method, for example the Cascade module.
