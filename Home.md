@@ -8,7 +8,7 @@ Make your blog your own. If you want to modify or create a [theme](Glossary-of-T
 
 ## Konnichi Wa!
 
-Chyrp Lite is fully localized. If you would like to modify or create a translation, read the [Introduction to Translations](Introduction-to-Translations). If you are developing a theme, a [feather](Glossary-of-Terms#feather) or a module for Chyrp Lite, learn about [Localizing Extensions](Localizing-Extensions).
+Chyrp Lite is fully localized. If you would like to modify or create a translation, read the [Introduction to Translations](Introduction-to-Translations). If you are developing a theme, a [feather](Glossary-of-Terms#feather) or a module, learn about [Localizing Extensions](Localizing-Extensions).
 
 ## Did You Know?
 Chyrp Lite's releases are all named after species of [Old World sparrow](https://en.wikipedia.org/wiki/Old_World_sparrow), a very social little bird.
