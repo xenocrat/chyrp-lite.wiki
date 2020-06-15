@@ -39,10 +39,10 @@ Name | Description
 Name | Description
 -------- | -----------
 `authenticate()` | Generates or validates an authentication token for the visitor.
-`fallback()` | Sets the supplied variable if it is not already set, using the supplied arguments as candidates.
+`fallback()` | Sets the supplied variable if it is not already set.
 `keywords()` | Parse keyword searches for values in specific database columns.
 `match()` | Try to match a string against an array of regular expressions.
-`oneof()` | Crawls the supplied set of arguments in search of a candidate that has a substantial value.
+`oneof()` | Returns a value from the supplied set of arguments.
 `derezz()` | Strips tags from the supplied variable and tests it for emptiness.
 `random()` | Generates a string of alphanumeric random characters.
 `shorthand_bytes()` | Decode shorthand bytes notation from php.ini.
