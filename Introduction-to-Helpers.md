@@ -68,7 +68,7 @@ Name | Description
 
 Name | Description
 -------- | -----------
-`get_remote()` | Retrieve the contents of a URL, using whatever method is available in the current environment.
+`get_remote()` | Retrieve the contents of a URL.
 `grab_urls()` | Crawls a string and grabs hyperlinks from it.
 
 ### Modules and Feathers
