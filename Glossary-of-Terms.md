@@ -5,7 +5,7 @@ A special area of your Chyrp Lite website only accessible by certain groups of p
 [Apache](http://httpd.apache.org/) is a flavour of web server software.
 
 ### AJAX
-The name for [several techniques](http://en.wikipedia.org/wiki/Ajax_(programming)) that when combined enable Chyrp Lite to provide features such as inline post management and infinite scrolling.
+The name for [several techniques](http://en.wikipedia.org/wiki/Ajax_(programming)) that when combined enable web pages to send and retrieve data asynchronously.
 
 ### Controller
 Handler for URLs. The three built-in controllers are Main, Admin, and Ajax.
