@@ -10,11 +10,11 @@ The name for [several techniques](http://en.wikipedia.org/wiki/Ajax_(programming
 ### Controller
 Handler for URLs. The three built-in controllers are Main, Admin, and Ajax.
 
-### Database
-Chyrp Lite stores all your blog content in a [database](https://en.wikipedia.org/wiki/Database).
-
 ### Caddy
 [Caddy](https://caddyserver.com/) is a flavour of web server software.
+
+### Database
+Chyrp Lite stores all your blog content in a [database](https://en.wikipedia.org/wiki/Database).
 
 ### Extensions
 There are four types of extension: [feathers](#feather), [modules](#module), [themes](#theme), and [translations](#localization).
@@ -23,10 +23,13 @@ There are four types of extension: [feathers](#feather), [modules](#module), [th
 An extension that enables Chyrp Lite to support different types of content in blog posts.
 
 ### Flash
-Not to be confused with the browser plug-in of the same name, the Flash (as in “newsflash”) system is how Chyrp Lite delivers notifications.
+The Flash (as in “newsflash”) system is how Chyrp Lite delivers notifications. Not to be confused with the browser plug-in of the same name.
 
 ### Group
 Registered users of your blog can be categorised into groups with differing permissions.
+
+### JavaScript
+the language for client-side scripting in web browsers. See [Working with JavaScript](Working-with-JavaScript).
 
 ### jQuery
 A widely-used JavaScript library that comes bundled with Chyrp Lite.
