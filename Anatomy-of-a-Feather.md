@@ -77,6 +77,9 @@ This sets a field for your feather, for use on Write/Edit pages.
     
                 # For file fields: allow multiple files?
                 "multiple" => false,
+
+                # For file fields: accepted types.
+                "accept" => ".jpg,.gif,.png",
     
                 # For select fields: an array of options.
                 "options" => array(array("name" => $name,
