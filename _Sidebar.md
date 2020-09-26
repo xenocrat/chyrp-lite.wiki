@@ -10,7 +10,7 @@
 * [Supporting Clean URLs](https://github.com/xenocrat/chyrp-lite/wiki/Supporting-Clean-URLs)
 
 ## Learn More
-* [Introduction to Permissions](https://github.com/xenocrat/chyrp-lite/wiki/Introduction-to-Permissions)
+* [About Permissions](https://github.com/xenocrat/chyrp-lite/wiki/About-Permissions)
 * [Tour of a Theme](https://github.com/xenocrat/chyrp-lite/wiki/Tour-of-a-theme)
 * [Twig Reference](https://github.com/xenocrat/chyrp-lite/wiki/Twig-Reference)
 * [Twig Variables](https://github.com/xenocrat/chyrp-lite/wiki/Twig-Variables)
@@ -20,13 +20,13 @@
 ## Development
 * [Debug and Tester Modes](https://github.com/xenocrat/chyrp-lite/wiki/Debug-and-Tester-Modes)
 * [Introduction to Helpers](https://github.com/xenocrat/chyrp-lite/wiki/Introduction-to-Helpers)
+* [Introduction to Translations](https://github.com/xenocrat/chyrp-lite/wiki/Introduction-to-Translations)
+* [Introduction to Triggers](https://github.com/xenocrat/chyrp-lite/wiki/Introduction-to-Triggers)
 * [Anatomy of info.php Files](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-info.php-Files)
 * [Anatomy of a Feather](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-a-Feather)
 * [Anatomy of a Module](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-a-Module)
 * [Anatomy of a Theme](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-a-Theme)
 * [Localizing Extensions](https://github.com/xenocrat/chyrp-lite/wiki/Localizing-Extensions)
-* [Introduction to Translations](https://github.com/xenocrat/chyrp-lite/wiki/Introduction-to-Translations)
-* [Introduction to Triggers](https://github.com/xenocrat/chyrp-lite/wiki/Introduction-to-Triggers)
 * [Adding Ajax Functionality](https://github.com/xenocrat/chyrp-lite/wiki/Adding-Ajax-Functionality)
 * [Working with JavaScript](https://github.com/xenocrat/chyrp-lite/wiki/Working-with-JavaScript)
 * [Working with Model](https://github.com/xenocrat/chyrp-lite/wiki/Working-with-Model)
