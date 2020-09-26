@@ -1,12 +1,12 @@
 Chyrp Lite has a very fine-grained permissions system that allows you to assign your blog's users to groups and give each group a different set of abilities.
 
-### Admin
+### Administration
 
 Although a fresh install of Chyrp Lite comes with a group named "Admin", there's really nothing special about this group – the "Admin" group has been created with some permissions (such as "Change Settings") that other groups don't have, but it's totally possible for you to create more than one group that has some or all of the permissions you might think of as belonging to an administrator.
 
-### Guest
+### Visitors
 
-The guest group is assigned to all visitors to your blog who have not logged in. A fresh install of Chyrp Lite comes with the guest group set to a group named "Guest" that has permission to view the site but nothing more. If you want visitors to be able to do more than just view your site, you can add permissions to your assigned guest group.
+All visitors to your blog who have not logged in are assigned to the guest group. A fresh install of Chyrp Lite comes with the guest group set to a group named "Guest" that has permission to view the site but nothing more. If you want visitors to be able to do more than just view your site, you can add permissions to your assigned guest group.
 
 ### What about modules?
 
@@ -14,9 +14,9 @@ Modules have no way to tell which groups of users you've created that you want t
 
 The Comments module adds permissions that you probably want many of your visitors to have ("Add Comment", "Edit Own Comments") and also permissions that you want only a trusted few to have ("Edit Comments", "Delete Comments"). If you enable a module and don't see the additional features you expected, the first troubleshooting step is to check your group permissions.
 
-### Default permissions
+### Default permissions set
 
-Here is the default set of group permissions.
+Here is the default set of permissions.
 
 - Change Settings
 - Toggle Extensions
