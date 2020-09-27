@@ -2,7 +2,7 @@ Chyrp Lite has a very fine-grained permissions system that allows you to assign 
 
 ### Administration
 
-Although a fresh install of Chyrp Lite comes with a group named "Admin", there's really nothing special about this group – the "Admin" group has been created with some permissions (such as "Change Settings") that other groups don't have, but it's totally possible for you to create more than one group that has some or all of the permissions you might think of as belonging to an administrator.
+Although a fresh install of Chyrp Lite comes with a group named "Admin", there's really nothing special about this group – the "Admin" group has been created with some permissions (such as "Change Settings") that other groups don't have, but it's possible for you to create more than one group that has some or all of the permissions you might think of as belonging to an administrator.
 
 ### Visitors
 
@@ -10,9 +10,9 @@ All visitors to your blog who have not logged in are assigned to the guest group
 
 ### What about modules?
 
-Modules have no way to tell which groups of users you've created that you want to be treated as administrators, so when a module adds some new permissions that allow it to be configured you must grant those permissions manually to the groups that need them. A module that adds permissions will usually remind you to update the permission settings for each group when it is enabled.
+Modules have no way to tell which groups of users you've created that you want to be treated as administrators, so when a module adds some new permissions you must grant those permissions manually to the groups that need them. A module that adds permissions will usually remind you to update the permission settings for each group when it is enabled.
 
-If you enable a module and don't see the additional features you expected, the first troubleshooting step is to check if there are new permissions that must be granted to your groups. For example, enabling the Comments module adds permissions that you probably want many of your visitors to have ("Add Comment", "Edit Own Comments") and also permissions that you want only a trusted few to have ("Edit Comments", "Delete Comments").
+If you enable a module and don't see the additional features you expected, the first troubleshooting step is to check if there are new permissions to be granted to your groups. For example, enabling the Comments module adds permissions that you probably want many of your visitors to have ("Add Comment", "Edit Own Comments") and also permissions that you want only a trusted few to have ("Edit Comments", "Delete Comments").
 
 ### Default permissions set
 
