@@ -6,7 +6,7 @@ Although a fresh install of Chyrp Lite comes with a group named "Admin", there's
 
 ### Visitors
 
-All visitors to your blog who have not logged in are assigned to the guest group. A fresh install of Chyrp Lite comes with the guest group set to a group named "Guest" that has permission to view the site but nothing more. If you want visitors to be able to do more than just view your site, you can add permissions to your assigned guest group.
+All visitors to your blog who have not logged in are assigned to the guest group. Chyrp Lite comes with the guest group set to a group named "Guest" that has permission to view the site but nothing more. If you want visitors to be able to do more than just view your site, you can add permissions to your guest group.
 
 ### What about modules?
 
