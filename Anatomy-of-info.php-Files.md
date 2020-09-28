@@ -15,7 +15,7 @@ Here is an example _info.php_ file for modules:
         "description"   => __("Lorem ipsum dolor sit amet, consectetuer adipiscing elit.", "my_module"),
         "author"        => array(
             "name"      => "Anonymous Coward",
-            "url"       => "http://myhomepage.com/"),
+            "url"       => "http://example.org/"),
         "conflicts"     => array(
                            "his_module"),
         "dependencies"  => array(
@@ -40,7 +40,7 @@ Here is an example _info.php_ file for feathers:
         "description"   => __("Lorem ipsum dolor sit amet, consectetuer adipiscing elit.", "my_feather"),
         "author"        => array(
             "name"      => "Anonymous Coward",
-            "url"       => "http://myhomepage.com/"),
+            "url"       => "http://example.org/"),
         "notifications" => array(
                            __("This message is shown when they enable my feather.", "my_feather"),
                            __("So is this.", "my_feather")),
@@ -61,5 +61,5 @@ Here is an example _info.php_ file for themes:
         "description" 	=> __("My awesome theme for Chyrp Lite.", "my_awesome_theme"),
         "author"      	=> array(
             "name"    	=> "Anonymous Coward",
-            "url"     	=> "http://myhomepage.com/")
+            "url"     	=> "http://example.org/")
     );
