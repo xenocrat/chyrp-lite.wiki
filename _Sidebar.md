@@ -26,6 +26,7 @@
 * [Anatomy of a Feather](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-a-Feather)
 * [Anatomy of a Module](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-a-Module)
 * [Anatomy of a Theme](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-a-Theme)
+* [Anatomy of a Post](https://github.com/xenocrat/chyrp-lite/wiki/Anatomy-of-a-Post)
 * [Localizing Extensions](https://github.com/xenocrat/chyrp-lite/wiki/Localizing-Extensions)
 * [Adding Ajax Functionality](https://github.com/xenocrat/chyrp-lite/wiki/Adding-Ajax-Functionality)
 * [Working with JavaScript](https://github.com/xenocrat/chyrp-lite/wiki/Working-with-JavaScript)
