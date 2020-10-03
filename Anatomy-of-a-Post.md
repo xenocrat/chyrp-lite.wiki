@@ -69,7 +69,7 @@ Posts are the building blocks of a typical blog page and the most complex object
        'body_unfiltered' => 'This is the body text of my first post.',
     ))
 
-A post is constructed by amalgamating data from two database tables: `posts` and `post_attributes`. The `posts` table provides the core attributes that every post has, for example `id`, `user_id`, and `created_at`, the unique `url` and synonymous `slug` values. The `post_attributes` table provides the attributes that are specific to a particular [feather](Glossary-of-Terms#feather) or added to the post by an enabled [module](Glossary-of-Terms#module). The exact SQL statement that was used to construct this post is stored in `$post->queryString`.
+A post is constructed by amalgamating data from two database tables: `posts` and `post_attributes`. The `posts` table provides the core attributes that every post has, for example `id`, `user_id`, `created_at`, the unique `url` and synonymous `slug` values. The `post_attributes` table provides the attributes that are specific to a particular [feather](Glossary-of-Terms#feather) or added to the post by an enabled [module](Glossary-of-Terms#module). The SQL statement that was used to construct this instance of the post is stored in `$post->queryString`.
 
 ## Permissions
 
