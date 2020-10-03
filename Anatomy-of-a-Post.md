@@ -77,7 +77,7 @@ By looking at `queryString`, we can see that a post's permission system is appli
 
 ## Attributes and Filters
 
-The object property `attributes` stores the post attributes as they were fetched from the database; these post attributes are then set as direct properties of the post object, for example `$post->attributes['title']` becomes `$post->title`. Unless you supply the constructor option `'filter' => false` the attributes will be run through the [Trigger filters](Introduction-to-Triggers#filters) and custom [feather filters](Anatomy-of-a-Feather#this-setfilter). The original unfiltered attribute will be retained in e.g. `$post->title_unfiltered`. Filtering may result in additional attributes being added to the object.
+The object property `attributes` stores the post attributes as they were fetched from the database; these post attributes are then set as direct properties of the post object, for example `$post->attributes['title']` becomes `$post->title`. Unless you supply the constructor option `'filter' => false` the attributes will be run through applicable [Trigger filters](Introduction-to-Triggers#filters) and custom [feather filters](Anatomy-of-a-Feather#this-setfilter). The original unfiltered attribute will be retained in e.g. `$post->title_unfiltered`. Filtering may result in additional attributes being added to the object.
 
 ## Object Interrelations
 
