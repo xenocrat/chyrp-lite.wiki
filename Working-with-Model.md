@@ -3,7 +3,7 @@ Chyrp Lite's __[Model](https://github.com/xenocrat/chyrp-lite/blob/master/includ
 Let's take a look at what Model can do for a hypothetical __FooBar__ class that extends Model.
 
 ### Constructing an Object
-FooBar's `__construct()` method can call `parent::grab($this, $foobar_id)` to handle the SQL query and populate the new object's attributes using the results. The object will be cached so that instantiating the same object repeatedly will not cause duplicate SQL queries. The query option "read_from" allows an object to be populated from a supplied associative array of values instead of query results.
+FooBar's `__construct()` method can call `parent::grab($this, $foobar_id)` to handle the SQL query and populate the new object's attributes using the results. The object will be cached so that instantiating the same object repeatedly will not cause duplicate SQL queries. The query option `'read_from' =>` allows an object to be populated from a supplied associative array of values (see `placeholders` below) instead of query results.
 
 There are two requirements for `grab()` to work:
 
@@ -13,7 +13,7 @@ There are two requirements for `grab()` to work:
 If the query returns no results, the attribute `FooBar->no_results` will be set to `true`.
 
 ### Searching for Objects
-FooBar can provide a `FooBar::find()` method so that callers can request an array of results that match certain criteria without the need for custom SQL queries. All `find()` needs to do is accept an associative array of query options and to call `parent::search(get_class(), $options)`. The query option "placeholders" can be specified by callers to determine whether the results of the search will be returned as an array of simple arrays, or as an array of objects.
+FooBar can provide a `FooBar::find()` method so that callers can request an array of results that match certain criteria without the need for custom SQL queries. All `find()` needs to do is accept an associative array of query options and to call `parent::search(get_class(), $options)`. The query option `'placeholders' => true` can be specified by callers to determine whether the results of the search will be returned as an array of simple arrays, or as an array of instantiated objects.
 
 If the search returns no results, an empty array will be returned.
 
