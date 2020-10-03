@@ -73,7 +73,7 @@ A post is constructed by amalgamating data from two database tables: `posts` and
 
 ## Permissions
 
-By looking at the query, we can see that a post's permission system is applied by its [model](Working-with-Model). When a post is instantiated, the visitor's ID and [associated permissions](About-Permissions) will determine whether or not the post can be returned for this visitor. This is in contrast to the permission system for [pages](Glossary-of-Terms#page), which is much simpler and handled by [MainController](Routes-and-Controllers). If you are instantiating a post and you want to disable the model's permissions check, you can supply the option  `'skip_where' => true` to the constructor.
+By looking at `queryString`, we can see that a post's permission system is applied by its [model](Working-with-Model). When a post is instantiated, the visitor's ID and [associated permissions](About-Permissions) will determine whether or not the post can be returned for this visitor. This is in contrast to the permission system for [pages](Glossary-of-Terms#page), which is much simpler and handled by [MainController](Routes-and-Controllers). If you are instantiating a post and you want to disable the model's permissions check, you can supply the option  `'skip_where' => true` to the constructor.
 
 ## Attributes and Filters
 
