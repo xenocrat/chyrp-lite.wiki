@@ -1,4 +1,4 @@
-Posts are the building blocks of a typical blog page, and also the most complex object type in the engine. Let's take a look at the structure of a post. This is what you'll see if you `var_export()` a Post object:
+Posts are the building blocks of a typical blog page and the most complex object type in the engine. Let's take a look at the structure of a post. This is what you'll see if you `var_export()` a Post object:
 
     Post::__set_state(array(
        'belongs_to' => 
@@ -69,6 +69,16 @@ Posts are the building blocks of a typical blog page, and also the most complex 
        'body_unfiltered' => 'This is the body text of my first post.',
     ))
 
-A post is constructed by amalgamating data from two database tables: `posts` and `post_attributes`. The `posts` table provides the core attributes that every post has, for example `id`, `user_id`, and `created_at`, whilst the `post_attributes` table provides the attributes that are specific to a particular [feather](Glossary-of-Terms#feather) or added to the post by an enabled [module](Glossary-of-Terms#module). The exact SQL statement that was used to construct a post is saved in the `post->queryString` attribute.
+A post is constructed by amalgamating data from two database tables: `posts` and `post_attributes`. The `posts` table provides the core attributes that every post has, for example `id`, `user_id`, and `created_at`, the unique `url` and synonymous `slug` values. The `post_attributes` table provides the attributes that are specific to a particular [feather](Glossary-of-Terms#feather) or added to the post by an enabled [module](Glossary-of-Terms#module). The exact SQL statement that was used to construct this post is stored in `$post->queryString`.
 
-By taking a look at the query, we can see that a post's permission system is built-in to the [model](Working-with-Model). When a post is instantiated, the visitor ID and associated permissions will determine whether or not the post can be returned for this visitor. This is in contrast to the permission system for [pages](Glossary-of-Terms#page), which is much simpler and handled by [MainController](Routes-and-Controllers). If you are instantiating a post and you want to disable the built-in permissions system, you can supply the option  `'skip_where' => true` to the constructor.
+## Permissions
+
+By looking at the query, we can see that a post's permission system is built-in to its [model](Working-with-Model). When a post is instantiated, the visitor's ID and [associated permissions](About-Permissions) will determine whether or not the post can be returned for this visitor. This is in contrast to the permission system for [pages](Glossary-of-Terms#page), which is much simpler and handled by [MainController](Routes-and-Controllers). If you are instantiating a post and you want to disable the built-in permissions check, you can supply the option  `'skip_where' => true` to the constructor.
+
+## Attributes
+
+The object property `attributes` stores the post attributes as they were fetched from the database; these post attributes are then set as direct properties of the post object, for example `$post->attributes['title']` becomes `$post->title`. Unless you supply the constructor option `'filter' => false` the attributes will be run through the [Trigger filters](Introduction-to-Triggers#filters) and custom [feather filters](Anatomy-of-a-Feather#this-setfilter). The original unfiltered attribute will be stored in e.g. `$post->title_unfiltered`. Filtering may result in additional attributes being added to the object.
+
+## Object Interrelations
+
+We can see from the property `$post->has_many` that multiple modules were enabled at the moment this post object was instantiated, and they have registered their relationship to this post. If we try to get any of these properties, for example `$post->pingbacks`, this will result in a query to the `pingbacks` database table for rows with a matching `post_id` value. You can read more about model interrelations in [Working with Model](Working-with-Model#deferred-attributes-and-object-interrelations).
