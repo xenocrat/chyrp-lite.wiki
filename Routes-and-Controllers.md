@@ -48,7 +48,7 @@ Your custom route can also specify named `$_GET` parameters using parentheses, a
 
     Route::current()->add("tag/(name)/", "tag");
 
-As part of the routing process, the Route class will search for trigger functions with names that match the current controller and action. The Tags module implements a `main_tag()` trigger function to enable it to respond when the __Main__ controller is initiated with the __tag__ action.
+As part of the routing process, the Route class will search for trigger functions with names that match the current controller and action. The Tags module implements a `main_tag()` trigger function to enable it to respond when the main controller is initiated with the __tag__ action.
 
 If your module adds custom routes it should also implement the `parse_urls($urls)` function. This function provides the controller with a regular expression it can use to translate a prettified "clean" URL into a "dirty" argument set when the [`url()`](Introduction-to-Helpers#routing) helper is called. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php) module for an example:
 
