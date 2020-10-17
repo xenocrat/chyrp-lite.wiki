@@ -10,7 +10,7 @@ In production mode, errors of level `E_NOTICE` and `E_USER_NOTICE` will be ignor
 
 #### error()
 
-The [`error()`](https://github.com/xenocrat/chyrp-lite/blob/master/includes/error.php#L64) function is the backbone of error handling in Chyrp Lite. It will be called automatically if an error or exception is encountered, but it can also be called directly. Be aware that this will report the error to the visitor in a pretty error page and then end execution immediately, so it’s best avoided for recoverable errors.
+The [`error()`](https://github.com/xenocrat/chyrp-lite/blob/master/includes/error.php#L64) function is the backbone of error handling in Chyrp Lite. It will be called automatically if an error or exception is encountered, but it can also be called directly. Be aware that this will report the error to the visitor on a pretty error page and then end execution immediately, so it’s best avoided for recoverable errors.
 
 #### Flash::warning
 
@@ -18,7 +18,7 @@ For recoverable errors you can use the [`Flash`](https://github.com/xenocrat/chy
 
 #### Backtraces
 
-In debug mode, a backtrace will be captured and enumerated on the pretty error page.
+In debug mode, a backtrace will be captured and enumerated on the pretty error page displayed by `error()`.
 
 #### Logging
 
