@@ -14,7 +14,7 @@ The [`error()`](https://github.com/xenocrat/chyrp-lite/blob/master/includes/erro
 
 #### Flash::warning
 
-For recoverable errors you can use the [`Flash`](https://github.com/xenocrat/chyrp-lite/blob/master/includes/class/Flash.php#L97) class to display a warning to the user. Chyrp Lite generally tries to do this for errors encountered on the visitor-facing blog pages. You’ll see Flash being used a lot in [__MainController__](https://github.com/xenocrat/chyrp-lite/blob/master/includes/controller/Main.php), for example.
+For recoverable errors you can use the [`Flash`](https://github.com/xenocrat/chyrp-lite/blob/master/includes/class/Flash.php#L97) class to display a warning to the user. Chyrp Lite generally tries to use flashes to report errors encountered on the visitor-facing blog pages. You’ll see Flash being used a lot in [__MainController__](https://github.com/xenocrat/chyrp-lite/blob/master/includes/controller/Main.php), for example.
 
 #### Backtraces
 
