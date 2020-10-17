@@ -19,6 +19,7 @@
 
 ## Development
 * [Debug and Tester Modes](https://github.com/xenocrat/chyrp-lite/wiki/Debug-and-Tester-Modes)
+* [About Errors](https://github.com/xenocrat/chyrp-lite/wiki/About-Errors)
 * [Introduction to Helpers](https://github.com/xenocrat/chyrp-lite/wiki/Introduction-to-Helpers)
 * [Introduction to Translations](https://github.com/xenocrat/chyrp-lite/wiki/Introduction-to-Translations)
 * [Introduction to Triggers](https://github.com/xenocrat/chyrp-lite/wiki/Introduction-to-Triggers)
