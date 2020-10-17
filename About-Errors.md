@@ -1,4 +1,4 @@
-Chyrp Lite offers a variety of ways to handle and report errors. The level of error reporting and the verbosity of output depends on whether [debug mode](Debug-and-Tester-Modes#debug-mode) is enabled. In production mode, errors of level `E_NOTICE` and `E_USER_NOTICE` will be ignored. In debug mode, failure states will be logged to the file _error_log.txt_ in the install directory.
+Chyrp Lite offers functions to handle and report errors. The level of error reporting and the verbosity of output depends on whether [debug mode](Debug-and-Tester-Modes#debug-mode) is enabled. In production mode, errors of level `E_NOTICE` and `E_USER_NOTICE` will be ignored. In debug mode, failure states will be logged to the file _error_log.txt_ in the install directory.
 
 ## Triggering errors
 
