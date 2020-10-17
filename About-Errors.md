@@ -1,0 +1,21 @@
+Chyrp Lite offers a variety of ways to handle and report errors. The level of error reporting and the verbosity of output depends on whether [debug mode](Debug-and-Tester-Modes#debug-mode) is enabled. In production mode, errors of level `E_NOTICE` and `E_USER_NOTICE` will be ignored. In debug mode, failure states will be logged to the file _error_log.txt_ in the install directory.
+
+## Triggering errors
+
+In debug mode you can use the following code to trigger errors for debugging purposes:
+
+    trigger_error("Foobar!", E_USER_NOTICE);
+
+## Reporting Errors
+
+#### error()
+
+The [`error()`](https://github.com/xenocrat/chyrp-lite/blob/master/includes/error.php#L64) function is the backbone of error handling in Chyrp Lite. It will be called automatically if an error or exception is encountered, but it can also be called directly. Be aware that this will report the error to the visitor in a pretty error page and then end execution immediately, so it’s best avoided for recoverable errors.
+
+#### Flash::warning
+
+For recoverable errors you can use the [`Flash`](https://github.com/xenocrat/chyrp-lite/blob/master/includes/class/Flash.php#L97) class to display a warning to the user. Chyrp Lite generally tries to do this for errors encountered on the visitor-facing blog pages. You’ll see Flash being used a lot in [__MainController__](https://github.com/xenocrat/chyrp-lite/blob/master/includes/controller/Main.php), for example.
+
+#### Backtraces
+
+In debug mode, a backtrace will be captured and enumerated on the pretty error page.
