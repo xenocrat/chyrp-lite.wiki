@@ -16,10 +16,10 @@ The [`error()`](https://github.com/xenocrat/chyrp-lite/blob/master/includes/erro
 
 For recoverable errors you can use the [__Flash__](https://github.com/xenocrat/chyrp-lite/blob/master/includes/class/Flash.php#L97) class to display a warning to the user. Chyrp Lite generally tries to use flashes to report errors encountered on the visitor-facing blog pages. You’ll see Flash being used a lot in [__MainController__](https://github.com/xenocrat/chyrp-lite/blob/master/includes/controller/Main.php), for example.
 
-#### Backtraces
+#### `DEBUG` Backtraces
 
-In debug mode, a backtrace will be captured and enumerated on the pretty error page displayed by `error()`.
+A backtrace will be captured and enumerated on the pretty error page displayed by `error()`.
 
-#### Logging
+#### `DEBUG` Logging
 
-In debug mode, failure states will be logged to the file _error_log.txt_ in the install directory.
+Failure states will be logged to the file _error_log.txt_ in the install directory.
