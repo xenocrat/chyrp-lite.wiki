@@ -10,9 +10,6 @@ Make your blog your own. If you want to modify or create a [theme](Glossary-of-T
 
 Chyrp Lite is fully localized. If you would like to modify or create a translation, read the [Introduction to Translations](Introduction-to-Translations). If you are developing a theme, a [feather](Glossary-of-Terms#feather) or a module, find out more about the process of [Localizing Extensions](Localizing-Extensions).
 
-## Did You Know?
-Chyrp Lite's releases are all named after species of [Old World sparrow](https://en.wikipedia.org/wiki/Old_World_sparrow), a very social little bird.
-
 ## Notable Extensions
 
 Please contact extension authors directly to ask questions or request support.
@@ -20,3 +17,6 @@ Please contact extension authors directly to ask questions or request support.
 - [ReCAPTCHA v2](http://thethinkingman.com.au/2020/10/07/recaptcha-v2-module-for-chyrp-lite/): Adds support for ReCAPTCHA v2.
 - [Content Security Policy](https://github.com/xenocrat/chyrp-csp): Adds a Content-Security-Policy header to the blog.
 - [Alphabetize](https://github.com/xenocrat/chyrp-alphabetize): Sort the blog index alphabetically.
+
+## Did You Know?
+Chyrp Lite's releases are all named after species of [Old World sparrow](https://en.wikipedia.org/wiki/Old_World_sparrow), a very social little bird.
