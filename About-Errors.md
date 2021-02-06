@@ -12,13 +12,13 @@ For recoverable errors you can use the [__Flash__](https://github.com/xenocrat/c
 
 ## Analysing Errors
 
-#### `DEBUG` Backtraces
+#### Backtraces
 
-A backtrace will be captured and enumerated on the pretty error page displayed by `error()`.
+In debug mode, a backtrace will be captured and enumerated on the pretty error page displayed by `error()`.
 
-#### `DEBUG` Logging
+#### Logging
 
-Failure states will be logged to the file _error\_log.txt_ in the install directory.
+In debug mode, failure states will be logged to the file _error\_log.txt_ in the install directory.
 
 ## Triggering errors
 
