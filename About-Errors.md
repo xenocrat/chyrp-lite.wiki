@@ -1,4 +1,4 @@
-Chyrp Lite offers a few ways to handle and report errors. The level of error reporting and the verbosity of output depends on whether [debug mode](Debug-and-Tester-Modes#debug-mode) is enabled.
+Chyrp Lite offers developers a few ways to handle and report errors. The level of error reporting and the verbosity of output depends on whether [debug mode](Debug-and-Tester-Modes#debug-mode) is enabled.
 
 ## Reporting Errors
 
