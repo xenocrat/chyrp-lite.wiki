@@ -153,7 +153,7 @@ extends: _layouts/default.twig_
 
 This twig allows a registered user to log in.
 
-##### _user/lost_password.twig_
+##### _user/lost\_password.twig_
 extends: _layouts/default.twig_
 
 This twig allows a registered user to reset their password.
