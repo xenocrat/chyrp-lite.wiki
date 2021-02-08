@@ -19,7 +19,7 @@ These are the minimum required items for a Chyrp Lite theme:
         * user
             * _controls.twig_
             * _login.twig_
-            * _lost_password.twig_
+            * _lost\_password.twig_
             * _register.twig_
     * _[info.php](#infophp)_
     * _[javascripts](#javascripts-or-js)_
