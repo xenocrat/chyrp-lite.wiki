@@ -1,4 +1,4 @@
-The story of Chyrp began in 2004 when project founder, Alex Suraci, got fed up with bulky and complex blogging engines. Alex decided to start developing his own solution. Initially the project was called MCMS (mynimal CMS); then Mynimalistic; then Lingua; and finally it became known as Chyrp.
+The story of Chyrp began in 2004 when Alex Suraci got fed up with bulky and complex blogging engines. Alex decided to start developing his own solution. Initially the project he founded was called MCMS (mynimal CMS); then Mynimalistic; then Lingua; and finally it became known as Chyrp.
 
 The project attracted an enthusiastic community of users over the next several years, but by 2009 development progress had come to a halt. In May 2010 Alex publicly announced Chyrp's death to the community. Chyrp was dormant for a short while, until Arian Xhezairi volunteered to revive it.
 
