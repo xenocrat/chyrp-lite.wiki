@@ -7,6 +7,9 @@
 * SQLite:
   - SQLite 3+
   - [PDO](http://php.net/manual/en/ref.pdo-sqlite.php)
+* PostgreSQL:
+  - PostgreSQL 10+
+  - [PDO](http://php.net/manual/en/ref.pdo-sqlite.php)
 
 ## Installation
 You can install Chyrp Lite in three steps:
