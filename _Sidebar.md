@@ -1,6 +1,6 @@
 ## Introduction
 * [A Brief History](https://github.com/xenocrat/chyrp-lite/wiki/A-Brief-History-of-Chyrp-Lite)
-* [Server Requirements](https://github.com/xenocrat/chyrp-lite/wiki/Requirements-and-Procedures)
+* [Requirements](https://github.com/xenocrat/chyrp-lite/wiki/Requirements-and-Procedures)
 * [Glossary of Terms](https://github.com/xenocrat/chyrp-lite/wiki/Glossary-of-Terms)
 
 ## Getting Started
