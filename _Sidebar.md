@@ -1,11 +1,11 @@
 ## Introduction
 * [A Brief History](https://github.com/xenocrat/chyrp-lite/wiki/A-Brief-History-of-Chyrp-Lite)
-* [Requirements](https://github.com/xenocrat/chyrp-lite/wiki/Requirements-and-Procedures)
+* [Getting Started](https://github.com/xenocrat/chyrp-lite/wiki/Getting-Started)
 * [Glossary of Terms](https://github.com/xenocrat/chyrp-lite/wiki/Glossary-of-Terms)
 
 ## Getting Started
 * [Quick Start Guide](https://github.com/xenocrat/chyrp-lite/wiki/Quick-Start-Guide)
-* [Installing Extensions](https://github.com/xenocrat/chyrp-lite/wiki/Extensions)
+* [Extensions](https://github.com/xenocrat/chyrp-lite/wiki/Extensions)
 * [Supporting Clean URLs](https://github.com/xenocrat/chyrp-lite/wiki/Supporting-Clean-URLs)
 
 ## Learn More
