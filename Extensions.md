@@ -3,7 +3,7 @@ There are four types of extensions: [modules](Glossary-of-Terms#module), [feathe
 ## Installing Extensions
 Installation varies slightly depending on what type of extension you are installing.
 
-### Feathers
+### Installing Feathers
 1. Download and unzip the feather.
 2. Upload the feather's containing folder into the _feathers_ folder.
 3. Open your web browser and navigate to your Chyrp Lite administration console.
@@ -12,7 +12,7 @@ Installation varies slightly depending on what type of extension you are install
 
 You can now use the feather by navigating to the __Write__ tab and choosing the feather you uploaded.
 
-### Modules
+### Installing Modules
 1. Download and unzip the module.
 2. Upload the module's containing folder into the _modules_ folder.
 3. Open your web browser and navigate to your Chyrp Lite administration console.
@@ -21,14 +21,14 @@ You can now use the feather by navigating to the __Write__ tab and choosing the 
 
 The module is now installed and is ready for action. Keep in mind that some modules may conflict with each other if they do similar tasks. If a module conflicts with another module that is enabled, the conflict will be reported beneath the module's description.
 
-### Themes
+### Installing Themes
 1. Download and unzip the theme.
 2. Upload the theme's containing folder into the _themes_ folder.
 3. Open your web browser and navigate to your Chyrp Lite administration console.
 4. Click on the __Extend__ tab, and then the __Themes__ sub tab.
 5. Find the theme you wish to select and click on the __Select__ button.
 
-### Translations
+### Installing Translations
 1. Download and the translation.
 2. Upload the _.mo_ file to the _includes/locale/[subfolder](Introduction-to-Translations#setting-the-locale)/LC\_MESSAGES_ folder.
 3. Open your web browser and navigate to your Chyrp Lite administration console.
@@ -39,7 +39,7 @@ If you would like to create a translation for Chyrp Lite, please see [Introducti
 ## Bundled Extensions
 The following extensions are bundled with Chyrp Lite:
 
-### Feathers
+### Bundled Feathers
 
 Name | Description
 -------- | -----------
@@ -51,7 +51,7 @@ Text | A basic text feather.
 Uploader | Upload files and make them available for visitors to download.
 Video | A feather for video.
 
-### Modules
+### Bundled Modules
 
 Name | Description
 -------- | -----------
@@ -73,7 +73,7 @@ Sitemap Generator | Creates a _sitemap.xml_ file on your server to help search e
 Tagginator | Adds tagging functionality to posts.
 Pingable | Register pingbacks from blogs that link to yours.
 
-### Themes
+### Bundled Themes
 
 Name | Description
 -------- | -----------
@@ -82,7 +82,7 @@ Sparrow | An unobtrusive tumbleblog theme for Chyrp Lite.
 Topaz | A minimalist responsive theme for Chyrp Lite.
 Umbra | A dark tumbleblog theme for Chyrp Lite.
 
-### Translations
+### Bundled Translations
 
 Language | Translates all bundled components?
 -------- | -----------
