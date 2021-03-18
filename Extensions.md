@@ -36,8 +36,22 @@ The module is now installed and is ready for action. Keep in mind that some modu
 
 If you would like to create a translation for Chyrp Lite, please see [Introduction to Translations](Introduction-to-Translations).
 
-## Bundled Modules
-The following modules are bundled with Chyrp Lite:
+## Bundled Extensions
+The following extensions are bundled with Chyrp Lite:
+
+### Feathers
+
+Name | Description
+-------- | -----------
+Audio | A feather for audio.
+Link | Link to other sites and add an optional description.
+Photo | Upload and display an image with a caption.
+Quote | Post quotes and cite sources.
+Text | A basic text feather.
+Uploader | Upload files and make them available for visitors to download.
+Video | A feather for video.
+
+### Modules
 
 Name | Description
 -------- | -----------
@@ -58,3 +72,21 @@ Rights | Adds post options for attribution and assigning intellectual property r
 Sitemap Generator | Creates a _sitemap.xml_ file on your server to help search engines index your blog.
 Tagginator | Adds tagging functionality to posts.
 Pingable | Register pingbacks from blogs that link to yours.
+
+### Themes
+
+Name | Description
+-------- | -----------
+Blossom | The default theme provided with Chyrp Lite.
+Sparrow | An unobtrusive tumbleblog theme for Chyrp Lite.
+Topaz | A minimalist responsive theme for Chyrp Lite.
+Umbra | A dark tumbleblog theme for Chyrp Lite.
+
+### Translations
+
+Language | Translates all bundled components?
+-------- | -----------
+Arabic | No
+German | No
+Italian | Yes
+Simplified Chinese | Yes
