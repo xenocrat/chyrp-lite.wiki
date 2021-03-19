@@ -18,7 +18,7 @@ A backtrace will be captured and enumerated on the pretty error page displayed b
 
 #### Logging (debug mode)
 
-A failure states will be logged to the file _error\_log.txt_ in the install directory.
+Failure states will be logged to the file _error\_log.txt_ in the install directory.
 
 ## Triggering errors
 
