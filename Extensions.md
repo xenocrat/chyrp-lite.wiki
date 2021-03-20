@@ -19,7 +19,7 @@ You can now use the feather by navigating to the __Write__ tab and choosing the 
 4. Click on the __Extend__ tab.
 5. Find the module in the list and click the __Enable__ button.
 
-The module is now installed and is ready for action. Keep in mind that some modules may conflict with each other if they do similar tasks. If a module conflicts with another module that is enabled, the conflict will be reported beneath the module's description.
+The module is now installed and is ready for action. Keep in mind that some modules may conflict with each other. If a module conflicts with another module that is enabled, the conflict will be reported beneath the module's description.
 
 ### Installing Themes
 1. Download and unzip the theme.
@@ -27,14 +27,6 @@ The module is now installed and is ready for action. Keep in mind that some modu
 3. Open your web browser and navigate to your Chyrp Lite administration console.
 4. Click on the __Extend__ tab, and then the __Themes__ sub tab.
 5. Find the theme you wish to select and click on the __Select__ button.
-
-### Installing Translations
-1. Download and the translation.
-2. Upload the _.mo_ file to the _includes/locale/[subfolder](Introduction-to-Translations#setting-the-locale)/LC\_MESSAGES_ folder.
-3. Open your web browser and navigate to your Chyrp Lite administration console.
-4. Click on the __Settings__ tab, and change the __Language__ option.
-
-If you would like to create a translation for Chyrp Lite, please see [Introduction to Translations](Introduction-to-Translations).
 
 ## Bundled Extensions
 The following extensions are bundled with Chyrp Lite:
