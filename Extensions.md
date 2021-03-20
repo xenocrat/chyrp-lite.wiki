@@ -70,9 +70,9 @@ Pingable | Register pingbacks from blogs that link to yours.
 Name | Description
 -------- | -----------
 Blossom | The default theme provided with Chyrp Lite.
-Sparrow | An unobtrusive tumbleblog theme for Chyrp Lite.
-Topaz | A minimalist responsive theme for Chyrp Lite.
-Umbra | A dark tumbleblog theme for Chyrp Lite.
+Sparrow | An unobtrusive tumbleblog theme.
+Topaz | A minimalist responsive theme.
+Umbra | A dark tumbleblog theme.
 
 ### Bundled Translations
 
