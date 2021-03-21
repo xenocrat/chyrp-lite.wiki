@@ -1,4 +1,4 @@
-[Triggers](https://github.com/xenocrat/chyrp-lite/blob/master/triggers_list) come in two flavours: __calls__ and __filters__. A list of the triggers called by the codebase can be found in the repository's [triggers_list.txt](https://github.com/xenocrat/chyrp-lite/blob/master/tools/triggers_list.txt) file.
+[Triggers](https://github.com/xenocrat/chyrp-lite/blob/master/triggers_list) come in two flavours: __calls__ and __filters__. A list of the triggers in the codebase can be found in the repository's [triggers_list.txt](https://github.com/xenocrat/chyrp-lite/blob/master/tools/triggers_list.txt) file.
 
 ### Calls
 A call is simply a function invoked by Chyrp Lite at a certain point in time, optionally with a set of arguments. When a call is invoked, active modules will be scanned for responder functions (or [aliases](Anatomy-of-a-Module#this-addalias)) matching the name of the call. Responder functions within those modules will be executed with the arguments sent by the call. 
