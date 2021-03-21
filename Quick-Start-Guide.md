@@ -58,7 +58,6 @@ Since we're on the __Write__ page, let's write a blog post.
 
 1. Give your blog post a __Title__, and write something witty in the __Body__ text area.
 2. Click the __Publish__ button to create and publish your blog post.
-3. You'll be taken to a new page containing your freshly posted blog entry.
 
 ### Extend
 Let's return to the admin console and add some features to your blog. Visit the __Extend__ page of the admin console. Chyrp Lite can be easily enhanced with [four kinds](Extensions) of powerful extension: themes, modules, feathers, and translations. A bunch of modules and feathers are included with Chyrp Lite by default, and we'll enable two of these modules now.
@@ -78,4 +77,4 @@ If you switch to the __Feathers__ tab you'll see a similar interface to the one 
 Some modules when enabled will add new pages to the admin console or add new permissions that you can configure for each of your user groups.
 
 ### Explore
-Start blogging and have fun! There are several more sections of the admin console we haven't explored, and you should investigate them now to become familiar and confident working with Chyrp Lite and creating content for your blog.
+Start blogging and have fun! There are several more sections of the admin console we haven't explored. You should investigate them now to become familiar and confident working with Chyrp Lite and creating content for your blog.
