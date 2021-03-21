@@ -19,7 +19,7 @@ You can now use the feather by navigating to the __Write__ tab and choosing the 
 4. Click on the __Extend__ tab.
 5. Find the module in the list and click the __Enable__ button.
 
-The module is now installed and is ready for action. Keep in mind that some modules may conflict with each other. If a module conflicts with another module that is enabled, the conflict will be reported beneath the module's description.
+The module is now installed and is ready for action. If the module conflicts with another module that is enabled, the conflict will be reported beneath the module's description.
 
 ### Installing Themes
 1. Download and unzip the theme.
