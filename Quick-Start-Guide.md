@@ -25,7 +25,7 @@ Open your favourite desktop or mobile web browser. In your browser's address bar
 
 [![A screenshot of Chyrp Lite's super simple installer](images/install_lo-res.png)](images/install_hi-res.png)
 
-If Chyrp Lite discovers any problems that will prevent installation, error messages will be displayed at the top of this page. For each problem, Chyrp Lite might suggest a remedy; perform the actions and then reload this web page in your browser until Chyrp Lite has no more complaints. For example, if you are asked to [`CHMOD`](http://en.wikipedia.org/wiki/Chmod) a directory, this means you must adjust the permissions for that directory.
+If Chyrp Lite discovers problems that will prevent installation, they will be reported at the top of this page. For each problem, Chyrp Lite might suggest a remedy; perform the actions and then reload this web page in your browser until Chyrp Lite has no more complaints. For example, if you are asked to [`CHMOD`](http://en.wikipedia.org/wiki/Chmod) a directory, this means you must adjust the permissions for that directory.
 
 Now we have everything in place, it's time to install Chyrp Lite.
 
@@ -33,7 +33,7 @@ Now we have everything in place, it's time to install Chyrp Lite.
 2. Enter a name and description for your blog.
 3. Tell Chyrp Lite what time zone it's in.
 4. Set up an administrative user account.
-5. Click __Install!__
+5. Click __Install me!__
 
 If all goes well, you have a blog! Next we'll visit your site and log in to the administration console. But first, follow the very good security advice given to you: visit your web server and delete the file `install.php` from the _chyrp_ directory.
 
