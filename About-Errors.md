@@ -4,7 +4,7 @@ Chyrp Lite offers developers a few ways to handle and report errors. The level o
 
 #### error()
 
-The [`error()`](https://github.com/xenocrat/chyrp-lite/blob/master/includes/error.php#L64) function is the backbone of error handling in Chyrp Lite. It will be called automatically if an error or exception is encountered, but it can also be called directly and supplied a HTTP error status code, which will be sent to the user-agent. Be aware that this will report the error to the visitor on a pretty error page and then end execution immediately, so it’s best avoided for recoverable errors.
+The [`error()`](https://github.com/xenocrat/chyrp-lite/blob/master/includes/error.php#L64) function is the backbone of error handling in Chyrp Lite. It will be called automatically if an error or exception is encountered, but it can also be called directly and supplied a HTTP error status code, which will be sent to the user-agent. Be aware that this function will report the error to the visitor on a pretty error page and then end execution immediately, so it’s best avoided for recoverable errors.
 
 #### Flash::warning()
 
@@ -12,11 +12,11 @@ For recoverable errors you can use the [__Flash__](https://github.com/xenocrat/c
 
 #### show_403()
 
-This helper function is a shortcut to return error 403: Forbidden. If the visitor is accessing a blog page, this function will attempt to display the error message in a template provided by the current theme.
+This [helper function](Introduction-to-Helpers#routing) is a shortcut to return error 403: Forbidden. If the visitor is accessing a blog page, this function will attempt to display the error message in a template provided by the current theme.
 
 #### show_404()
 
-This helper function is a shortcut to return error 404: Not Found. If the visitor is accessing a blog page, this function will attempt to display the error message in a template provided by the current theme.
+This [helper function](Introduction-to-Helpers#routing) is a shortcut to return error 404: Not Found. If the visitor is accessing a blog page, this function will attempt to display the error message in a template provided by the current theme.
 
 ## Analysing Errors in debug mode
 
