@@ -4,7 +4,7 @@ Chyrp Lite offers developers a few ways to handle and report errors. The level o
 
 #### error()
 
-The [`error()`](https://github.com/xenocrat/chyrp-lite/blob/master/includes/error.php#L64) function is the backbone of error handling in Chyrp Lite. It will be called automatically if an error or exception is encountered, but it can also be called directly and supplied a HTTP error status code, which will be sent to the user-agent. Be aware that this function will report the error to the visitor on a pretty error page and then end execution immediately, so it’s best avoided for recoverable errors.
+The [`error()`](https://github.com/xenocrat/chyrp-lite/blob/master/includes/error.php#L64) function is the backbone of error handling in Chyrp Lite. It will be called automatically if an error or exception is encountered, but it can also be called directly and supplied a HTTP error status code to be sent to the user-agent. This function will report the error on a pretty error page and then end execution immediately, so it’s best avoided for recoverable errors.
 
 #### Flash::warning()
 
