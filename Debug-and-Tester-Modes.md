@@ -1,4 +1,4 @@
-If you want to develop an extension for Chyrp Lite, you should enable debug mode; this is done by setting the constant `DEBUG` to `true` at the very top of the file _[common.php](https://github.com/xenocrat/chyrp-lite/blob/master/includes/common.php)_:
+If you want to develop an extension for Chyrp Lite, you should enable debug mode; this is done by creating a file named _DEBUG_ in the _includes_ directory (v2021.03 or greater required) or setting the constant `DEBUG` to `true` at the very top of the file _[common.php](https://github.com/xenocrat/chyrp-lite/blob/master/includes/common.php)_:
 
     define('DEBUG', true);
 
