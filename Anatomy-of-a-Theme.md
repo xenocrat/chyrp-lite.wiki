@@ -45,10 +45,10 @@ A Chyrp Lite theme is structured as follows:
 ##### info.php
 This file contains attribution and version information that Chyrp Lite will display in the administration console.
 
-## layouts
+## Layouts
 The _layouts_ directory contains _default.twig_ that provides the container for every blog page rendered by Chyrp Lite.
 
-## pages
+## Pages
 The _pages_ directory contains template twigs that extend _default.twig_ in different contexts. If you add new pages to your blog, they can be given a unique appearance by adding a twig for them in this directory, using the naming convention _&lt;&lt;page\_url&gt;&gt;.twig_.
 
 ##### 403.twig
@@ -96,7 +96,7 @@ extends: _layouts/default.twig_
 
 This twig is the template for a page that displays a single blog post in isolation.
 
-## content
+## Content
 
 ##### post.twig
 This twig renders blog posts. It is extended by whichever [Feather](Glossary-of-Terms#feather) was used to create the post.
@@ -104,7 +104,7 @@ This twig renders blog posts. It is extended by whichever [Feather](Glossary-of-
 ##### preview.twig
 This twig renders previews in an iframe on the __Write__ pages. The twig should display an approximation of how the text will appear in a published post or page.
 
-## feathers
+## Feathers
 The _feathers_ directory contains twigs dedicated to various [Feathers](Glossary-of-Terms#feather).
 
 ##### text.twig
@@ -147,7 +147,7 @@ extends: _content/post.twig_
 
 This twig is displayed as a fallback if the theme does not have a template to support a Feather type.
 
-## forms
+## Forms
 The _forms_ directory contains twigs that contain HTML forms for various purposes.
 
 ##### user/register.twig
@@ -170,8 +170,8 @@ extends: _layouts/default.twig_
 
 This twig allows a registered user to change various details, including their password.
 
-## javascripts (or js)
+## Javascripts (or JS)
 The _javascripts_ and _js_ directories contain JavaScript files that will be loaded by the theme's pages. Any file with a name containing _.inc.js_ will not be served to the visitor.
 
-## stylesheets (or css)
+## Stylesheets (or CSS)
 The _stylesheets_ and _css_ directories contain CSS files that will be loaded by the theme's pages. Any file with a name containing _.inc.css_ will not be served to the visitor, allowing you to `@import` the file in one of your other stylesheets.
