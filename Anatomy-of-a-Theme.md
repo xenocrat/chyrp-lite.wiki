@@ -15,6 +15,7 @@ These are the minimum required items for a Chyrp Lite theme:
         * _text.twig_
         * _uploader.twig_
         * _video.twig_
+        * _missing.twig_
     * _[forms](#forms)_
         * user
             * _controls.twig_
@@ -34,6 +35,7 @@ These are the minimum required items for a Chyrp Lite theme:
         * _index.twig_
         * _page.twig_
         * _search.twig_
+        * _updated.twig_
         * _view.twig_
     * _[stylesheets](#stylesheets-or-css)_
         * CSS files.
@@ -49,36 +51,6 @@ The _layouts_ directory contains _default.twig_ that provides the container for 
 ## _pages_
 The _pages_ directory contains template twigs that extend _default.twig_ in different contexts. If you add new pages to your blog, they can be given a unique appearance by adding a twig for them in this directory, using the naming convention _&lt;&lt;page\_url&gt;&gt;.twig_.
 
-##### _view.twig_
-extends: _layouts/default.twig_
-
-This twig is the template for a page that displays a single blog post in isolation.
-
-##### _search.twig_
-extends: _layouts/default.twig_
-
-This twig is the template for a page that displays the blog posts returned a search.
-
-##### _page.twig_
-extends: _layouts/default.twig_
-
-This twig is the template for a page that displays a paginated blog post, if the pagination module is enabled.
-
-##### _index.twig_
-extends: _layouts/default.twig_
-
-This twig is the template for a page that displays the blog index.
-
-##### _drafts.twig_
-extends: _layouts/default.twig_
-
-This twig is the template for a page that displays the draft blog posts of a logged-in user.
-
-##### _archive.twig_
-extends: _layouts/default.twig_
-
-This twig is the template for a page that displays a chronological archive of blog posts.
-
 ##### _403.twig_
 extends: _layouts/default.twig_
 
@@ -88,6 +60,41 @@ This twig is the template for a 403 (forbidden) error page.
 extends: _layouts/default.twig_
 
 This twig is the template for a 404 (resource not found) error page.
+
+##### _archive.twig_
+extends: _layouts/default.twig_
+
+This twig is the template for a page that displays a chronological archive of blog posts.
+
+##### _drafts.twig_
+extends: _layouts/default.twig_
+
+This twig is the template for a page that displays the draft blog posts of a logged-in user.
+
+##### _index.twig_
+extends: _layouts/default.twig_
+
+This twig is the template for a page that displays the blog index.
+
+##### _page.twig_
+extends: _layouts/default.twig_
+
+This twig is the template for a page that displays a paginated blog post, if the pagination module is enabled.
+
+##### _search.twig_
+extends: _layouts/default.twig_
+
+This twig is the template for a page that displays the blog posts returned a search.
+
+##### _updated.twig_
+extends: _layouts/default.twig_
+
+This twig is the template for a page that displays updated posts in order of update.
+
+##### _view.twig_
+extends: _layouts/default.twig_
+
+This twig is the template for a page that displays a single blog post in isolation.
 
 ## _content_
 
