@@ -42,136 +42,136 @@ A Chyrp Lite theme is structured as follows:
 
 ## Metadata
 
-##### _info.php_
+##### info.php
 This file contains attribution and version information that Chyrp Lite will display in the administration console.
 
-## _layouts_
+## layouts
 The _layouts_ directory contains _default.twig_ that provides the container for every blog page rendered by Chyrp Lite.
 
-## _pages_
+## pages
 The _pages_ directory contains template twigs that extend _default.twig_ in different contexts. If you add new pages to your blog, they can be given a unique appearance by adding a twig for them in this directory, using the naming convention _&lt;&lt;page\_url&gt;&gt;.twig_.
 
-##### _403.twig_
+##### 403.twig
 extends: _layouts/default.twig_
 
 This twig is the template for a 403 (forbidden) error page.
 
-##### _404.twig_
+##### 404.twig
 extends: _layouts/default.twig_
 
 This twig is the template for a 404 (resource not found) error page.
 
-##### _archive.twig_
+##### archive.twig
 extends: _layouts/default.twig_
 
 This twig is the template for a page that displays a chronological archive of blog posts.
 
-##### _drafts.twig_
+##### drafts.twig
 extends: _layouts/default.twig_
 
 This twig is the template for a page that displays the draft blog posts of a logged-in user.
 
-##### _index.twig_
+##### index.twig
 extends: _layouts/default.twig_
 
 This twig is the template for a page that displays the blog index.
 
-##### _page.twig_
+##### page.twig
 extends: _layouts/default.twig_
 
 This twig is the template for a page that displays a paginated blog post, if the pagination module is enabled.
 
-##### _search.twig_
+##### search.twig
 extends: _layouts/default.twig_
 
 This twig is the template for a page that displays the blog posts returned a search.
 
-##### _updated.twig_
+##### updated.twig
 extends: _layouts/default.twig_
 
 This twig is the template for a page that displays updated posts in order of update.
 
-##### _view.twig_
+##### view.twig
 extends: _layouts/default.twig_
 
 This twig is the template for a page that displays a single blog post in isolation.
 
-## _content_
+## content
 
-##### _post.twig_
+##### post.twig
 This twig renders blog posts. It is extended by whichever [Feather](Glossary-of-Terms#feather) was used to create the post.
 
-##### _preview.twig_
+##### preview.twig
 This twig renders previews in an iframe on the __Write__ pages. The twig should display an approximation of how the text will appear in a published post or page.
 
-## _feathers_
+## feathers
 The _feathers_ directory contains twigs dedicated to various [Feathers](Glossary-of-Terms#feather).
 
-##### _text.twig_
+##### text.twig
 extends: _content/post.twig_
 
 This twig allows Chyrp Lite to render plain text blog posts handled by the text Feather.
 
-##### _audio.twig_
+##### audio.twig
 extends: _content/post.twig_
 
 This twig allows Chyrp Lite to render audio posts handled by the audio Feather.
 
-##### _video.twig_
+##### video.twig
 extends: _content/post.twig_
 
 This twig allows Chyrp Lite to render video posts handled by the video Feather.
 
-##### _link.twig_
+##### link.twig
 extends: _content/post.twig_
 
 This twig allows Chyrp Lite to render link posts handled by the link Feather.
 
-##### _photo.twig_
+##### photo.twig
 extends: _content/post.twig_
 
 This twig allows Chyrp Lite to render photo posts handled by the photo Feather.
 
-##### _quote.twig_
+##### quote.twig
 extends: _content/post.twig_
 
 This twig allows Chyrp Lite to render quoted text blog posts handled by the quote Feather.
 
-##### _uploader.twig_
+##### uploader.twig
 extends: _content/post.twig_
 
 This twig allows Chyrp Lite to render blog posts with attached files handled by the uploader Feather.
 
-##### _missing.twig_
+##### missing.twig
 extends: _content/post.twig_
 
 This twig is displayed as a fallback if the theme does not have a template to support a Feather type.
 
-## _forms_
+## forms
 The _forms_ directory contains twigs that contain HTML forms for various purposes.
 
-##### _user/register.twig_
+##### user/register.twig
 extends: _layouts/default.twig_
 
 This twig allows a visitor to your blog to become a registered user.
 
-##### _user/login.twig_
+##### user/login.twig
 extends: _layouts/default.twig_
 
 This twig allows a registered user to log in.
 
-##### _user/lost\_password.twig_
+##### user/lost\_password.twig
 extends: _layouts/default.twig_
 
 This twig allows a registered user to reset their password.
 
-##### _user/controls.twig_
+##### user/controls.twig
 extends: _layouts/default.twig_
 
 This twig allows a registered user to change various details, including their password.
 
-## _javascripts_ (or _js_)
+## javascripts (or js)
 The _javascripts_ and _js_ directories contain JavaScript files that will be loaded by the theme's pages. Any file with a name containing _.inc.js_ will not be served to the visitor.
 
-## _stylesheets_ (or _css_)
+## stylesheets (or css)
 The _stylesheets_ and _css_ directories contain CSS files that will be loaded by the theme's pages. Any file with a name containing _.inc.css_ will not be served to the visitor, allowing you to `@import` the file in one of your other stylesheets.
