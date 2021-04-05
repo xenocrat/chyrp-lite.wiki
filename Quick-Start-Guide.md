@@ -1,7 +1,7 @@
 This article will guide you through the process of installing Chyrp Lite on your web server, logging in to your blog for the first time and making your first blog post. We'll be installing Chyrp Lite on the classic LAMP environment - Linux, Apache, MySQL, PHP.
 
 ## Building Your Blog
-Download the latest [stable release of Chyrp Lite](https://github.com/xenocrat/chyrp-lite/releases). Once the download is complete expand the ZIP archive. You'll find a new folder named _chyrp-lite-\[version\]_ on your computer. Before we proceed, open the folder and read the file _README.md_ (it is a plain text file) to ensure you understand the software licence and that your web server meets the [minimum requirements](Requirements-and-Procedures) for Chyrp Lite.
+Download the latest [stable release of Chyrp Lite](https://github.com/xenocrat/chyrp-lite/releases). Once the download is complete expand the ZIP archive. You'll find a new folder named _chyrp-lite-\[version\]_ on your computer. Before we proceed, open the folder and read the file _README.md_ (it is a plain text file) to ensure you understand the software licence and that your web server meets the [minimum requirements](Getting-Started#requirements) for Chyrp Lite.
 
 ### Upload the Files
 Chyrp Lite can be installed in your server's [document root directory](http://httpd.apache.org/docs/current/mod/core.html#documentroot) or in a subdirectory of your choice. The document root is the directory containing the HTML file your server will display if a visitor types \[your domain\] into the address bar of a web browser. We'll be installing Chyrp Lite in a subdirectory named _chyrp_.
@@ -35,7 +35,7 @@ Now we have everything in place, it's time to install Chyrp Lite.
 4. Set up an administrative user account.
 5. Click __Install me!__
 
-If all goes well, you have a blog! Next we'll visit your site and log in to the administration console. But first, follow the very good security advice given to you: visit your web server and delete the file `install.php` from the _chyrp_ directory.
+If all goes well, you have a blog! Next we'll visit your site and log in to the administration console. But first, follow the very good security advice given to you: visit your web server and delete the file _install.php_ from the _chyrp_ directory.
 
 ## Using Your Blog
 Click the button __Take me to my site!__ and your blog's index will load in the web browser. It's looking a little sparse right now. The default theme, [_Blossom_](Theme-Gallery#blossom), provides a sidebar on the page with a __Log in__ option.
