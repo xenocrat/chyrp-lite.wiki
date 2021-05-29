@@ -9,9 +9,20 @@ Three things are needed for translations to work:
 Chyrp Lite is split into multiple translation domains for its core, administration console, feathers and modules; each domain has its own _locale_ folder containing a template file (.pot) that you can use to create a translation file (.mo) for the corresponding component.
 
 ## Setting the Locale
-Locales will be available for selection on the __Settings > General__ page of the administration console if a valid locale subfolder is present within _includes/locale/_. A subfolder is not required to contain a translation file. This means you will be able to install or test the translation file for an extension even if you do not have a corresponding translation loaded for the core "chyrp" domain – just be sure to create the necessary subfolder within _includes/locale/_ beforehand.
+The language used by Chyrp Lite is determined by your choice of locale. The locale also effects some other things, such as how dates and numbers are displayed.
+
+Locales will be available for selection on the __Settings > General__ page of the administration console if a valid locale subfolder is present within _includes/locale/_. A locale subfolder is not required to contain a translation file. In order to install or test the translation file for an extension, be sure the corresponding locale subfolder exists within _includes/locale/_ beforehand so that you can enable the locale you want to test.
 
 Locale subfolders must match the name of a locale option available on the host system, and be named using a two-letter [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) language code followed by an underscore ("\_") or a hyphen-minus ("-") and then a two-letter [ISO 3166-1](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) country code.
+
+### Platform-specific quirks
+Chyrp Lite will try a few tricks to set the locale successfully on all host systems. For example, if you select "English (United States)" as your locale, Chyrp Lite will attempt to set the following locales until one succeeds:
+
+1. en_US.UTF-8
+2. en_US.utf-8
+3. en_US.UTF8
+4. en_US.utf8
+5. English_United States.utf8
 
 ## Installation and Testing
 There are a number of requirements to successfully install and test a translation file:
