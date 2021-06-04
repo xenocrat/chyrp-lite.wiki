@@ -6,7 +6,7 @@ Three things are needed for translations to work:
 3. You must create a compiled translation file (ending in .mo extension).
 
 ## Translation Domains
-Chyrp Lite is split into multiple translation domains for its core, administration console, feathers and modules; each domain has its own _locale_ folder containing a template file (.pot) that you can use to create a translation file (.mo) for the corresponding component.
+Chyrp Lite is split into multiple translation domains for the text strings in its core, administration console, feathers and modules; each domain has its own _locale_ folder containing a template file (.pot) that you can use to create a translation file (.mo) for the corresponding component.
 
 ## Setting the Locale
 The language used by Chyrp Lite is determined by your choice of locale. The locale also affects other things, such as how dates and numbers are displayed on your blog.
