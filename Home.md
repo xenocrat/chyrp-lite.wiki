@@ -19,4 +19,4 @@ Please contact extension authors directly to ask questions or request support.
 - [Alphabetize](https://github.com/xenocrat/chyrp-alphabetize): Sort the blog index alphabetically.
 
 ### Did You Know?
-Chyrp Lite's releases are all named after species of [Old World sparrow](https://en.wikipedia.org/wiki/Old_World_sparrow), a very social little bird.
+Chyrp Lite's releases are all named after species of [Sparrow](https://en.wikipedia.org/wiki/Old_World_sparrow) and [Tit](https://en.wikipedia.org/wiki/Tit_%28bird%29), very active and social little birds.
