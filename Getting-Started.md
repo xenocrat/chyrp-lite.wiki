@@ -1,15 +1,13 @@
 ## Requirements
 
 * [PHP](https://www.php.net/supported-versions.php) with default extensions ([Session](https://www.php.net/manual/en/book.session.php), [JSON](https://www.php.net/manual/en/book.json.php), [Ctype](https://www.php.net/manual/en/book.ctype.php), [libxml](https://www.php.net/manual/en/book.libxml.php), [SimpleXML](https://www.php.net/manual/en/book.simplexml.php))
+* [PDO](https://www.php.net/manual/en/book.pdo.php)
 * MySQL:
   - MySQL 4.1+
-  - [MySQLi](http://php.net/manual/en/book.mysqli.php) or [PDO](http://php.net/manual/en/ref.pdo-sqlite.php)
 * SQLite:
   - SQLite 3+
-  - [PDO](http://php.net/manual/en/ref.pdo-sqlite.php)
 * PostgreSQL:
   - PostgreSQL 10+
-  - [PDO](http://php.net/manual/en/ref.pdo-sqlite.php)
 
 ## Installation
 You can install Chyrp Lite in three steps:
