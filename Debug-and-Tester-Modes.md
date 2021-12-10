@@ -3,7 +3,7 @@ If you want to develop an extension for Chyrp Lite, you should enable debug mode
     define('DEBUG', true);
 
 ### Debug Mode
-Debug mode has the following effects on Chyrp Lite's behaviour:
+To aid debugging and testing, debug mode has the following effects on Chyrp Lite's behaviour:
 1. Sets PHP [error reporting](http://php.net/manual/en/function.error-reporting.php) to `E_ALL | E_STRICT`.
 2. Sets the Twig [environment options](http://twig.sensiolabs.org/doc/api.html#environment-options) `debug` and `strict_variables` to `true`.
 3. Logs information and errors to the file _error\_log.txt_ in the install directory.
