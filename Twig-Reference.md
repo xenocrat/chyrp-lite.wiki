@@ -48,7 +48,8 @@ Name | Description
 `add_scheme` | Prefixes a URL with a scheme if none was detected.
 `translate` | Translates the string using the default l10n domain, or optionally the supplied domain.
 `translate_plural` | Translates the singular or supplied plural string, judged by the supplied number.
-`strftimeformat` | Formats the timestamp using standard [strftime rules](http://php.net/strftime).
+`dateformat` | Formats a timestamp using [DateTime formatting rules](https://www.php.net/manual/en/datetime.format.php).
+`strftimeformat` | Returns a SQL-style YYYY-MM-DD HH:MM:SS format. Retained for backwards compatibility.
 `filesizeformat` | Takes a number of bytes and displays it as "n KB", "n MB", or "n GB".
 `preg_match` | Does a `preg_match()` on the subject with the supplied pattern or array of patterns.
 `preg_replace` | Performs a `preg_replace()` on the supplied string or array.
