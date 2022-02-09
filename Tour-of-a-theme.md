@@ -1,7 +1,7 @@
-This article will take a tour of a Chyrp Lite theme, to help you understand the things you'll need to know before developing a theme of your own or customising an existing theme. For this article, we will be taking a tour of [_Blossom_](https://github.com/xenocrat/chyrp-lite/tree/master/themes/blossom), the default theme for Chyrp Lite, however many of the elements we will encounter are common to all Chyrp Lite themes.
+This article will take a tour of a Chyrp Lite theme, to help you understand the things you'll need to know before developing a theme of your own or customising an existing theme. For this article, we will be taking a tour of [_Blossom_](https://github.com/xenocrat/chyrp-lite/tree/master/themes/blossom), the default theme for Chyrp Lite. Many of the elements we will encounter are common to all Chyrp Lite themes.
 
 ## Twigs
-If you're making a theme, __twigs__ are what it's all about. Twigs are text files filled mostly with HTML but also with some instructions for Chyrp Lite to follow, so that the twig can tell Chyrp Lite what to do with it. When someone visits your website, Chyrp Lite will build a web page by combining twigs together in various ways.
+If you're making a theme, you need __twigs__. Twigs are text files filled mostly with HTML but also with some instructions for Chyrp Lite to follow, so that the twig can tell Chyrp Lite what to do with it. When someone visits your website, Chyrp Lite will build a web page by combining twigs together in various ways.
 
 You can think of a twig as a fragment of a web page, just like a twig in real life is a fragment of a tree. The final product of every twig will be a piece of the page to be served to the visitor. When you view a twig, bear that in mind: nothing but the HTML will remain in the final web page served to the visitor.
 
@@ -35,7 +35,7 @@ Let's suppose a visitor to your site lands on the index page of your blog. The t
 
 _text.twig_ is a special kind of twig that allows the template engine to render different types of content in your blog posts. Each twig in this folder corresponds to a Chyrp Lite __[feather](Glossary-of-Terms#feather)__: an extension that enables Chyrp Lite to support different content types in blog posts. Take a look in the _feathers_ directory and you'll see the names of several other twigs dedicated to certain types of content – photos, quotes, links, and so on. The simplest kind of blog post is plain text, and that's what _text.twig_ is here to display. First of all, this twig declares which twig it's here to extend: `{% extends "content/post.twig" %}`. Then we get down to business. Plain text is so simple that text.twig is very simple too. It adds a title element to the page if one exists, and it tells Chyrp Lite where to insert the content of the post using the variable `{{ post.body }}`.
 
-I'm not going to cover the other feathers. I think you'll be able to figure them out. Next up, we'll check out some forms.
+We won't cover the other feathers, but you should take a look at them now. Next up, we'll check out some forms.
 
 ### forms/user/login.twig
 This twig displays a form that allows visitors to your blog to log in, if they are registered users. Even if your blog doesn't allow users to register you'll still see this form every time you log in to write a post.
@@ -43,7 +43,7 @@ This twig displays a form that allows visitors to your blog to log in, if they a
 Firstly _login.twig_ declares it's here to extend _layouts/default.twig_. This means any HTML this twig outputs will be inserted in default.twig's content block. The rest of the twig is a fairly straightforward HTML form with just a few variables such as `{{ url('login') }}` that will be replaced with the correct URL for logging in, and some translation filters such as `{{ "Username" | translate }}`. You will see translation filters quite often as we continue our tour of the Blossom theme.
 
 ### pages/view.twig
-The _pages_ directory contains many twigs of a type distinctly different from _feathers_ and _forms_. All these twigs are templates that extend default.twig for different [route actions](Routes-and-Controllers). What do I mean by a route action? If a visitor lands on the index page of your blog – that's one route action. After the index page, perhaps the most commonly seen action is the "permalink" or "view" context; this is a page that displays just one particular blog post in isolation, and _view.twig_ is responsible for that context.
+The _pages_ directory contains many twigs of a type distinctly different from _feathers_ and _forms_. All these twigs are templates that extend default.twig for different [route actions](Routes-and-Controllers). What is a route action? If a visitor lands on the index page of your blog – that's one route action. After the index page, perhaps the most commonly seen action is the "permalink" or "view" context; this is a page that displays just one particular blog post in isolation, and _view.twig_ is responsible for that context.
 
 Firstly _view.twig_ announces that it's here to extend _default.twig_ then it gets started adding content to the page. If the blog post being viewed has other posts before and after it chronologically, the twig adds links to them.
 
@@ -73,7 +73,7 @@ This is your blog's index, a very simple twig that fills the page with blog post
             * _text.twig_
 
 ### pages/search.twig
-This is another simple twig that displays the results of a search. If your blog has a search bar, this is the page where visitors will come to view the search results. A `for` loop iterates through the search results and includes the appropriate twig for each of the blog posts to be displayed on the page.
+This twig displays the results of a search. If your blog has a search bar, this is the page where visitors will come to view the search results. A `for` loop iterates through the search results and includes the appropriate twig for each of the blog posts to be displayed. It also displays any __[pages](Glossary-of-Terms#page)__ returned by the search.
 
 ## Further Reading
 Here our tour ends. You haven't seen everything that's needed to build a Chyrp Lite theme, but you've seen enough to figure out the rest on your own. If you want more technical detail about themes, read the article [Anatomy of a Theme](Anatomy-of-a-Theme) and if you want to learn more about Twig read the [Twig Reference](Twig-Reference).
