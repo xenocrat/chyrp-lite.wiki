@@ -6,8 +6,8 @@ Download the latest [stable release of Chyrp Lite](https://github.com/xenocrat/c
 ### Upload the Files
 Chyrp Lite can be installed in your server's [document root directory](http://httpd.apache.org/docs/current/mod/core.html#documentroot) or in a subdirectory of your choice. The document root is the directory containing the HTML file your server will display if a visitor types \[your domain\] into the address bar of a web browser. We'll be installing Chyrp Lite in a subdirectory named _chyrp_.
 
-1. Create a _chyrp_ directory in your server's document root directory.
-2. Upload the contents of the _chyrp-lite-\[version\]_ folder to the _chyrp_ directory on your server.
+1. Create a _chyrp_ directory in your web server's document root directory.
+2. Upload the contents of the _chyrp-lite-\[version\]_ folder to the _chyrp_ directory.
 3. Delete the _tools_ folder from your server – you won't need it to run your blog.
 
 ### Create a Database
