@@ -6,9 +6,9 @@ Download the latest [stable release of Chyrp Lite](https://github.com/xenocrat/c
 ### Upload the Files
 Chyrp Lite can be installed in your server's [document root directory](http://httpd.apache.org/docs/current/mod/core.html#documentroot) or in a subdirectory of your choice. The document root is the directory containing the HTML file your server will display if a visitor types \[your domain\] into the address bar of a web browser. We'll be installing Chyrp Lite in a subdirectory named _chyrp_.
 
-1. Via FTP or your preferred method, Create a _chyrp_ directory in your server's document root directory.
-2. Upload the contents of the _chyrp-lite-\[version\]_ folder on your computer to the _chyrp_ directory on your server.
-3. Delete the _tools_ folder from your server – you won't need it.
+1. Create a _chyrp_ directory in your server's document root directory.
+2. Upload the contents of the _chyrp-lite-\[version\]_ folder to the _chyrp_ directory on your server.
+3. Delete the _tools_ folder from your server – you won't need it to run your blog.
 
 ### Create a Database
 Chyrp Lite stores your blog posts in a database. Before we set up Chyrp Lite we need to create a database on the server. For this guide, we'll be creating a MySQL database. We will also create a new database user. A username and password is required for anyone wishing to access the database, and these credentials are distinct from any other usernames and passwords you might use to access your web server or to log in to Chyrp Lite.
@@ -35,7 +35,7 @@ Now we have everything in place, it's time to install Chyrp Lite.
 4. Set up an administrative user account.
 5. Click __Install me!__
 
-If all goes well, you have a blog! Next we'll visit your site and log in to the administration console. But first, follow the very good security advice given to you: visit your web server and delete the file _install.php_ from the _chyrp_ directory.
+If all goes well, you have a blog! Next we'll visit your site and log in to the administration console.
 
 ## Using Your Blog
 Click the button __Take me to my site!__ and your blog's index will load in the web browser. It's looking a little sparse right now. The default theme, [_Blossom_](Theme-Gallery#blossom), provides a sidebar on the page with a __Log in__ option.
@@ -70,7 +70,7 @@ On the __Extend__ page, ensure you are viewing the __Modules__ tab. The page is 
 2. Click the __Enable__ button inside the Tagginator module to activate it.
 3. Perform the same operation with the Cacher module.
 
-Well done, you've extended Chyrp Lite! That was easy, wasn't it? The Tagginator module makes it possible for you to tag your posts with keywords or terms. The Cacher module will save a copy of the rendered pages viewed by your visitors, to speed up subsequent views and reduce the computational load on your web server.
+Well done, you've extended Chyrp Lite! That was easy, wasn't it? The Tagginator module makes it possible for you to tag your posts with keywords or terms. The Cacher module will tell your visitor's web browsers to store a local copy of pages viewed by your visitors, to speed up subsequent views and reduce the load on your web server.
 
 If you switch to the __Feathers__ tab you'll see a similar interface to the one we just used. Feathers enable Chyrp Lite to support different types of content in blog posts. If you enable some of these feathers and return to the __Write__ page, you'll notice a tab has been added for each type of blog post made possible by your newly activated feathers.
 
