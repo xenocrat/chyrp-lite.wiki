@@ -73,7 +73,7 @@ This is your blog's index, a very simple twig that fills the page with blog post
             * _text.twig_
 
 ### pages/search.twig
-This twig displays the results of a search. If your blog has a search bar, this is the page where visitors will come to view the search results. A `for` loop iterates through the search results and includes the appropriate twig for each of the blog posts to be displayed. It also displays any __[pages](Glossary-of-Terms#page)__ returned by the search.
+This twig displays the results of a search. If your blog has a search bar, this is the page where visitors will come to view the search results. A `for` loop iterates through the search results and includes the appropriate twig for each of the blog posts to be displayed. It also displays a summary of any __[pages](Glossary-of-Terms#page)__ returned by the search.
 
 ## Further Reading
 Here our tour ends. You haven't seen everything that's needed to build a Chyrp Lite theme, but you've seen enough to figure out the rest on your own. If you want more technical detail about themes, read the article [Anatomy of a Theme](Anatomy-of-a-Theme) and if you want to learn more about Twig read the [Twig Reference](Twig-Reference).
