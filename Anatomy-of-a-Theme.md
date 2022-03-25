@@ -170,8 +170,8 @@ extends: _layouts/default.twig_
 
 This twig allows a registered user to change various details, including their password.
 
-## Javascripts (or JS)
-The _javascripts_ and _js_ directories contain JavaScript files that will be loaded by the theme's pages. Any file with a name containing _.inc.js_ will not be served to the visitor.
+## JavaScripts
+The _javascripts_ and _js_ directories contain JavaScript files that will be loaded by the theme's pages. Files with a name containing _.inc.js_ will not be served to the visitor.
 
-## Stylesheets (or CSS)
-The _stylesheets_ and _css_ directories contain CSS files that will be loaded by the theme's pages. Any file with a name containing _.inc.css_ will not be served to the visitor, allowing you to `@import` the file in one of your other stylesheets.
+## Stylesheets
+The _stylesheets_ and _css_ directories contain CSS files that will be loaded by the theme's pages. Files with a name containing _.inc.css_ will not be served to the visitor, allowing you to `@import` them in one of your other stylesheets.
