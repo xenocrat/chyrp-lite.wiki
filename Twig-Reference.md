@@ -18,7 +18,7 @@ Name | Description
 `is_url()` | Does the string look like a web URL?
 `is_email()` | Does the string look like an email address?
 `generate_captcha()` | Generates a captcha form element.
-`javascripts() | Returns inline JavaScript for core functionality and extensions.
+`javascripts()` | Returns inline JavaScript for core functionality and extensions.
 `paginate()` | Paginate the supplied array.
 `posted()` | Returns a `$_POST` value if set, otherwise returns the supplied fallback value.
 `mailto()` | Returns an obfuscated mailto: URL.
