@@ -5,6 +5,7 @@ The file _[helpers.php](https://github.com/xenocrat/chyrp-lite/blob/master/inclu
 Name | Description
 -------- | -----------
 `logged_in()` | Returns whether or not the visitor is logged in.
+`authenticate()` | Generates or validates an authentication token for the session.
 
 ### Routing
 
@@ -14,7 +15,7 @@ Name | Description
 `self_url()` | Returns an absolute URL<sup>\[[note](About-URLs)\]</sup> for the current request.
 `show_403()` | Shows an error message with a 403 HTTP header.
 `show_404()` | Shows an error message with a 404 HTTP header.
-`url()` | Generate the canonical URL<sup>\[[note](About-URLs)\]</sup> for an action e.g. `url('controls')`.
+`url()` | Generate the canonical URL<sup>\[[note](About-URLs)\]</sup> for an action e.g. `url('login')`.
 
 ### Localization
 
@@ -38,7 +39,6 @@ Name | Description
 
 Name | Description
 -------- | -----------
-`authenticate()` | Generates or validates an authentication token for the visitor.
 `fallback()` | Sets the supplied variable if it is not already set.
 `keywords()` | Parse keyword searches for values in specific database columns.
 `match()` | Try to match a string against an array of regular expressions.
@@ -70,6 +70,7 @@ Name | Description
 -------- | -----------
 `get_remote()` | Retrieve the contents of a URL.
 `grab_urls()` | Crawls a string and grabs hyperlinks from it.
+`merge_urls()` | Combines a base URL and relative path into a target URL.
 
 ### Modules and Feathers
 
