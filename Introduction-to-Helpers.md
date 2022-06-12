@@ -21,9 +21,12 @@ Name | Description
 
 Name | Description
 -------- | -----------
+`lang_code()` | Converts a language code to a localised display name.
+`lang_base()` | Extracts the primary language subtag for the supplied code.
 [`__()`](Localizing-Extensions#__text-domain) | Translates a string using PHP-gettext.
 [`_f()`](Localizing-Extensions#_fstring-args-domain) | Translates a string with `sprintf()` formatting.
 [`_p()`](Localizing-Extensions#_psingle-plural-number-domain) | Translates a plural (or not) form of a string.
+
 
 See also: [Localizing Extensions](Localizing-Extensions).
 
@@ -87,8 +90,9 @@ Name | Description
 -------- | -----------
 `unique_filename()` | Generates a unique name for the supplied file in the uploads directory.
 `upload()` | Validates and moves an uploaded file to the uploads directory.
-`uploaded()` | Generates an absolute URL<sup>\[[note](About-URLs)\]</sup> or filesystem path to an uploaded file.
 `upload_from_url()` | Copy a file from a remote URL to the uploads directory.
+`uploaded()` | Generates an absolute URL<sup>\[[note](About-URLs)\]</sup> or filesystem path to an uploaded file.
+`uploaded_search()` | Returns an array of files discovered in the uploads directory.
 `upload_tester()` | Tests uploaded file information to determine if the upload was successful.
 
 ### Input Validation and Processing
