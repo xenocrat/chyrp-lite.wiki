@@ -11,16 +11,18 @@ Name | Description
 -------- | -----------
 `url()` | Return the canonical URL<sup>\[[note](About-URLs)\]</sup> for an action, optionally using the named Controller.
 `self_url()` | Return the URL<sup>\[[note](About-URLs)\]</sup> of the current page.
-`authenticate()` | Generates an authentication token for the visitor.
+`authenticate()` | Generates an authentication token for the session.
 `module_enabled()` | Return `true` if the supplied module is enabled.
 `feather_enabled()` | Return `true` if the supplied feather is enabled.
 `password_strength()` | Returns a numeric score for strength of the supplied password.
 `is_url()` | Does the string look like a web URL?
 `is_email()` | Does the string look like an email address?
 `generate_captcha()` | Generates a captcha form element.
+`javascripts() | Returns inline JavaScript for core functionality and extensions.
 `paginate()` | Paginate the supplied array.
 `posted()` | Returns a `$_POST` value if set, otherwise returns the supplied fallback value.
 `mailto()` | Returns an obfuscated mailto: URL.
+`uploaded_search()` | Returns an array of matches, if the visitor has the "export_content" privilege.
 
 Modules may provide functions as callable methods in the form `twig_function_<<name>>()`.
 
@@ -46,9 +48,11 @@ Name | Description
 `uploaded` | Returns an absolute URL for a file in the uploads directory.
 `gravatar` | Retrieves an avatar image for the user, optionally within an `<img>` tag.
 `add_scheme` | Prefixes a URL with a scheme if none was detected.
+`lang_base` | Extracts the primary language subtag for the supplied code.
 `translate` | Translates the string using the default l10n domain, or optionally the supplied domain.
 `translate_plural` | Translates the singular or supplied plural string, judged by the supplied number.
 `dateformat` | Formats a timestamp using [DateTime formatting rules](https://www.php.net/manual/en/datetime.format.php).
+`time` | Returns a `<time>` HTML element, created using `twig_filter_date_format()`.
 `strftimeformat` | Returns a SQL-style YYYY-MM-DD HH:MM:SS format. Retained for backwards compatibility.
 `filesizeformat` | Takes a number of bytes and displays it as "n KB", "n MB", or "n GB".
 `preg_match` | Does a `preg_match()` on the subject with the supplied pattern or array of patterns.
