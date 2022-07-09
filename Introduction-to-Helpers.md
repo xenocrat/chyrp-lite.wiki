@@ -26,7 +26,7 @@ Name | Description
 [`__()`](Localizing-Extensions#__text-domain) | Translates a string using PHP-gettext.
 [`_f()`](Localizing-Extensions#_fstring-args-domain) | Translates a string with `sprintf()` formatting.
 [`_p()`](Localizing-Extensions#_psingle-plural-number-domain) | Translates a plural (or not) form of a string.
-
+`_w()` | Formats and internationalizes a string that isn't a regular time() value.
 
 See also: [Localizing Extensions](Localizing-Extensions).
 
