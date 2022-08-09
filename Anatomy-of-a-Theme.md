@@ -1,4 +1,4 @@
-Chyrp Lite allows you to extend your blog with powerful themes that can radically alter its presentation and behaviour, using the [Twig](Twig-Reference) template engine. Themes are added to Chyrp Lite by copying them into the _themes_ directory in the Chyrp Lite installation, where each theme should be located in its own subdirectory. A fresh install of Chyrp Lite comes with three themes.
+Chyrp Lite allows you to extend your blog with powerful themes that can radically alter its presentation and behaviour, using the [Twig](Twig-Reference) template engine. Themes are added to Chyrp Lite by copying them into the _themes_ directory in the Chyrp Lite installation, where each theme should be located in its own subdirectory. A fresh install of Chyrp Lite comes with four themes.
 
 ## Theme Structure
 A Chyrp Lite theme is structured as follows:
