@@ -12,10 +12,10 @@ Name | Description
 Name | Description
 -------- | -----------
 `redirect()` | Redirects to the supplied URL and exits immediately.
-`self_url()` | Returns an absolute URL<sup>\[[note](About-URLs)\]</sup> for the current request.
 `show_403()` | Shows an error message with a 403 HTTP header.
 `show_404()` | Shows an error message with a 404 HTTP header.
 `url()` | Generate the canonical URL<sup>\[[note](About-URLs)\]</sup> for an action e.g. `url('login')`.
+`self_url()` | Returns an absolute URL<sup>\[[note](About-URLs)\]</sup> for the current request.
 
 ### Localization
 
@@ -34,38 +34,42 @@ See also: [Localizing Extensions](Localizing-Extensions).
 
 Name | Description
 -------- | -----------
+`when()` | Formats a string that isn't a regular `time()` value.
 `datetime()` | Formats datetime for SQL queries.
 `now()` | Alias to `strtotime()`, for prettiness like `now("+1 day")`.
-`when()` | Formats a string that isn't a regular `time()` value.
+`convert_datetime()` | Converts datetime formatting from PHP to ICU format.
 
 ### Variable Manipulation
 
 Name | Description
 -------- | -----------
 `fallback()` | Sets the supplied variable if it is not already set.
-`keywords()` | Parse keyword searches for values in specific database columns.
-`match()` | Try to match a string against an array of regular expressions.
 `oneof()` | Returns a value from the supplied set of arguments.
 `derezz()` | Strips tags from the supplied variable and tests it for emptiness.
+`token()` | Salt and hash a unique token using the supplied data.
+`crc24()` | Performs a 24-bit cyclic redundancy check.
+`slug()` | Generates a random slug value for posts and pages.
 `random()` | Generates a string of alphanumeric random characters.
 `shorthand_bytes()` | Decode shorthand bytes notation from php.ini.
-`slug()` | Generates a random slug value for posts and pages.
-`token()` | Salt and hash a unique token using the supplied data.
+`match_any()` | Try to match a string against an array of regular expressions.
+`keywords()` | Parse keyword searches for values in specific database columns.
 
 ### String Manipulation
 
 Name | Description
 -------- | -----------
+`pluralize()` | Pluralizes a word.
+`depluralize()` | Singularizes a word.
+`normalize()` | Attempts to normalize all newlines and whitespace into single spaces.
 `camelize()` | Converts a string to camel-case.
 `decamelize()` | Undoes camel-case conversion.
-`depluralize()` | Singularizes a word.
+`truncate()` | Truncates a string to the requested number of characters or less.
+`markdown()` | Implements the Markdown content parsing filter.
+`emote()` | Converts emoticons to Unicode emoji HTML entities.
 `fix()` | Neutralizes HTML and quotes in strings for display.
-`normalize()` | Attempts to normalize all newlines and whitespace into single spaces.
-`pluralize()` | Pluralizes a word.
+`unfix()` | Undoes neutralization of HTML and quotes in strings.
 `sanitize()` | Sanitizes a string of troublesome characters, typically for use in URLs.
 `sanitize_html()` | Sanitize HTML to disable scripts and obnoxious attributes.
-`truncate()` | Truncates a string to the requested number of characters or less.
-`unfix()` | Undoes neutralization of HTML and quotes in strings.
 
 ### Remote Fetches
 
@@ -79,43 +83,45 @@ Name | Description
 
 Name | Description
 -------- | -----------
+`module_enabled()` | Determines if a module is currently enabled and not cancelled.
 `feather_enabled()` | Determines if a feather is currently enabled and not cancelled.
 `cancel_module()` | Temporarily declares a module cancelled (disabled).
 `cancel_feather()` | Temporarily declares a feather cancelled (disabled).
-`module_enabled()` | Determines if a module is currently enabled and not cancelled.
 
 ### Upload Management
 
 Name | Description
 -------- | -----------
-`unique_filename()` | Generates a unique name for the supplied file in the uploads directory.
 `upload()` | Validates and moves an uploaded file to the uploads directory.
-`upload_from_url()` | Copy a file from a remote URL to the uploads directory.
+`upload_from_url()` | Copies a file from a remote URL to the uploads directory.
 `uploaded()` | Generates an absolute URL<sup>\[[note](About-URLs)\]</sup> or filesystem path to an uploaded file.
 `uploaded_search()` | Returns an array of files discovered in the uploads directory.
 `upload_tester()` | Tests uploaded file information to determine if the upload was successful.
+`upload_filename()` | Generates a sanitized unique name for an uploaded file.
+`upload_filter_whitelist()` | Returns an array containing a default list of allowed file extensions.
+`delete_upload()` | Deletes an uploaded file.
 
 ### Input Validation and Processing
 
 Name | Description
 -------- | -----------
-`add_scheme()` | Prefixes a URL with a scheme if none was detected. `addScheme()` is the client-side equivalent.
-`check_captcha` | Checks the response to a captcha.
-`generate_captcha()` | Generates a captcha form element.
-`get_gravatar()` | Get either a Gravatar URL or complete image tag for a specified email address.
-`is_email()` | Does the string look like an email address? `isEmail()` is the client-side equivalent.
-`is_url()` | Does the string look like a web URL? `isURL()` is the client-side equivalent.
 `password_strength()` | Award a numeric score for the strength of a password. `passwordStrength()` is the client-side equivalent.
+`is_url()` | Does the string look like a web URL? `isURL()` is the client-side equivalent.
+`add_scheme()` | Prefixes a URL with a scheme if none was detected. `addScheme()` is the client-side equivalent.
+`is_email()` | Does the string look like an email address? `isEmail()` is the client-side equivalent.
+`generate_captcha()` | Generates a captcha form element.
+`check_captcha` | Checks the response to a captcha.
+`get_gravatar()` | Get either a Gravatar URL or complete image tag for a specified email address.
 
 ### Responding to Requests
 
 Name | Description
 -------- | -----------
-`correspond()` | Send an email correspondence to a user about an action we took.
-`file_attachment()` | Send a file attachment to the visitor.
-`json_response()` | Send a structured JSON response.
-`json_get()` | JSON decodes a value and checks for errors.
 `json_set()` | JSON encodes a value and checks for errors.
+`json_get()` | JSON decodes a value and checks for errors.
+`json_response()` | Send a structured JSON response.
+`file_attachment()` | Send a file attachment to the visitor.
 `zip_archive()` | Creates a basic flat Zip archive from an array of items.
+`email()` | Sends an email using PHP's `mail()` function or an alternative.
 
 See also: [Adding Ajax Functionality](Adding-Ajax-Functionality).
