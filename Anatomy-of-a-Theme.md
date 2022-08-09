@@ -18,10 +18,11 @@ A Chyrp Lite theme is structured as follows:
         * _missing.twig_
     * _[forms](#forms)_
         * user
-            * _controls.twig_
-            * _login.twig_
-            * _lost\_password.twig_
             * _register.twig_
+            * _login.twig_
+            * _controls.twig_
+            * _lost\_password.twig_
+            * _reset\_password.twig_
     * _[info.php](#infophp)_
     * _[javascripts](#javascripts)_
         * JavaScript files.
@@ -160,15 +161,20 @@ extends: _layouts/default.twig_
 
 This twig allows a registered user to log in.
 
+##### user/controls.twig
+extends: _layouts/default.twig_
+
+This twig allows a registered user to change various details, including their password.
+
 ##### user/lost\_password.twig
 extends: _layouts/default.twig_
 
 This twig allows a registered user to reset their password.
 
-##### user/controls.twig
+##### user/reset\_password.twig
 extends: _layouts/default.twig_
 
-This twig allows a registered user to change various details, including their password.
+This twig displays a password reset form that can only be accessed within 1 hour of request.
 
 ## JavaScripts
 The _javascripts_ and _js_ directories contain JavaScript files that will be loaded by the theme's pages. Files with names containing _.inc.js_ will not be served to the visitor.
