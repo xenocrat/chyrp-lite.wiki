@@ -23,7 +23,7 @@ There are four types of extension: [feathers](#feather), [modules](#module), [th
 An extension that enables Chyrp Lite to support different types of content in blog posts.
 
 ### Flash
-The Flash (as in “newsflash”) system is how Chyrp Lite delivers notifications. Not to be confused with the browser plug-in of the same name.
+The Flash (as in “newsflash”) system is how Chyrp Lite delivers notifications. Not to be confused with the defunct browser plug-in of the same name.
 
 ### Group
 Registered users of your blog can be categorised into groups with differing permissions.
@@ -93,6 +93,10 @@ A trigger is a function invoked by Chyrp Lite at a certain point in time. Trigge
 
 ### Twig
 Twig is Chyrp Lite's template engine. Your site's pages are constructed by processing one or more template files known as twigs.
+
+### Webmention
+
+[Webmention](https://www.w3.org/TR/2017/REC-webmention-20170112/) is a simple way to notify any URL when you mention it on your blog, and to receive notifications when your blog is mentioned by other sites.
 
 ### Web Server
 A computer connected to the internet that serves web pages to visitors on request. The term "web server" can refer to the computer hardware or to the software that is responsible for serving the web pages – for example, [Apache](#apache), [Caddy](#caddy), [Nginx](#nginx).
