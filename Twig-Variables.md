@@ -28,10 +28,9 @@ Variable | Description
 `post.id` | Unique identifier for a blog post.
 `post.created_at` | Timestamp for the creation of a blog post.
 `post.updated_at` | Timestamp for the most recent update of a blog post.
-`post.url` | The unique URL (slug) for a blog post.
+`post.url` | The unique URL identifier (slug) for a blog post.
 `post.slug` | Synonym for `post.url`.
 `post.url()` | Generates a fully qualified URL permalink for a blog post.
-`post.title` | Title of a blog post.
 `post.title()` | Generates a title for a blog post from the title (if any) or contents.
 `post.previous.url()` | Generates a URL for the previous blog post in chronological order.
 `post.next.url()` | Generates a URL for the next blog post in chronological order.
