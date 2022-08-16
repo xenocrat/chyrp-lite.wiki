@@ -79,7 +79,7 @@ Attribute|Requires| Description
 `name` |Categorize| The category name.
 `clean` |Categorize| The URL-friendly name.
 `show_on_home` |Categorize| `true` if the category can be listed on the homepage.
-`url` |Categorize| The full URL<sup>\[[note](About-URLs)\]</sup> for this category listing.
+`url` |Categorize| The absolute URL<sup>\[[note](About-URLs)\]</sup> for this category listing.
 `post_count` |Categorize| The number of posts belonging to this category.
 
 ## View
