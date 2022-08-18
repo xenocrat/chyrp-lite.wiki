@@ -136,4 +136,4 @@ Attribute|Requires| Description
 `post_id` |Comments| The ID of the post that was mentioned.
 `user_id` |Comments| The ID of the user who commented - zero if not logged in.
 `created_at` |Comments| Timestamp for the creation of this comment.
-`created_at` |Comments| Timestamp for the most recent update of this comment.
+`updated_at` |Comments| Timestamp for the most recent update of this comment.
