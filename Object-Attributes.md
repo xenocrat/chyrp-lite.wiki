@@ -53,8 +53,9 @@ Attribute|Requires| Description
 `pages` || An array of pages created by this user.
 `likes` |Likes| An array of likes added by this user.
 `like_count` |Likes| A count of the likes added by this user.
+`views` |Post Views| An array of post viewings by this user.
+`view_count` |Post Views| A count of post viewings by this user.
 `comments` |Comments| An array of comments made by this user.
-`views` |Comments| An array of post viewings by this user.
 `comment_count` |Comments| A count of the comments made by this user.
 
 ## Visitor
@@ -63,6 +64,10 @@ Attribute|Requires| Description
 -------- |--------|------------
 `id` || The numeric ID of this user - zero if not logged in.
 `logged in` || `true` if the visitor is logged in.
+`likes` |Likes| An array of likes added by this visitor.
+`like_count` |Likes| A count of the likes added by this visitor.
+`comments` |Comments| An array of comments made by this visitor.
+`comment_count` |Comments| A count of the comments made by this visitor.
 
 ## Group
 
