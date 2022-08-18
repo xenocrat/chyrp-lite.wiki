@@ -54,6 +54,7 @@ Attribute|Requires| Description
 `likes` |Likes| An array of likes added by this user.
 `like_count` |Likes| A count of the likes added by this user.
 `comments` |Comments| An array of comments made by this user.
+`views` |Comments| An array of post viewings by this user.
 `comment_count` |Comments| A count of the comments made by this user.
 
 ## Visitor
