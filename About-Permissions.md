@@ -45,4 +45,5 @@ Here is the default set of permissions.
 - Add Groups
 - Edit Groups
 - Delete Groups
+- Import Content
 - Export Content
