@@ -49,9 +49,6 @@ You can configure Chyrp Lite to display text in your preferred language if you h
 ### Markdown
 A markup language designed to be easily readable as plain text.
 
-### MetaWeblog
-See [XML-RPC](#xml-rpc).
-
 ### Module
 A package that extends the functionality of your Chyrp Lite install.
 
@@ -100,6 +97,3 @@ Twig is Chyrp Lite's template engine. Your site's pages are constructed by proce
 
 ### Web Server
 A computer connected to the internet that serves web pages to visitors on request. The term "web server" can refer to the computer hardware or to the software that is responsible for serving the web pages – for example, [Apache](#apache), [Caddy](#caddy), [Nginx](#nginx).
-
-### XML-RPC
-[XML-RPC](http://xmlrpc.scripting.com/default.html) allows you to do many blogging tasks remotely without having to visit your blog's website. Chyrp Lite implements a complete WordPress-compatible [MetaWeblog API](https://codex.wordpress.org/XML-RPC_MetaWeblog_API).
