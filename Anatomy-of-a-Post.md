@@ -16,6 +16,10 @@ Posts are the building blocks of a typical blog page and the most complex object
          'no_results' => true,
          'has_many' => 
         array (
+          0 => 'comments',
+          1 => 'likes',
+          2 => 'pingbacks',
+          3 => 'views',
         ),
          'has_one' => 
         array (
