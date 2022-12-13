@@ -5,68 +5,94 @@ Posts are the building blocks of a typical blog page and the most complex object
       array (
         0 => 'user',
       ),
-       'has_many' => 
+       'prev' => 
+      Post::__set_state(array(
+         'belongs_to' => 'user',
+         'prev' => NULL,
+         'next' => NULL,
+         'data' => 
+        array (
+        ),
+         'no_results' => true,
+         'has_many' => 
+        array (
+        ),
+         'has_one' => 
+        array (
+        ),
+         '__placeholders' => false,
+      )),
+       'next' => 
+      Post::__set_state(array(
+         'belongs_to' => 'user',
+         'prev' => NULL,
+         'next' => NULL,
+         'data' => 
+        array (
+        ),
+         'no_results' => true,
+         'has_many' => 
+        array (
+        ),
+         'has_one' => 
+        array (
+        ),
+         '__placeholders' => false,
+      )),
+       'data' => 
       array (
-        0 => 'comments',
-        1 => 'likes',
-        2 => 'pingbacks',
-        3 => 'views',
-      ),
-       'has_one' => 
-      array (
-      ),
-       'no_results' => false,
-       'id' => '1',
-       'feather' => 'text',
-       'clean' => 'my-first-post',
-       'url' => 'my-first-post',
-       'pinned' => '0',
-       'status' => 'public',
-       'user_id' => '1',
-       'created_at' => '2018-08-20 19:41:54',
-       'updated_at' => '0000-00-00 00:00:00',
-       'attribute_names' => 
-      array (
-        0 => 'body',
-        1 => 'tags',
-        2 => 'title',
-      ),
-       'attribute_values' => 
-      array (
-        0 => 'This is the body text of my first post.',
-        1 => '{"foo":"foo","bar":"bar"}',
-        2 => 'My first post',
-      ),
-       'queryString' => '
-    SELECT "posts".*,
+        'id' => '1',
+        'feather' => 'text',
+        'clean' => 'my-first-post',
+        'url' => 'my-first-post',
+        'pinned' => '0',
+        'status' => 'public',
+        'user_id' => '1',
+        'created_at' => '2022-12-13 18:21:45',
+        'updated_at' => '0001-01-01 00:00:00',
+        'attribute_names' => 
+        array (
+          0 => 'body',
+          1 => 'title',
+        ),
+        'attribute_values' => 
+        array (
+          0 => 'This is the body of my first post.',
+          1 => 'My first post',
+        ),
+        'queryString' => 'SELECT "posts".*,
            "post_attributes".name AS attribute_names,
            "post_attributes".value AS attribute_values
     FROM "posts"
     LEFT JOIN "post_attributes" ON ("post_attributes".post_id = "posts".id)
-    WHERE ("posts".feather IN (\'text\', \'photo\', \'audio\', \'uploader\', \'video\', \'link\', \'quote\'))
-      AND (("posts".status IN (\'public\', \'draft\', \'registered\_only\', \'private\', \'scheduled\') OR "posts".status LIKE \'%{1}%\') OR ("posts".status LIKE \'%{%\' AND "posts".user_id = 1) OR ("posts".status = \'draft\' AND "posts".user_id = 1))
+    WHERE ("posts".created_at LIKE \'2022-12-13 __:__:__%\')
       AND ("posts".url = \'my-first-post\')
+      AND ("posts".feather IN (\'text\'))
+      AND (("posts".status IN (\'public\', \'registered_only\', \'private\', \'scheduled\') OR "posts".status LIKE \'%{1}%\') OR ("posts".status LIKE \'%{%\' AND "posts".user_id = 1))
     ORDER BY "posts".id DESC
     ',
-       'updated' => false,
-       'slug' => 'my-first-post',
-       'filtered' => true,
-       'attributes' => 
-      array (
-        'body' => 'This is the body text of my first post.',
-        'tags' => '{"foo":"foo","bar":"bar"}',
-        'title' => 'My first post',
-      ),
-       'body' => '<p>This is the body text of my first post.</p>
+        'updated' => false,
+        'slug' => 'my-first-post',
+        'filtered' => true,
+        'attributes' => 
+        array (
+          'body' => 'This is the body of my first post.',
+          'title' => 'My first post',
+        ),
+        'body' => '<p>This is the body of my first post.</p>
     ',
-       'tags' => 
-      array (
-        'bar' => 'bar',
-        'foo' => 'foo',
+        'title' => 'My first post',
+        'title_unfiltered' => 'My first post',
+        'body_unfiltered' => 'This is the body of my first post.',
       ),
-       'title' => 'My first post',
-       'title_unfiltered' => 'My first post',
-       'body_unfiltered' => 'This is the body text of my first post.',
+       'no_results' => false,
+       'has_many' => 
+      array (
+      ),
+       'has_one' => 
+      array (
+      ),
+       '__placeholders' => false,
     ))
 
 A post is constructed by amalgamating data from two database tables: `posts` and `post_attributes`. The `posts` table provides the core attributes that every post has, for example `id`, `user_id`, `created_at`, the unique `url` and synonymous `slug` values. The `post_attributes` table provides the attributes that are specific to a particular [feather](Glossary-of-Terms#feather) or added to the post by an enabled [module](Glossary-of-Terms#module). The SQL statement that was used to construct this post instance is stored in `$post->queryString`.
