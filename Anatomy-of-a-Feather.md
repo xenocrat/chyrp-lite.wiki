@@ -82,9 +82,13 @@ This sets a field for your feather, for use on Write/Edit pages.
                 "accept" => ".jpg,.gif,.png",
     
                 # For select fields: an array of options.
-                "options" => array(array("name" => $name,
-                                         "value" => $value,
-                                         "selected" => true))
+                "options" => array(
+                     array(
+                         "name" => $name,
+                         "value" => $value,
+                         "selected" => true
+                     )
+                )
             ));
     }
 
