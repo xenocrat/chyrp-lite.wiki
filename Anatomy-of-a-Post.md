@@ -24,7 +24,6 @@ Posts are the building blocks of a typical blog page and the most complex object
          'has_one' => 
         array (
         ),
-         '__placeholders' => false,
       )),
        'next' => 
       Post::__set_state(array(
