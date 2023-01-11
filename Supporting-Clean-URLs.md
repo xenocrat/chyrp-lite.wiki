@@ -18,7 +18,11 @@ A configuration snippet named _include.conf_ will be created in your installatio
 ### Caddy 2 Web Server
 A configuration snippet named _caddyfile_ will be created in your installation directory. This file contains the directives necessary to support clean URLs when Chyrp Lite is running on the Caddy 2 web server. You must edit your Caddy configuration to import this file using the [`import`](https://caddyserver.com/docs/caddyfile#import) directive:
 
-    import filesystem/path/to/chyrp/caddyfile
+    example.com {
+        #...
+        import filesystem/path/to/chyrp/caddyfile
+        #...
+    }
 
 ## Disabling Clean URLs
 It is not necessary to delete the configuration snippets if you decide to disable clean URLs.
