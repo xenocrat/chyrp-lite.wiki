@@ -7,7 +7,7 @@ Depending on your choice of web server software, you may need to take further ac
 If you are using Apache with [mod_rewrite](http://httpd.apache.org/docs/current/mod/mod_rewrite.html) and [.htaccess](https://httpd.apache.org/docs/current/howto/htaccess.html) support enabled, no further action is required. A configuration file named _.htaccess_ will be created in your installation directory. This file contains the directives necessary to support clean URLs when Chyrp Lite is running on the Apache web server.
 
 ### Nginx Web Server
-A configuration snippet named _include.conf_ will be created in your installation directory. This file contains the directives necessary to support clean URLs when Chyrp Lite is running on the Nginx web server. You must edit your Nginx configuration to include this file inside your `server` directive using the [`include`](https://nginx.org/en/docs/ngx_core_module.html#include) directive:
+A configuration snippet named _include.conf_ will be created in your installation directory. This file contains the directives necessary to support clean URLs when Chyrp Lite is running on the Nginx web server. You must edit your Nginx configuration to include this file inside your [`server`](https://nginx.org/en/docs/http/ngx_http_core_module.html#server) directive using the [`include`](https://nginx.org/en/docs/ngx_core_module.html#include) directive:
 
     server {
         #...
