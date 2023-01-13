@@ -13,15 +13,19 @@ Here is an example _info.php_ file for modules:
         "description"   => __("Lorem ipsum dolor sit amet, consectetuer adipiscing elit.", "my_module"),
         "author"        => array(
             "name"      => "Anonymous Coward",
-            "url"       => "http://example.org/"),
+            "url"       => "http://example.org/"
+        ),
         "conflicts"     => array(
-                           "his_module"),
+                           "his_module"
+        ),
         "dependencies"  => array(
-                           "my_other_module"),
+                           "my_other_module"
+        ),
         "notifications" => array(
                            __("This message is shown when they enable my module.", "my_module"),
-                           __("So is this.", "my_module")),
-        "confirm"		=> __("Do you want to delete all the whatnot that My Module created?", "my_module"),
+                           __("So is this.", "my_module")
+        ),
+        "confirm"       => __("Do you want to delete all the whatnot that My Module created?", "my_module"),
         "uploader"      => true
     );
 
@@ -38,11 +42,13 @@ Here is an example _info.php_ file for feathers:
         "description"   => __("Lorem ipsum dolor sit amet, consectetuer adipiscing elit.", "my_feather"),
         "author"        => array(
             "name"      => "Anonymous Coward",
-            "url"       => "http://example.org/"),
+            "url"       => "http://example.org/"
+        ),
         "notifications" => array(
                            __("This message is shown when they enable my feather.", "my_feather"),
-                           __("So is this.", "my_feather")),
-        "confirm"		=> __("Do you want to delete all the whatnot the Snufflupugus feather created?", "my_feather"),
+                           __("So is this.", "my_feather")
+        ),
+        "confirm"       => __("Do you want to delete all the whatnot the Snufflupugus feather created?", "my_feather"),
         "uploader"      => true
     );
 
@@ -59,5 +65,6 @@ Here is an example _info.php_ file for themes:
         "description" 	=> __("My awesome theme for Chyrp Lite.", "my_awesome_theme"),
         "author"      	=> array(
             "name"    	=> "Anonymous Coward",
-            "url"     	=> "http://example.org/")
+            "url"     	=> "http://example.org/"
+        )
     );
