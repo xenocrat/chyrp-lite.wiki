@@ -9,7 +9,7 @@ Here is an example _info.php_ file for modules:
     return array(
         "name"          => __("My Module", "my_module"),
         "url"           => "http://example.com/",
-        "version"       => 1.0,
+        "version"       => "2023.01",
         "description"   => __("Lorem ipsum dolor sit amet, consectetuer adipiscing elit.", "my_module"),
         "author"        => array(
             "name"      => "Anonymous Coward",
@@ -34,7 +34,7 @@ Here is an example _info.php_ file for feathers:
     return array(
         "name"          => __("Snufflupugus", "my_feather"),
         "url"           => "http://example.com/",
-        "version"       => 1.0,
+        "version"       => "2023.01",
         "description"   => __("Lorem ipsum dolor sit amet, consectetuer adipiscing elit.", "my_feather"),
         "author"        => array(
             "name"      => "Anonymous Coward",
@@ -55,7 +55,7 @@ Here is an example _info.php_ file for themes:
     return array(
         "name"        	=> __("Awesome!", "my_awesome_theme"),
         "url"         	=> "http://example.com/",
-        "version"     	=> 1.0,
+        "version"     	=> "2023.01",
         "description" 	=> __("My awesome theme for Chyrp Lite.", "my_awesome_theme"),
         "author"      	=> array(
             "name"    	=> "Anonymous Coward",
