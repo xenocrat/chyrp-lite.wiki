@@ -74,7 +74,7 @@ Well done, you've extended Chyrp Lite! That was easy, wasn't it? The Tagginator 
 
 If you switch to the __Feathers__ tab you'll see a similar interface to the one we just used. Feathers enable Chyrp Lite to support different types of content in blog posts. If you enable some of these feathers and return to the __Write__ page, you'll notice a tab has been added for each type of blog post made possible by your newly activated feathers.
 
-Some modules when enabled will add new pages to the admin console or add new permissions that you can configure for each of your user groups.
+Some enabled modules will add new pages to the admin console or add new permissions that you can configure for each of your user groups.
 
 ### Explore
 Start blogging and have fun! There are several more sections of the admin console we haven't explored. You should investigate them now to become familiar and confident working with Chyrp Lite and creating content for your blog.
