@@ -28,11 +28,12 @@ We can add a file named [_info.php_](Anatomy-of-info.php-Files#modules) to our m
     return array(
         "name"          => __("My Awesome Module", "my_awesome_module"),
         "url"           => "http://example.com/",
-        "version"       => 1.0,
+        "version"       => "1.0",
         "description"   => __("Greetings, user!", "my_awesome_module"),
         "author"        => array(
             "name"      => "Anonymous Coward",
-            "url"       => "http://myhomepage.com/")
+            "url"       => "http://myhomepage.com/"
+        )
     );
 
 This file is particularly useful if you plan to distribute your module for other people to use. The other nicety that can be useful for distribution is a [.pot](Introduction-to-Translations#translation-domains) file. The .pot file is a template that can be used to create translation files for your module. To generate one of these, first you need to create the directory structure to contain it:
