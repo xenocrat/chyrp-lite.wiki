@@ -63,6 +63,7 @@ Name | Description
 `inspect` | Does `var_export()` on the variable and displays the result for inspection.
 `selected` | Outputs a HTML `selected` attribute if the subject matches any of the supplied arguments.
 `checked` | Outputs a HTML `checked` attribute if the subject evaluates to `true`.
+`disabled` | Outputs a HTML `disabled` attribute if the subject matches any of the supplied arguments.
 `download` | Returns a download link<sup>\[[note](About-URLs)\]</sup> for a file in the uploads directory.
 `thumbnail` | Returns a thumbnail `<img>` tag for an uploaded image, optionally with enclosing `<a>` tag.
 
