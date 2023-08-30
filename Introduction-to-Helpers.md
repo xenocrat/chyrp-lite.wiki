@@ -23,6 +23,7 @@ Name | Description
 -------- | -----------
 `lang_code()` | Converts a language code to a localised display name.
 `lang_base()` | Extracts the primary language subtag for the supplied code.
+`text_direction()` | Returns the correct text direction for the supplied language code.
 [`__()`](Localizing-Extensions#__text-domain) | Translates a string using PHP-gettext.
 [`_f()`](Localizing-Extensions#_fstring-args-domain) | Translates a string with `sprintf()` formatting.
 [`_p()`](Localizing-Extensions#_psingle-plural-number-domain) | Translates a plural (or not) form of a string.
