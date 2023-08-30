@@ -79,6 +79,7 @@ Umbra | A dark tumbleblog theme.
 Language | Translates all bundled components?
 -------- | -----------
 Arabic | No
+Dutch | Yes
 German | No
 Italian | Yes
 Korean | No
