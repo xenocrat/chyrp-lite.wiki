@@ -51,6 +51,7 @@ Name | Description
 `gravatar` | Retrieves an avatar image for the user, optionally within an `<img>` tag.
 `add_scheme` | Prefixes a URL with a scheme if none was detected.
 `lang_base` | Extracts the primary language subtag for the supplied code.
+`text_direction` | Returns the correct text direction for the supplied language code.
 `translate` | Translates the string using the default l10n domain, or optionally the supplied domain.
 `translate_plural` | Translates the singular or supplied plural string, judged by the supplied number.
 `time` | Returns a <time> HTML element containing an internationalized time representation.
