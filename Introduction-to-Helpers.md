@@ -117,6 +117,7 @@ Name | Description
 
 Name | Description
 -------- | -----------
+`esce()` | Escapes a string with backslashes and echoes it to output.
 `json_set()` | JSON encodes a value and checks for errors.
 `json_get()` | JSON decodes a value and checks for errors.
 `json_response()` | Send a structured JSON response.
