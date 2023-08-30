@@ -23,7 +23,7 @@ If you prefer to use SQLite instead of MySQL, you don't need to prepare anything
 ### Install Chyrp Lite
 Open your favourite desktop or mobile web browser. In your browser's address bar, go to the URL _\[your domain\]/chyrp/install.php_ to get started. You'll be greeted with Chyrp Lite's super simple installer:
 
-[![A screenshot of Chyrp Lite's super simple installer](images/install_lo-res.png)](images/install_hi-res.png)
+[![A screenshot of Chyrp Lite's super simple installer](images/install_lo-res.png)](images/install.png)
 
 If Chyrp Lite discovers problems that will prevent installation, they will be reported at the top of this page. For each problem, Chyrp Lite might suggest a remedy; perform the actions and then reload this web page in your browser until Chyrp Lite has no more complaints. For example, if you are asked to [`CHMOD`](http://en.wikipedia.org/wiki/Chmod) a directory, this means you must adjust the permissions for that directory.
 
@@ -52,7 +52,7 @@ The admin account is the first registered user of your blog, and has full access
 Let's go to the admin console and take a look around. On the index page, you should see a hyperlink that appears only to admin users: __Admin__; click on this link to be taken to the admin console. The admin console is where you configure every aspect of your blog, and on arrival you'll be taken to the __Write__ page where you can write a new blog post.
 
 ### Write
-[![A screenshot of the Write page](images/write_desktop_lo-res.jpg)](images/write_desktop_hi-res.jpg)
+[![A screenshot of the Write page](images/write_desktop_lo-res.jpg)](images/write_desktop.png)
 
 Since we're on the __Write__ page, let's write a blog post.
 
@@ -62,7 +62,7 @@ Since we're on the __Write__ page, let's write a blog post.
 ### Extend
 Let's return to the admin console and add some features to your blog. Visit the __Extend__ page of the admin console. Chyrp Lite can be easily enhanced with [four kinds](Extensions) of powerful extension: themes, modules, feathers, and translations. A bunch of modules and feathers are included with Chyrp Lite by default, and we'll enable two of these modules now.
 
-[![A screenshot of the Modules page](images/modules_desktop_lo-res.jpg)](images/modules_desktop_hi-res.jpg)
+[![A screenshot of the Modules page](images/modules_desktop_lo-res.jpg)](images/modules_desktop.png)
 
 On the __Extend__ page, ensure you are viewing the __Modules__ tab. The page is divided into two areas: on the top is a list of the active modules and below it is a list of modules that are installed but not active. We will activate the Tagginator and the Cacher modules.
 
