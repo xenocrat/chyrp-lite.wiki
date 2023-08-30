@@ -73,6 +73,7 @@ Blossom | The default theme provided with Chyrp Lite.
 Sparrow | An unobtrusive tumbleblog theme.
 Topaz | A minimalist responsive theme.
 Umbra | A dark tumbleblog theme.
+Virgula | A high-contrast theme for Chyrp Lite.
 
 ### Bundled Translations
 
