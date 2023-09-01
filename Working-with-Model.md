@@ -13,7 +13,7 @@ There are two requirements for `grab()` to work:
 If the query returns no results, the attribute `FooBar->no_results` will be set to `true`.
 
 ### Searching for Objects
-FooBar can provide a `FooBar::find()` method so that callers can request an array of results that match certain criteria without the need for custom SQL queries. All `find()` needs to do is accept an associative array of query options and to call `parent::search()` with the arguments `get_class()` and `$options`. The query option `'placeholders' => true` can be specified by callers to determine whether the results of the search will be returned as an array of simple arrays, or as an array of instantiated objects.
+FooBar can provide a `FooBar::find()` method so that callers can request an array of results that match certain criteria without the need for custom SQL queries. All `find()` needs to do is accept an associative array of query options and to call `parent::search()` with the arguments `self::class` and `$options`. The query option `'placeholders' => true` can be specified by callers to determine whether the results of the search will be returned as an array of simple arrays, or as an array of instantiated objects.
 
 If the search returns no results, an empty array will be returned.
 
