@@ -7,23 +7,23 @@ Chyrp Lite has its own flavour of [Markdown](https://commonmark.org/help/), the 
 Markdown formatting:
 
 ````
-# Heading
-## Heading
-### Heading
-#### Heading
-##### Heading
-###### Heading
+# This is a heading
+## This is a heading
+### This is a heading
+#### This is a heading
+##### This is a heading
+###### This is a heading
 ````
 
 HTML output:
 
 ````
-<h1>Heading</h1>
-<h2>Heading</h2>
-<h3>Heading</h3>
-<h4>Heading</h4>
-<h5>Heading</h5>
-<h6>Heading</h6>
+<h1>This is a heading</h1>
+<h2>This is a heading</h2>
+<h3>This is a heading</h3>
+<h4>This is a heading</h4>
+<h5>This is a heading</h5>
+<h6>This is a heading</h6>
 ````
 
 #### Strong
@@ -31,15 +31,15 @@ HTML output:
 Markdown formatting:
 
 ````
-**Strong**
-__Strong__
+This is **strong text**
+This is __strong text__
 ````
 
 HTML output:
 
 ````
-<strong>Strong</strong>
-<strong>Strong</strong>
+This is <strong>strong text</strong>
+This is <strong>strong text</strong>
 ````
 
 #### Emphasis
@@ -47,15 +47,15 @@ HTML output:
 Markdown formatting:
 
 ````
-*Emphasis*
-_Emphasis_
+This text has *emphasis*
+This text has _emphasis_
 ````
 
 HTML output:
 
 ````
-<em>Emphasis</em>
-<em>Emphasis</em>
+This text has <em>emphasis</em>
+This text has <em>emphasis</em>
 ````
 
 #### Citations
@@ -63,13 +63,13 @@ HTML output:
 Markdown formatting:
 
 ````
-*_Citation_*
+This is a *_citation_*
 ````
 
 HTML output:
 
 ````
-<cite>Citation</cite>
+This is a <cite>citation</cite>
 ````
 
 #### Strikethrough
@@ -77,13 +77,13 @@ HTML output:
 Markdown formatting:
 
 ````
-~~Strikethrough~~
+This text has a ~strikethrough~~
 ````
 
 HTML output:
 
 ````
-<del>Strikethrough</del>
+This text has a <del>strikethrough</del>
 ````
 
 #### Inline Code
@@ -91,13 +91,13 @@ HTML output:
 Markdown formatting:
 
 ````
-`Inline Code`
+This is `inline code`
 ````
 
 HTML output:
 
 ````
-<code>Inline Code</code>
+This is <code>inline code</code>
 ````
 
 #### Pre-formatted Code Blocks
@@ -106,20 +106,20 @@ Markdown formatting:
 
 `````
 ````
-Code block
+This is a code block
 ````
 
 ~~~~
-Code block
+This is a code block
 ~~~~
 `````
 
 HTML output:
 
 ````
-<pre><code>Code block</code></pre>
+<pre><code>This is a code block</code></pre>
 
-<pre><code>Code block</code></pre>
+<pre><code>This is a code block</code></pre>
 ````
 
 #### Highlighting
@@ -127,13 +127,13 @@ HTML output:
 Markdown formatting:
 
 ````
-==Highlight==
+This text has a ==highlight==
 ````
 
 HTML output:
 
 ````
-<mark>Highlight</mark>
+This text has a <mark>highlight</mark>
 ````
 
 #### Superscript and Subscript
@@ -141,15 +141,13 @@ HTML output:
 Markdown formatting:
 
 ````
-++Superscript++
---Subscript--
+This text ++Superscript++ and this text is --Subscript--
 ````
 
 HTML output:
 
 ````
-<sup>Superscript</sup>
-<sub>Subscript</sub>
+This text is <sup>Superscript</sup> and this text is <sub>Subscript</sub>
 ````
 
 #### Hyperlinks
@@ -157,13 +155,13 @@ HTML output:
 Markdown formatting:
 
 ````
-[title](URL)
+This is a hyperlink [title](URL) in the text
 ````
 
 HTML output:
 
 ````
-<a href="URL">title</a>
+This is a hyperlink <a href="URL">title</a> in the text
 ````
 
 #### Images
@@ -215,13 +213,15 @@ HTML output:
 Markdown formatting:
 
 ````
-> Blockquote
+> This is a blockquote
 ````
 
 HTML output:
 
 ````
-<blockquote>Blockquote</blockquote>
+<blockquote>
+<p>This is a blockquote</p>
+</blockquote>
 ````
 
 #### Asides
@@ -229,13 +229,15 @@ HTML output:
 Markdown formatting:
 
 ````
-< Aside
+< This is an aside, otherwise known as a call-out
 ````
 
 HTML output:
 
 ````
-<aside>Aside</aside>
+<aside>
+<p>This is an aside, otherwise known as a call-out</p>
+</aside>
 ````
 
 #### Figures and Captions
@@ -243,19 +245,46 @@ HTML output:
 Markdown formatting:
 
 ````
-: Figure
-:: Caption
+: This is a figure
+:: This is a caption
 
-:: Caption
-: Figure
+:: This is a caption
+: This is a figure
+
+: > Therefore, send not to know\
+: > For whom the bell tolls,\
+: > It tolls for thee.\
+:: Figures and captions can contain block and __inline__ formatting
 ````
 
 HTML output:
 
 ````
-<figure>Figure<figcaption>Caption</figcaption></figure>
+<figure>
+<p>This is a figure</p>
+<figcaption>
+<p>This is a caption</p>
+</figcaption>
+</figure>
 
-<figure><figcaption>Caption</figcaption>Figure</figure>
+<figure>
+<figcaption>
+<p>This is a caption</p>
+</figcaption>
+<p>This is a figure</p>
+</figure>
+
+<figure>
+<blockquote>
+<p>Therefore, send not to know<br>
+For whom the bell tolls,<br>
+It tolls for thee.<br>
+</p>
+</blockquote>
+<figcaption>
+<p>Figures and captions can contain block and <strong>inline</strong> formatting</p>
+</figcaption>
+</figure>
 ````
 
 #### Footnotes
