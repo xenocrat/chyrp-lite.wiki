@@ -7,6 +7,7 @@
 * [Quick Start Guide](https://github.com/xenocrat/chyrp-lite/wiki/Quick-Start-Guide)
 * [Extensions](https://github.com/xenocrat/chyrp-lite/wiki/Extensions)
 * [Supporting Clean URLs](https://github.com/xenocrat/chyrp-lite/wiki/Supporting-Clean-URLs)
+* [Chyrp-Flavoured Markdown](https://github.com/xenocrat/chyrp-lite/wiki/Chyrp-Flavoured-Markdown)
 
 ## Learn More
 * [About Permissions](https://github.com/xenocrat/chyrp-lite/wiki/About-Permissions)
