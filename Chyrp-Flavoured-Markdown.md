@@ -286,8 +286,9 @@ Every line must be indented</code></pre>
 
 #### Unordered and Ordered Lists
 
-Unordered lists are defined by a series of lines beginning with the characters `-`, `+`, or `*` and at least one space (` `). 
-Ordered lists are defined by a series of lines beginning with a number followed by `)` or `.` and at least one space (` `).
+Unordered lists are defined by a series of lines beginning with the characters `-`, `+`, or `*`, followed by at least one space. 
+
+Ordered lists are defined by a series of lines beginning with a number followed by `)` or `.`, followed by at least one space.
 
 Markdown formatting:
 
@@ -319,7 +320,7 @@ HTML output:
 
 #### Blockquotes
 
-Blockquotes are defined by a series of lines beginning with the character `>` and at least one space (` `).
+Blockquotes are defined by a series of lines beginning with the character `>`, followed by at least one space.
 
 Markdown formatting:
 
@@ -337,7 +338,7 @@ HTML output:
 
 #### Asides
 
-Blockquotes are defined by a series of lines beginning with the character `<` and at least one space (` `).
+Blockquotes are defined by a series of lines beginning with the character `<`, followed by at least one space.
 
 Markdown formatting:
 
@@ -355,7 +356,7 @@ HTML output:
 
 #### Figures and Captions
 
-Figures are defined by a series of lines beginning with the character `:` and at least one space (` `). Figures can optionally include a caption, which is defined by a series of lines beginning with the characters `::` and at least one space (` `). Captions must be defined at the beginning or end of a figure, otherwise they will be ignored.
+Figures are defined by a series of lines beginning with the character `:`, followed by at least one space. Figures can optionally include a caption, which is defined by a series of lines beginning with the characters `::`, followed by at least one space. Captions must be defined at the beginning or end of a figure, otherwise they will be ignored.
 
 Markdown formatting:
 
