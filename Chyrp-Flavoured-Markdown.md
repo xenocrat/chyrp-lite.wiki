@@ -2,79 +2,9 @@ Chyrp Lite has its own flavour of [Markdown](https://commonmark.org/help/), the 
 
 ## Syntax
 
-#### Paragraphs
+### Inline formatting
 
-A sequence of non-blank lines forms a paragraph.
-
-Markdown formatting:
-
-````
-This is a paragraph.
-It continues until a blank line is encountered,
-or the parser reaches the end of the document.
-````
-
-HTML output:
-
-````
-<p>This is a paragraph.
-It continues until a blank line is encountered,
-or the parser reaches the end of the document.</p>
-````
-
-#### Hard Line Breaks
-
-A line break can be forced by ending a line of text with two or more spaces (` `), or a `\`.
-
-Markdown formatting:
-
-````
-This is a sentence  
-with a line break,\
-created in two ways.
-````
-
-HTML output:
-
-````
-<p>This is a sentence<br>
-with a line break,<br>
-created in two ways.</p>
-````
-
-#### Headings
-
-A heading is identified by a line of text starting with 1-6 `#` characters, or a line of text immediately followed by a line of `=` or `-` characters.
-
-Markdown formatting:
-
-````
-# This is a heading
-## This is a heading
-### This is a heading
-#### This is a heading
-##### This is a heading
-###### This is a heading
-
-This is a heading
-=================
-
-This is a heading
------------------
-````
-
-HTML output:
-
-````
-<h1>This is a heading</h1>
-<h2>This is a heading</h2>
-<h3>This is a heading</h3>
-<h4>This is a heading</h4>
-<h5>This is a heading</h5>
-<h6>This is a heading</h6>
-<h1>This is a heading</h1>
-<h2>This is a heading</h2>
-````
+Inline elements do not disrupt the flow of the text and can be used in almost any location with a Markdown document. Most inline elements can contain other inline elements.
 
 #### Strong
 
@@ -160,37 +90,6 @@ HTML output:
 This is <code>inline code</code> and so is <code>this</code>
 ````
 
-#### Pre-formatted Code Blocks
-
-A pre-formatted code block is defined by a series of lines beginning with 4 or more spaces and surrounded by blank lines, or a series of lines delimited by 4 or more `` ` `` or `~` characters.
-
-Markdown formatting:
-
-`````
-
-    This is a code block
-    Every line must be indented
-
-````
-This is a code block
-````
-
-~~~~
-This is a code block
-~~~~
-`````
-
-HTML output:
-
-````
-<pre><code>This is a code block
-Every line must be indented</code></pre>
-
-<pre><code>This is a code block</code></pre>
-
-<pre><code>This is a code block</code></pre>
-````
-
 #### Highlighting
 
 Highlighted text is delimited by the characters `==`.
@@ -253,6 +152,136 @@ HTML output:
 
 ````
 <img src="URL" alt="description">
+````
+
+### Block formatting
+
+Block elements are the containers for the flow of the text in a Markdown document. Only some block elements can contain other block elements, but almost all block elements can contain inline elements.
+
+#### Paragraphs
+
+A sequence of non-blank lines forms a paragraph. The paragraph element is the default container for the flow of text in a Markdown document.
+
+Markdown formatting:
+
+````
+This is a paragraph.
+It continues until a blank line is encountered,
+
+or the parser reaches the end of the document.
+````
+
+HTML output:
+
+````
+<p>This is a paragraph.
+It continues until a blank line is encountered,</p>
+<p>or the parser reaches the end of the document.</p>
+````
+
+#### Hard Line Breaks
+
+A line break can be forced by ending a line of text with two or more spaces (` `), or a `\`.
+
+Markdown formatting:
+
+````
+This is a sentence  
+with a line break,\
+created in two ways.
+````
+
+HTML output:
+
+````
+<p>This is a sentence<br>
+with a line break,<br>
+created in two ways.</p>
+````
+
+#### Headings
+
+A heading is identified by a line of text starting with 1-6 `#` characters, or a line of text immediately followed by a line of `=` or `-` characters.
+
+Markdown formatting:
+
+````
+# This is a heading
+## This is a heading
+### This is a heading
+#### This is a heading
+##### This is a heading
+###### This is a heading
+
+This is a heading
+=================
+
+This is a heading
+-----------------
+````
+
+HTML output:
+
+````
+<h1>This is a heading</h1>
+<h2>This is a heading</h2>
+<h3>This is a heading</h3>
+<h4>This is a heading</h4>
+<h5>This is a heading</h5>
+<h6>This is a heading</h6>
+<h1>This is a heading</h1>
+<h2>This is a heading</h2>
+````
+
+#### Horizontal Rules
+
+A horizontal rule is defined by a line containing 3 or more of the characters `*`, `-`, or `_`.
+
+Markdown formatting:
+
+````
+***
+---
+___
+````
+
+HTML output:
+
+````
+<hr>
+<hr>
+<hr>
+````
+
+#### Pre-formatted Code Blocks
+
+A pre-formatted code block is defined by a series of lines beginning with 4 or more spaces and surrounded by blank lines, or a series of lines delimited by 4 or more `` ` `` or `~` characters.
+
+Markdown formatting:
+
+`````
+
+    This is a code block
+    Every line must be indented
+
+````
+This is a code block
+````
+
+~~~~
+This is a code block
+~~~~
+`````
+
+HTML output:
+
+````
+<pre><code>This is a code block
+Every line must be indented</code></pre>
+
+<pre><code>This is a code block</code></pre>
+
+<pre><code>This is a code block</code></pre>
 ````
 
 #### Unordered and Ordered Lists
