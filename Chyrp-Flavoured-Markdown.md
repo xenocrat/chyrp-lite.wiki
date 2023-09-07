@@ -146,18 +146,18 @@ This text has a <del>strikethrough</del>
 
 #### Inline Code
 
-Inline code is delimited by the character `` ` ``.
+Inline code is delimited by one or more `` ` `` characters.
 
 Markdown formatting:
 
 ````
-This is `inline code`
+This is `inline code` and so is ``this``.
 ````
 
 HTML output:
 
 ````
-This is <code>inline code</code>
+This is <code>inline code</code> and so is <code>this</code>
 ````
 
 #### Pre-formatted Code Blocks
