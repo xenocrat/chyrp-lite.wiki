@@ -4,7 +4,7 @@ Chyrp Lite has its own flavour of [Markdown](https://commonmark.org/help/), the 
 
 ### Inline formatting
 
-Inline elements do not disrupt the flow of the text and can be used in almost any location with a Markdown document. Most inline elements can contain other inline elements.
+Inline elements do not disrupt the flow of the text and can be used in almost any location within a Markdown document. Most inline elements can contain other inline elements.
 
 #### Strong
 
