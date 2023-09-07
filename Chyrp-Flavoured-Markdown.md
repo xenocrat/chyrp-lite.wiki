@@ -258,7 +258,7 @@ HTML output:
 #### Unordered and Ordered Lists
 
 Unordered lists are defined by a series of lines beginning with the characters `-`, `+`, or `*` and at least one space (` `). 
-Unordered lists are defined by a series of lines beginning with a number followed by `)` or `.` and at least one space (` `).
+Ordered lists are defined by a series of lines beginning with a number followed by `)` or `.` and at least one space (` `).
 
 Markdown formatting:
 
