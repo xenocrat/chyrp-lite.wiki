@@ -2,7 +2,49 @@ Chyrp Lite has its own flavour of [Markdown](https://commonmark.org/help/), the 
 
 ## Syntax
 
+#### Paragraphs
+
+A sequence of non-blank lines forms a paragraph.
+
+Markdown formatting:
+
+````
+This is a paragraph.
+It continues until a blank line is encountered,
+or the parser reaches the end of the document.
+````
+
+HTML output:
+
+````
+<p>This is a paragraph.
+It continues until a blank line is encountered,
+or the parser reaches the end of the document.</p>
+````
+
+#### Hard Line Breaks
+
+A line break can be forced by ending a line of text with two or more spaces (` `), or a `\`.
+
+Markdown formatting:
+
+````
+This is a sentence  
+with a line break,\
+created in two ways.
+````
+
+HTML output:
+
+````
+<p>This is a sentence<br>
+with a line break,<br>
+created in two ways.</p>
+````
+
 #### Headings
+
+A heading is identified by a line of text starting with 1-6 `#` characters, or a line of text immediately followed by a line of `=` or `-` characters.
 
 Markdown formatting:
 
@@ -13,6 +55,12 @@ Markdown formatting:
 #### This is a heading
 ##### This is a heading
 ###### This is a heading
+
+This is a heading
+=================
+
+This is a heading
+-----------------
 ````
 
 HTML output:
@@ -24,9 +72,13 @@ HTML output:
 <h4>This is a heading</h4>
 <h5>This is a heading</h5>
 <h6>This is a heading</h6>
+<h1>This is a heading</h1>
+<h2>This is a heading</h2>
 ````
 
 #### Strong
+
+Strong text is delimited by the characters `**` or `__`. The opening and closing delimiters must match.
 
 Markdown formatting:
 
@@ -44,6 +96,8 @@ This is <strong>strong text</strong>
 
 #### Emphasis
 
+Emphasised text is delimited by the character `*` or `_`. The opening and closing delimiters must match.
+
 Markdown formatting:
 
 ````
@@ -60,6 +114,8 @@ This text has <em>emphasis</em>
 
 #### Citations
 
+A citation is delimited by the opening characters `*_` and the closing characters `_*`.
+
 Markdown formatting:
 
 ````
@@ -74,10 +130,12 @@ This is a <cite>citation</cite>
 
 #### Strikethrough
 
+Struck through text is delimited by the characters `~~`.
+
 Markdown formatting:
 
 ````
-This text has a ~strikethrough~~
+This text has a ~~strikethrough~~
 ````
 
 HTML output:
@@ -87,6 +145,8 @@ This text has a <del>strikethrough</del>
 ````
 
 #### Inline Code
+
+Inline code is delimited by the character `` ` ``.
 
 Markdown formatting:
 
@@ -102,9 +162,15 @@ This is <code>inline code</code>
 
 #### Pre-formatted Code Blocks
 
+A pre-formatted code block is defined by a series of lines beginning with 4 or more spaces and surrounded by blank lines, or a series of lines delimited by 4 or more `` ` `` or `~` characters.
+
 Markdown formatting:
 
 `````
+
+    This is a code block
+    Every line must be indented
+
 ````
 This is a code block
 ````
@@ -117,12 +183,17 @@ This is a code block
 HTML output:
 
 ````
+<pre><code>This is a code block
+Every line must be indented</code></pre>
+
 <pre><code>This is a code block</code></pre>
 
 <pre><code>This is a code block</code></pre>
 ````
 
 #### Highlighting
+
+Highlighted text is delimited by the characters `==`.
 
 Markdown formatting:
 
@@ -138,19 +209,23 @@ This text has a <mark>highlight</mark>
 
 #### Superscript and Subscript
 
+Superscript text is delimited by the characters `++`. Subscript text is delimited by the characters `--`.
+
 Markdown formatting:
 
 ````
-This text ++Superscript++ and this text is --Subscript--
+This text ++superscript++ and this text is --subscript--
 ````
 
 HTML output:
 
 ````
-This text is <sup>Superscript</sup> and this text is <sub>Subscript</sub>
+This text is <sup>superscript</sup> and this text is <sub>subscript</sub>
 ````
 
 #### Hyperlinks
+
+Hyperlinks are defined by a title in square brackets (`[]`), followed by a URL in round brackets (`()`).
 
 Markdown formatting:
 
@@ -166,6 +241,8 @@ This is a hyperlink <a href="URL">title</a> in the text
 
 #### Images
 
+Images are defined by an exclamation mark (`!`), followed by a description in square brackets (`[]`), followed by a URL in round brackets (`()`).
+
 Markdown formatting:
 
 ````
@@ -179,6 +256,9 @@ HTML output:
 ````
 
 #### Unordered and Ordered Lists
+
+Unordered lists are defined by a series of lines beginning with the characters `-`, `+`, or `*` and at least one space (` `). 
+Unordered lists are defined by a series of lines beginning with a number followed by `)` or `.` and at least one space (` `).
 
 Markdown formatting:
 
@@ -208,7 +288,9 @@ HTML output:
 </ol>`
 ````
 
-#### Quotes
+#### Blockquotes
+
+Blockquotes are defined by a series of lines beginning with the character `>` and at least one space (` `).
 
 Markdown formatting:
 
@@ -226,6 +308,8 @@ HTML output:
 
 #### Asides
 
+Blockquotes are defined by a series of lines beginning with the character `<` and at least one space (` `).
+
 Markdown formatting:
 
 ````
@@ -242,9 +326,13 @@ HTML output:
 
 #### Figures and Captions
 
+Figures are defined by a series of lines beginning with the character `:` and at least one space (` `). Figures can optionally include a caption, which is defined by a series of lines beginning with the characters `::` and at least one space (` `). Captions must be defined at the beginning or end of a figure, otherwise they will be ignored.
+
 Markdown formatting:
 
 ````
+: This is a figure
+
 : This is a figure
 :: This is a caption
 
@@ -255,11 +343,18 @@ Markdown formatting:
 : > For whom the bell tolls,\
 : > It tolls for thee.\
 :: Figures and captions can contain block and __inline__ formatting
+
+: ![description](URL)
+:: This caption is for a figure containing an image
 ````
 
 HTML output:
 
 ````
+<figure>
+<p>This is a figure</p>
+</figure>
+
 <figure>
 <p>This is a figure</p>
 <figcaption>
@@ -285,14 +380,23 @@ It tolls for thee.<br>
 <p>Figures and captions can contain block and <strong>inline</strong> formatting</p>
 </figcaption>
 </figure>
+
+<figure>
+<img src="URL" alt="description">
+<figcaption>
+<p>This caption is for a figure containing an image</p>
+</figcaption>
+</figure>
 ````
 
 #### Footnotes
 
+Footnotes are defined by a line beginning with the characters `[^`, followed by an author-defined label, followed by the characters `]:`, followed by a series of non-blank lines of footnote content. Footnote references are defined by the characters `[^`, followed by the footnote label, followed by the character `]`.
+
 Markdown formatting:
 
 ````
-A *simple* footnote[^1] and one with a label.[^label] Labels can be anything.[^✳&|^"]
+A *simple* footnote[^1] reference, and one with a label.[^label] Labels can be anything.[^✳&|^"]
 
 [^label]: Labelled footnote (number 2)
 with multiple lines.
@@ -311,7 +415,7 @@ HTML output:
 <p>
 A <em>simple</em> footnote
 <sup id="fnref-1" class="footnote-ref"><a href="#fn-1" role="doc-noteref">1</a></sup>
-and one with a label.
+reference, and one with a label.
 <sup id="fnref-2" class="footnote-ref"><a href="#fn-2" role="doc-noteref">2</a></sup>
 Labels can be anything.
 <sup id="fnref-3" class="footnote-ref"><a href="#fn-3" role="doc-noteref">3</a></sup>
