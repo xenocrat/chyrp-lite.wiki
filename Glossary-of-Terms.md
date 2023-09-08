@@ -20,7 +20,7 @@ Chyrp Lite stores all your blog content in a [database](https://en.wikipedia.org
 There are four types of extension: [feathers](#feather), [modules](#module), [themes](#theme), and [translations](#localization).
 
 ### Feather
-An extension that enables Chyrp Lite to support different types of content in blog posts.
+An extension that enables Chyrp Lite to render different types of content in blog posts.
 
 ### Flash
 The Flash (as in “newsflash”) system is how Chyrp Lite delivers notifications. Not to be confused with the defunct browser plug-in of the same name.
@@ -47,10 +47,10 @@ A Unix-like computer operating system. [Linux](http://www.linux.org/) is commonl
 You can configure Chyrp Lite to display text in your preferred language if you have a suitable [translation file](https://github.com/xenocrat/chyrp-lite/wiki/Introduction-to-Translations).
 
 ### Markdown
-A markup language designed to be easily readable as plain text.
+A syntax for writing structured documents in plain text.
 
 ### Module
-A package that extends the functionality of your Chyrp Lite install.
+The most powerful and general-purpose of the four types of [extensions](https://github.com/xenocrat/chyrp-lite/wiki/Extensions).
 
 ### MySQL
 [MySQL](http://www.mysql.com) is one of three database formats [supported](Getting-Started#requirements) by Chyrp Lite.
