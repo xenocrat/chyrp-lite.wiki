@@ -1,6 +1,8 @@
-Chyrp Lite has its own flavour of [Markdown](https://commonmark.org/help/), the plain text format for writing structured documents. Chyrp-Flavoured Markdown extends [Github-Flavored Markdown](https://github.github.com/gfm/) with some extra features that make it easier to write blog-style articles.
+Chyrp Lite has its own flavour of [Markdown](https://commonmark.org/help/), the plain text format for writing structured documents. Chyrp-Flavoured Markdown extends Github-Flavored Markdown with some extra features that make it easier to write blog-style articles.
 
 ## Syntax
+
+The syntax of [Github-Flavored Markdown](https://github.github.com/gfm/) is described in extensive detail. Below is an overview of that specification and a description of the features added to it by Chyrp-Flavoured Markdown. The formatting applied to a text document by a Markdown parser can be divided into two broad categories, which are described below: "inline" and "block".
 
 ### Inline formatting
 
