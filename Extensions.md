@@ -50,7 +50,7 @@ Name | Description
 Cacher | Caches pages, drastically reducing server load.
 Cascade | Adds ajax-powered infinite scrolling to your blog.
 Categorize | Categorize your posts.
-Comments | Adds commenting functionality to your posts, with pingback support.
+Comments | Adds commenting functionality to your posts, with webmention support.
 Easy Embed | Embed a video in your blog content by pasting its URL surrounded by `<!--` and `-->`.
 Syntax Highlighting | Adds syntax highlighting to nested `<pre><code>` blocks.
 Lightbox | A lightbox for your images.
@@ -63,7 +63,7 @@ Read More | Add "…more" links to your blog index by typing `<!--more-->` or `<
 Rights | Adds post options for attribution and assigning intellectual property rights.
 Sitemap Generator | Creates a _sitemap.xml_ file on your server to help search engines index your blog.
 Tagginator | Adds tagging functionality to posts.
-Pingable | Register pingbacks from blogs that link to yours.
+Mentionable | Register webmentions from blogs that link to yours.
 
 ### Bundled Themes
 
