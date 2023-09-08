@@ -421,7 +421,9 @@ It tolls for thee.<br>
 
 #### Footnotes
 
-Footnotes are defined by a line beginning with the characters `[^`, followed by an author-defined label, followed by the characters `]:`, followed by a series of non-blank lines of footnote content. Footnote references are defined by the characters `[^`, followed by the footnote label, followed by the character `]`.
+Footnotes are defined by a line beginning with the characters `[^`, followed by an author-defined label, followed by the characters `]:`, followed by a series of non-blank lines of footnote content.
+
+Footnote references are defined by the characters `[^`, followed by the footnote label, followed by the character `]`.
 
 Markdown formatting:
 
