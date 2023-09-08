@@ -1,4 +1,4 @@
-Chyrp Lite has its own flavour of [Markdown](https://commonmark.org/help/), the plain text format for writing structured documents. Chyrp-Flavoured Markdown extends Github-Flavored Markdown with some extra features that make it easier to write blog-style articles.
+Chyrp Lite has its own flavour of [Markdown](https://commonmark.org/help/), the syntax for writing structured documents in plain text. Chyrp-Flavoured Markdown extends Github-Flavored Markdown with some extra features that make it easier to write blog-style articles.
 
 ## Syntax
 
@@ -445,7 +445,6 @@ and footnotes can contain block elements. One footnote can be referenced multipl
 HTML output:
 
 ````
-
 <p>
 A <em>simple</em> footnote
 <sup id="fnref-1" class="footnote-ref"><a href="#fn-1" role="doc-noteref">1</a></sup>
