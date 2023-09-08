@@ -74,7 +74,7 @@ An entry in your weblog. Each blog post is a discrete piece of content and can b
 [PostgreSQL](https://www.postgresql.org/) is one of three database formats [supported](Getting-Started#requirements) by Chyrp Lite.
 
 ### Route
-The logic that matches the URL requested by a visitor with the page where they want to go. Interlinked with the Controller.
+The logic that matches the URL requested by a visitor with the page where they want to go.
 
 ### SQLite
 [SQLite](https://sqlite.org) is one of three database formats [supported](Getting-Started#requirements) by Chyrp Lite.
@@ -89,7 +89,7 @@ See [localization](#localization).
 A trigger is a function invoked by Chyrp Lite at a certain point in time. Triggers come in two flavours: calls and filters.
 
 ### Twig
-Twig is Chyrp Lite's template engine. Your site's pages are constructed by processing one or more template files known as twigs.
+Twig is Chyrp Lite's template engine. The pages of your Chyrp Lite website are constructed by processing one or more template files known as twigs.
 
 ### Webmention
 
