@@ -44,10 +44,10 @@ Chyrp Lite's [Twig](#twig) extension class. Leaf adds [many useful functions and
 A Unix-like computer operating system. [Linux](http://www.linux.org/) is commonly used as a platform for hosting web server software.
 
 ### Localization
-You can configure Chyrp Lite to display text in your preferred language if you have a suitable [translation file](https://github.com/xenocrat/chyrp-lite/wiki/Introduction-to-Translations).
+You can configure Chyrp Lite to display text, time, numbers, and dates in your preferred language if you have a suitable [translation file](https://github.com/xenocrat/chyrp-lite/wiki/Introduction-to-Translations).
 
 ### Markdown
-A syntax for writing structured documents in plain text.
+A syntax for writing structured documents in plain text. Chyrp Lite has its own [flavour of Markdown](https://github.com/xenocrat/chyrp-lite/wiki/Chyrp-Flavoured-Markdown).
 
 ### Module
 The most powerful and general-purpose of the four types of [extensions](https://github.com/xenocrat/chyrp-lite/wiki/Extensions).
@@ -74,7 +74,7 @@ An entry in your weblog. Each blog post is a discrete piece of content and can b
 [PostgreSQL](https://www.postgresql.org/) is one of three database formats [supported](Getting-Started#requirements) by Chyrp Lite.
 
 ### Route
-The logic that matches the URL requested by a visitor with the page where they want to go.
+The logic that matches the URL requested by a visitor with the page where they want to go. See [Routes and Controllers](https://github.com/xenocrat/chyrp-lite/wiki/Routes-and-Controllers).
 
 ### SQLite
 [SQLite](https://sqlite.org) is one of three database formats [supported](Getting-Started#requirements) by Chyrp Lite.
@@ -86,7 +86,7 @@ An extension that can radically alter the presentation and behaviour of your blo
 See [localization](#localization).
 
 ### Trigger
-A trigger is a function invoked by Chyrp Lite at a certain point in time. Triggers come in two flavours: calls and filters.
+A [trigger](https://github.com/xenocrat/chyrp-lite/wiki/Introduction-to-Triggers) is a function invoked by Chyrp Lite at a certain point in time. Triggers come in two flavours: calls and filters.
 
 ### Twig
 Twig is Chyrp Lite's template engine. The pages of your Chyrp Lite website are constructed by processing one or more template files known as twigs.
