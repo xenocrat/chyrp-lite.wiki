@@ -124,7 +124,7 @@ This text is <sup>superscript</sup> and this text is <sub>subscript</sub>
 
 #### Hyperlinks
 
-Hyperlinks are defined by a title in square brackets (`[]`), followed by a URL in round brackets (`()`).
+Hyperlinks are defined by a title contained within `[]`, followed by a URL contained within `()`.
 
 Markdown formatting:
 
@@ -140,7 +140,7 @@ This is a hyperlink <a href="URL">title</a> in the text
 
 #### Images
 
-Images are defined by an exclamation mark (`!`), followed by a description in square brackets (`[]`), followed by a URL in round brackets (`()`).
+Images are defined by the `!` character, followed by a description contained within `[]`, followed by a URL contained within `()`.
 
 Markdown formatting:
 
@@ -181,7 +181,7 @@ It continues until a blank line is encountered,</p>
 
 #### Hard Line Breaks
 
-A line break can be forced by ending a line of text with two or more spaces (` `), or a `\`.
+A line break can be forced by ending a line of text with two or more spaces, or a `\`.
 
 Markdown formatting:
 
@@ -201,7 +201,7 @@ created in two ways.</p>
 
 #### Headings
 
-A heading is identified by a line of text starting with 1-6 `#` characters, or a line of text immediately followed by a line of `=` or `-` characters.
+A heading is identified by a line of text starting with 1-6 `#` characters, or a line of text immediately followed by a line of the characters `=` or `-`.
 
 Markdown formatting:
 
@@ -338,7 +338,7 @@ HTML output:
 
 #### Asides
 
-Blockquotes are defined by a series of lines beginning with the character `<`, followed by at least one space.
+Asides are defined by a series of lines beginning with the character `<`, followed by at least one space.
 
 Markdown formatting:
 
