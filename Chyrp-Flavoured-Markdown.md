@@ -6,7 +6,7 @@ The syntax of [Github-Flavored Markdown](https://github.github.com/gfm/) is desc
 
 ### Inline formatting
 
-Inline elements do not disrupt the flow of the text and can be used in almost any location within a Markdown document. Most inline elements can contain other inline elements.
+Inline elements do not disrupt the flow of text and can be used in almost any location within a Markdown document. Most inline elements can contain other inline elements.
 
 #### Strong
 
@@ -158,7 +158,7 @@ HTML output:
 
 ### Block formatting
 
-Block elements are the containers for the flow of the text in a Markdown document. Only some block elements can contain other block elements, but almost all block elements can contain inline elements.
+Block elements are the containers for the flow of text in a Markdown document. Only some block elements can contain other block elements, but almost all block elements can contain inline elements.
 
 #### Paragraphs
 
