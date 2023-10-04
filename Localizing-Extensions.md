@@ -1,6 +1,10 @@
-If you create a module, feather, or theme, it's recommended that you pass all user-facing text strings to Chyrp Lite's localization helper functions so that your extension can be translated to different languages with ease.
+If you create a module, feather, or theme, it's recommended that you pass all user-facing text strings to Chyrp Lite's localization functions so that your extension can be translated to different languages with ease.
 
-## PHP Functions
+## Localization Functions
+
+### PHP Functions
+
+Localization in PHP is implemented using helper functions.
 
 ##### __($text, $domain)
 This helper function passes your text string through the translation engine. The return value is the translated string if a translation file has been loaded for your domain, otherwise your original string will be returned to you. `$domain` is the non-camelized folder name of your module or feather. If no domain is supplied, a translation will be searched for in the core "chyrp" domain.
@@ -11,7 +15,11 @@ This helper function passes your text string through the translation engine and 
 ##### _f($string, $args, $domain)
 This helper function passes your text string through the translation engine and additionally does [`sprintf()`](http://php.net/manual/en/function.sprintf.php) formatting using a single value or an array of arguments supplied as `$args`. The return value is the translated and formatted string if a translation file has been loaded for your domain, otherwise your original string will be formatted and returned to you.
 
-## Twig Filters
+##### _w($formatting, $when)
+This helper function formats and internationalizes a date/time value. A non-numeric `when` value will be converted using `strtotime()`. The return value is formatted according to [DateTimeInterface](https://www.php.net/manual/en/datetime.format.php) formatting rules and internationalized using the [IntlDateFormatter](https://www.php.net/manual/en/class.intldateformatter) class, if available - otherwise `date()` will be used for a non-internationalized result.
+
+### Twig Filters
+
 Localization in Twig is implemented using the filter system.
 
 ##### {{ "string" | translate }}
@@ -34,3 +42,6 @@ This Twig statement will return:
 To ensure the word "bar" is also translated, do the following:
 
     {{ "foo %s baz" | translate | format("bar" | translate) }}
+
+##### {{ "timestamp" | time("format") }}
+Returns a `<time>` HTML element containing an internationalized time representation. The `timestamp` can be numeric or textual, in which case it will be converted using `strtotime()`. The visible time representation is supplied using `format` and formatted according to [DateTimeInterface](https://www.php.net/manual/en/datetime.format.php) formatting rules.
