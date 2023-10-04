@@ -21,7 +21,7 @@ Modules do not have any required functions, but they can optionally implement se
 ### Utility Functions
 
 ##### public function __init()
-This function is called after all of the modules and feathers are instantiated. This function is preferable to `__construct()` for interacting with the Chyrp Lite environment, because it will be called once every extension is ready to react to [triggers](https://github.com/xenocrat/chyrp-lite/wiki/Introduction-to-Triggers).
+This function is called after all modules and feathers are instantiated. This function is preferable to `__construct()` for interacting with the Chyrp Lite environment, because it will be called once every extension is ready to react to [triggers](https://github.com/xenocrat/chyrp-lite/wiki/Introduction-to-Triggers).
 
 ##### public static function __install()
 This function is called when the module is enabled. Use this for setting up configuration settings, creating database tables, adding group permissions, etc.
