@@ -35,10 +35,10 @@ This is the function called when submitting a post.
 This is the function called when updating a post.
 
 ##### title($post)
-This function should return the most logical title for the post. If there is no obvious title field that you can return, use `$post->title_from_excerpt()`.
+This function should return the most logical title for the post. If there is no obvious title field that you can return, use __Post__'s `title_from_excerpt()` method.
 
 ##### excerpt($post)
-This returns the source for the excerpt. You do not need to do any truncation, it's handled automatically by wherever it was called from.
+This returns the source for the excerpt. The truncation is handled by the caller.
 
 ##### feed_content($post)
 This returns the content for a feed entry.
