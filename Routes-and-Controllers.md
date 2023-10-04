@@ -15,10 +15,10 @@ Once a potential action responds with a return value that is `!== false` the Rou
 ## Custom Routes
 A custom route tells MainController to interpret a given URL as a particular combination of action and parameters. Custom routes are defined in the file _config.json.php_ in the _includes_ folder of your Chyrp Lite installation.
 
-#### When is a custom route necessary?
+### When is a custom route necessary?
 Custom routes are necessary only for actions that accept arguments via clean URLs, or actions that do not map directly to a responder function.
 
-#### Adding Custom Routes Manually
+### Adding Custom Routes Manually
 To define a custom route manually, open the file _config.json.php_ in a text editor and add your routes to the "routes" object in the file. For example, the following would tell Chyrp Lite to interpret  \[your domain\]/blog as the blog's __index__ action:
 
     "routes": {
@@ -39,7 +39,7 @@ Multiple comma-separated routes can be added to the object:
     },
 
 
-#### Adding Custom Routes Programatically
+### Adding Custom Routes Programatically
 Modules can add a custom route by calling the `add()` method of the Route class. When a route is added programatically, it will be saved permanently to _config.json.php_ therefore routes should be added one time only in your module's [`__install()`](Anatomy-of-a-Module#public-static-function-__install) function and removed in the [`__uninstall()`](Anatomy-of-a-Module#public-static-function-__uninstall) function.
 
     Route::current()->add("blog", "index");
@@ -57,13 +57,13 @@ If your module adds custom routes it should also implement the `parse_urls($urls
         return $urls;
     }
 
-#### Responding to Actions Without a Custom Route
+### Responding to Actions Without a Custom Route
 Your module can also respond to an action using a [trigger](Introduction-to-Triggers) function even if it has not added a custom route, but it will be restricted to using a dirty URL. For example, the Likes module uses a `main_like()` trigger function to respond when a visitor clicks on a "Like!" link with the URL _/?action=like_. This method should be used only for actions that do not display content to avoid exposing dirty URLs to visitors.
 
 ## Targeting Actions
 When you browse your blog, route actions will appear in your web browser's address bar as part of the URL path. Your blog themes and modules can inspect the action and respond differently to different actions.
 
-#### Actions in Twig
+### Actions in Twig
 The following statement will evaluate to `true` only if the current page is the blog index:
 
     {% if route.action == "index" %}
@@ -72,7 +72,7 @@ You can use Twig's [`url()`](Twig-Reference#functions) function to insert the co
 
     {{ url('archive') }}
 
-#### Actions in PHP
+### Actions in PHP
 The following statement will evaluate to `true` only if the current page is the blog index:
 
     if (Route::current()->action == "index")
