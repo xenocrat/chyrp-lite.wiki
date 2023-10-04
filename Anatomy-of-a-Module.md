@@ -16,8 +16,11 @@ Modules are the most powerful and general-purpose of the four types of [extensio
 
 ## Module Functions
 
-### Interface Functions
-All of these functions are optional.
+Modules do not have any required functions, but they can optionally implement several utility functions.
+
+### Utility Functions
+
+All of these functions are optional:
 
 ##### public function __init()
 This function is called after all of the modules and feathers are instantiated. It exists because calling other triggers in your module's `__construct()` function would be problematic because not every extension is ready to react.
@@ -31,7 +34,8 @@ This function is called when the module is disabled. There is one possible argum
 In typical usage, `__uninstall()` drops any database tables (if `$confirm` is `true` – but that's up to you), removes configuration settings, and removes group permissions that the module added.
 
 ### Construct Functions
-The `Modules` class provides a few functions intended to be used in `__construct()` or `__init()`.
+
+The __Modules__ class provides a few functions intended to be used in `__construct()` or `__init()`:
 
 ##### $this->setPriority()
 This function is used for registering a [trigger](Introduction-to-Triggers) responder in your module with a numeric priority. Prioritized functions will be executed, in ascending order of priority, before all other functions for a given trigger.
