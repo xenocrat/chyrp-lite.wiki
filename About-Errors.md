@@ -2,11 +2,11 @@ Chyrp Lite offers developers a few ways to handle and report errors. The level o
 
 ## Reporting Errors
 
-Whenever possible, errors should be reported using the provided functions and methods; this ensures consistent presentation to visitors and minimum disruption if the error is recoverable. For unanticipated errors, Chyrp Lite's environment also provides default [Error](https://www.php.net/manual/en/function.set-error-handler.php) and [Exception](https://www.php.net/manual/en/function.restore-exception-handler.php) handlers.
+Whenever possible, errors should be reported using the provided functions; this ensures consistent presentation to visitors and minimum disruption if the error is recoverable. For unanticipated errors, Chyrp Lite's environment also provides default [Error](https://www.php.net/manual/en/function.set-error-handler.php) and [Exception](https://www.php.net/manual/en/function.restore-exception-handler.php) handlers.
 
-### Functions and Methods
+### Error Functions
 
-The following [helper functions](Introduction-to-Helpers#routing) and methods are available for reporting errors:
+The following functions are available for reporting errors:
 
 #### error()
 
@@ -18,11 +18,11 @@ For recoverable errors you can use the [__Flash__](https://github.com/xenocrat/c
 
 #### show_403()
 
-This helper function is a shortcut to return error 403: Forbidden. If the visitor is accessing a blog page, this function will attempt to display the error message in a template provided by the current theme.
+This [helper function](Introduction-to-Helpers#routing) is a shortcut to return error 403: Forbidden. If the visitor is accessing a blog page, this function will attempt to display the error message in a template provided by the current theme.
 
 #### show_404()
 
-This helper function is a shortcut to return error 404: Not Found. If the visitor is accessing a blog page, this function will attempt to display the error message in a template provided by the current theme.
+This [helper function](Introduction-to-Helpers#routing) is a shortcut to return error 404: Not Found. If the visitor is accessing a blog page, this function will attempt to display the error message in a template provided by the current theme.
 
 ## Analysing Errors
 
