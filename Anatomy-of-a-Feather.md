@@ -23,6 +23,8 @@ Feathers enable Chyrp Lite to render different types of content in blog posts. F
     }
 
 ## Feather Functions
+
+### Interface Functions
 `__init(),` `__install()`, and `__uninstall()` are optional, but the rest are required.
 
 ##### __init()
@@ -49,7 +51,7 @@ This returns the source for the excerpt. You do not need to do any truncation, i
 ##### feed_content($post)
 This returns the content for a feed entry.
 
-## Feather Construct Functions
+### Construct Functions
 The `Feathers` class provides a few functions intended to be used in `__construct()` or `__init()`.
 
 ##### $this->setField()
