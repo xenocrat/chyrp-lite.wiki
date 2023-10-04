@@ -35,7 +35,7 @@ This is the function called when submitting a post.
 This is the function called when updating a post.
 
 ##### title($post)
-This function should return the most logical title for the post. If there is no obvious title field that you can return, use __Post__'s `title_from_excerpt()` method.
+This function should return the most logical title for the post. If there is no obvious title field that you can return, use `$post->title_from_excerpt()` to generate one.
 
 ##### excerpt($post)
 This returns the source for the excerpt. The truncation is handled by the caller.
@@ -46,7 +46,7 @@ This returns the content for a feed entry.
 ### Utility Functions
 
 ##### __init()
-This function is called after all of the modules and feathers are instantiated. This function is preferable to `__construct()` for interacting with the Chyrp Lite environment, because it will be called once every extension is ready to react to [triggers](https://github.com/xenocrat/chyrp-lite/wiki/Introduction-to-Triggers).
+This function is called after all modules and feathers are instantiated. This function is preferable to `__construct()` for interacting with the Chyrp Lite environment, because it will be called once every extension is ready to react to [triggers](https://github.com/xenocrat/chyrp-lite/wiki/Introduction-to-Triggers).
 
 ##### __install()
 This function is called when the Feather is enabled.
