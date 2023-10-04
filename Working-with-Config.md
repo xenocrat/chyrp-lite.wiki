@@ -10,8 +10,21 @@ Upon instantiation, the class will read the configuration from file and create a
 
 ### Creating, Updating, and Deleting
 
-#### set()
-Use the `set()` method to add a new setting to the configuration file or update the value of a setting. The name can be any non-numeric string, and the value can be any JSON-encodable data, e.g. `Config::current()->set("name", "My Site")`. The method will return `true` for success and `false` for failure.
+#### set($setting, $value, $fallback = false)
+Use the `set()` method to add a new setting to the configuration file or update the value of an existing setting. The name can be any non-numeric string, and the value can be any JSON-encodable data. For example
 
-#### remove()
-Use the `remove()` method to permanently remove a setting from the configuration file, e.g. `Config::current()->remove("name")`. The method will return `true` for success and `false` for failure.
+````
+Config::current()->set("name", "My Site");
+Config::current()->set("my_array", array("one", "two", 3));
+````
+
+The method will return the number of bytes written if successful, or `false` in case of failure. If `$fallback` is true, the supplied value will only be written to the configuration file if the setting does not already exist; in this case, possible return values are `true` if the setting already exists, bytes written for a successful write, and `false` in case of failure.
+
+#### remove($setting)
+Use the `remove()` method to permanently remove a setting from the configuration file. For example:
+
+````
+Config::current()->remove("name");
+````
+
+The method will return the number of bytes written if successful, or `false` in case of failure.
