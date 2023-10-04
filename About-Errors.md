@@ -36,7 +36,7 @@ A backtrace will be captured and enumerated on the pretty error page displayed b
 
 Failure states will be logged to the file _error\_log.txt_ in the install directory.
 
-## Triggering errors
+## Triggering Errors
 
 In production mode, errors of level `E_NOTICE` and `E_USER_NOTICE` will be ignored, meaning that you can use the following code to trigger errors that are reported only in debug mode:
 
