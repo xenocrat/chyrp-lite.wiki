@@ -11,7 +11,7 @@ Upon instantiation, the class will read the configuration from file and create a
 ### Creating, Updating, and Deleting
 
 #### set($setting, $value, $fallback = false)
-Use the `set()` method to add a new setting to the configuration file or update the value of an existing setting. The name can be any non-numeric string, and the value can be any JSON-encodable data. For example
+Use the `set()` method to add a new setting to the configuration file or update the value of an existing setting. The name can be any non-numeric string, and the value can be any JSON-encodable data. For example:
 
 ````
 Config::current()->set("name", "My Site");
