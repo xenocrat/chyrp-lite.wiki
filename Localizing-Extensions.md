@@ -2,9 +2,9 @@ If you create a module, feather, or theme, it's recommended that you pass all us
 
 ## Localization Functions
 
-### PHP Functions
+Localization is implemented in PHP using helper functions, and in Twig using the filter system.
 
-Localization in PHP is implemented using helper functions.
+### Helper Functions
 
 ##### __($text, $domain)
 This helper function passes your text string through the translation engine. The return value is the translated string if a translation file has been loaded for your domain, otherwise your original string will be returned to you. `$domain` is the non-camelized folder name of your module or feather. If no domain is supplied, a translation will be searched for in the core "chyrp" domain.
@@ -19,8 +19,6 @@ This helper function passes your text string through the translation engine and 
 This helper function formats and internationalizes a date/time value. A non-numeric `when` value will be converted using `strtotime()`. The return value is formatted according to [DateTimeInterface](https://www.php.net/manual/en/datetime.format.php) formatting rules and internationalized using the [IntlDateFormatter](https://www.php.net/manual/en/class.intldateformatter) class, if available - otherwise `date()` will be used for a non-internationalized result.
 
 ### Twig Filters
-
-Localization in Twig is implemented using the filter system.
 
 ##### {{ "string" | translate }}
 This filter passes your text string through the translation engine. The return value is the translated string if a translation file has been loaded for your domain, otherwise your original string will be returned to you. 
@@ -44,4 +42,4 @@ To ensure the word "bar" is also translated, do the following:
     {{ "foo %s baz" | translate | format("bar" | translate) }}
 
 ##### {{ "timestamp" | time("format") }}
-Returns a `<time>` HTML element containing an internationalized time representation. The `timestamp` can be numeric or textual, in which case it will be converted using `strtotime()`. The visible time representation is supplied using `format` and formatted according to [DateTimeInterface](https://www.php.net/manual/en/datetime.format.php) formatting rules.
+This filter returns a `<time>` HTML element containing an internationalized time representation. The `timestamp` can be numeric or textual, in which case it will be converted using `strtotime()`. The desired visible time representation is supplied using `format` and formatted according to [DateTimeInterface](https://www.php.net/manual/en/datetime.format.php) formatting rules.
