@@ -20,8 +20,6 @@ Modules do not have any required functions, but they can optionally implement se
 
 ### Utility Functions
 
-All of these functions are optional:
-
 ##### public function __init()
 This function is called after all of the modules and feathers are instantiated. It exists because calling other triggers in your module's `__construct()` function would be problematic because not every extension is ready to react.
 
