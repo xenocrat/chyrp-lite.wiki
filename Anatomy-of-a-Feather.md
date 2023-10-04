@@ -1,4 +1,4 @@
-Feathers enable Chyrp Lite to render different types of content in blog posts. Feathers are simply a class that extends the `Feathers` class and implements the `Feather` interface, named after the file and its containing directory (using [camelization](Introduction-to-Helpers#string-manipulation) rules).
+Feathers enable Chyrp Lite to render different types of content in blog posts. Feathers are simply a class that extends the `Feathers` class and implements the __Feather__ interface, named after the file and its containing directory (using [camelization](Introduction-to-Helpers#string-manipulation) rules).
 
     class CamelizedFolderName extends Feathers implements Feather {
         public function submit() {
@@ -24,17 +24,9 @@ Feathers enable Chyrp Lite to render different types of content in blog posts. F
 
 ## Feather Functions
 
+Feathers have some functions required by their interface, and they can optionally implement several utility functions.
+
 ### Interface Functions
-`__init(),` `__install()`, and `__uninstall()` are optional, but the rest are required.
-
-##### __init()
-This function is called after all of the modules and feathers are instantiated. It exists because calling other triggers in your feather's `__construct()` function would be problematic because not every extension is ready to react.
-
-##### __install()
-This function is called when the Feather is enabled.
-
-##### __uninstall($confirm)
-This function is called when the feather is disabled. There is one possible argument, and that's if your feather has a `confirm` [metadata item](Anatomy-of-info.php-Files#feathers); the argument will be a boolean of whether or not the user confirmed the dialogue.
 
 ##### submit()
 This is the function called when submitting a post.
@@ -51,8 +43,19 @@ This returns the source for the excerpt. You do not need to do any truncation, i
 ##### feed_content($post)
 This returns the content for a feed entry.
 
+### Utility Functions
+
+##### __init()
+This function is called after all of the modules and feathers are instantiated. It exists because calling other triggers in your feather's `__construct()` function would be problematic because not every extension is ready to react.
+
+##### __install()
+This function is called when the Feather is enabled.
+
+##### __uninstall($confirm)
+This function is called when the feather is disabled. There is one possible argument, and that's if your feather has a `confirm` [metadata item](Anatomy-of-info.php-Files#feathers); the argument will be a boolean of whether or not the user confirmed the dialogue.
+
 ### Construct Functions
-The `Feathers` class provides a few functions intended to be used in `__construct()` or `__init()`.
+The __Feathers__ class provides a few functions intended to be used in `__construct()` or `__init()`:
 
 ##### $this->setField()
 This sets a field for your feather, for use on Write/Edit pages.
