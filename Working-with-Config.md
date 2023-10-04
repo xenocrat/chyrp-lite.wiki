@@ -1,5 +1,7 @@
 Chyrp Lite's __[Config](https://github.com/xenocrat/chyrp-lite/blob/master/includes/class/Config.php)__ class provides an interface to get and set persistent configuration settings for the site. Extension authors are strongly encouraged to use the __Config__ class to store all settings required by an extension. The optimal place to add settings is in the [`__install()`](Anatomy-of-a-Module#public-static-function-__install) method of a module or feather. Settings should be removed in the [`__uninstall()`](Anatomy-of-a-Module#public-static-function-__uninstallconfirm) method when the extension is disabled.
 
+## Using The Config Class
+
 ### Access
 You can access a singleton reference to the __Config__ class using `Config::current()`.
 
