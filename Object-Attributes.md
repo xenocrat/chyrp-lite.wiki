@@ -8,6 +8,7 @@ Attribute|Requires| Description
 `feather` || Name of the feather responsible for rendering this blog post.
 `id` || Numeric ID for this blog post.
 `created_at` || Timestamp for the creation of this blog post.
+`updated` || `true` if the post has been updated.
 `updated_at` || Timestamp for the most recent update of this blog post.
 `url` || The unique URL identifier (slug) for this blog post.
 `slug` || Synonym for `url`.
@@ -19,8 +20,8 @@ Attribute|Requires| Description
 `likes` |Likes| An array of likes added to this post.
 `like_count` |Likes| A count of the likes added to this post.
 `like_link` |Likes| HTML fragment for a like/unlike link.
-`pingbacks` |Pingable| An array of pingbacks to this post.
-`pingback_count` |Pingable| A count of the pingbacks for this post.
+`pingbacks` |Mentionable| An array of webmentions to this post.
+`pingback_count` |Mentionable| A count of the webmentions for this post.
 `comments` |Comments| An array of comments on this post.
 `comment_count` |Comments| A count of the comments for this post.
 `latest_comment` |Comments| The timestamp of the latest comment on this post.
@@ -33,6 +34,7 @@ Attribute|Requires| Description
 `no_results` || `true` if the object represents a database query that returned nothing.
 `id` || Unique identifier for this page.
 `created_at` || Timestamp for the creation of this page.
+`updated` || `true` if the page has been updated.
 `updated_at` || Timestamp for the most recent update of this page.
 `url` || The unique URL identifier (slug) for this page.
 `slug` || Synonym for `url`.
@@ -113,12 +115,12 @@ Attribute|Requires| Description
 
 Attribute|Requires| Description
 -------- |--------|------------
-`no_results` |Pingable| `true` if the object represents a database query that returned nothing.
-`id` |Pingable| The numeric ID of this pingback.
-`post_id` |Pingable| The ID of the post that was mentioned.
-`source` |Pingable| The URL of the source that mentioned the post.
-`title` |Pingable| A title identifying the source.
-`created_at` |Pingable| Timestamp for the creation of this pingback.
+`no_results` |Mentionable| `true` if the object represents a database query that returned nothing.
+`id` |Mentionable| The numeric ID of this webmention.
+`post_id` |Mentionable| The ID of the post that was mentioned.
+`source` |Mentionable| The URL of the source that mentioned the post.
+`title` |Mentionable| A title identifying the source.
+`created_at` |Mentionable| Timestamp for the creation of this webmention.
 
 ## Comment
 
@@ -136,4 +138,5 @@ Attribute|Requires| Description
 `post_id` |Comments| The ID of the post that was mentioned.
 `user_id` |Comments| The ID of the user who commented - zero if not logged in.
 `created_at` |Comments| Timestamp for the creation of this comment.
+`updated` || `true` if the comment has been updated.
 `updated_at` |Comments| Timestamp for the most recent update of this comment.
