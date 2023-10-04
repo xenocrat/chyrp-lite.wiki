@@ -1,13 +1,13 @@
 The file _[helpers.php](https://github.com/xenocrat/chyrp-lite/blob/master/includes/helpers.php)_ contains a cornucopia of useful helper functions to assist feather and module development. Each function is fully documented in the source file.
 
-### Sessions
+## Sessions
 
 Name | Description
 -------- | -----------
 `logged_in()` | Returns whether or not the visitor is logged in.
 `authenticate()` | Generates or validates an authentication token for the session.
 
-### Routing
+## Routing
 
 Name | Description
 -------- | -----------
@@ -17,7 +17,7 @@ Name | Description
 `url()` | Generate the canonical URL<sup>\[[note](About-URLs)\]</sup> for an action e.g. `url('login')`.
 `self_url()` | Returns an absolute URL<sup>\[[note](About-URLs)\]</sup> for the current request.
 
-### Localization
+## Localization
 
 Name | Description
 -------- | -----------
@@ -31,7 +31,7 @@ Name | Description
 
 See also: [Localizing Extensions](Localizing-Extensions).
 
-### Time/Date
+## Time/Date
 
 Name | Description
 -------- | -----------
@@ -40,7 +40,7 @@ Name | Description
 `now()` | Alias to `strtotime()`, for prettiness like `now("+1 day")`.
 `convert_datetime()` | Converts datetime formatting from PHP to ICU format.
 
-### Variable Manipulation
+## Variable Manipulation
 
 Name | Description
 -------- | -----------
@@ -55,7 +55,7 @@ Name | Description
 `match_any()` | Try to match a string against an array of regular expressions.
 `keywords()` | Parse keyword searches for values in specific database columns.
 
-### String Manipulation
+## String Manipulation
 
 Name | Description
 -------- | -----------
@@ -72,7 +72,7 @@ Name | Description
 `sanitize()` | Sanitizes a string of troublesome characters, typically for use in URLs.
 `sanitize_html()` | Sanitize HTML to disable scripts and obnoxious attributes.
 
-### Remote Fetches
+## Remote Fetches
 
 Name | Description
 -------- | -----------
@@ -80,7 +80,7 @@ Name | Description
 `grab_urls()` | Crawls a string and grabs hyperlinks from it.
 `merge_urls()` | Combines a base URL and relative path into a target URL.
 
-### Modules and Feathers
+## Modules and Feathers
 
 Name | Description
 -------- | -----------
@@ -89,7 +89,7 @@ Name | Description
 `cancel_module()` | Temporarily declares a module cancelled (disabled).
 `cancel_feather()` | Temporarily declares a feather cancelled (disabled).
 
-### Upload Management
+## Upload Management
 
 Name | Description
 -------- | -----------
@@ -102,7 +102,7 @@ Name | Description
 `upload_filter_whitelist()` | Returns an array containing a default list of allowed file extensions.
 `delete_upload()` | Deletes an uploaded file.
 
-### Input Validation and Processing
+## Input Validation and Processing
 
 Name | Description
 -------- | -----------
@@ -114,7 +114,7 @@ Name | Description
 `check_captcha` | Checks the response to a captcha.
 `get_gravatar()` | Get either a Gravatar URL or complete image tag for a specified email address.
 
-### Responding to Requests
+## Responding to Requests
 
 Name | Description
 -------- | -----------
