@@ -46,13 +46,13 @@ This returns the content for a feed entry.
 ### Utility Functions
 
 ##### __init()
-This function is called after all of the modules and feathers are instantiated. It exists because calling other triggers in your feather's `__construct()` function would be problematic because not every extension is ready to react.
+This function is called after all of the modules and feathers are instantiated. This function is preferable to `__construct()` for interacting with the Chyrp Lite environment, because it will be called once every extension is ready to react to [triggers](https://github.com/xenocrat/chyrp-lite/wiki/Introduction-to-Triggers).
 
 ##### __install()
 This function is called when the Feather is enabled.
 
 ##### __uninstall($confirm)
-This function is called when the feather is disabled. There is one possible argument, and that's if your feather has a `confirm` [metadata item](Anatomy-of-info.php-Files#feathers); the argument will be a boolean of whether or not the user confirmed the dialogue.
+This function is called when the feather is disabled. If your feather has a `confirm` [metadata item](Anatomy-of-info.php-Files#feathers) then the `$confirm` argument will be `true` if the user responded affirmatively.
 
 ### Construct Functions
 The __Feathers__ class provides a few functions intended to be used in `__construct()` or `__init()`:
