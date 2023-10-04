@@ -2,7 +2,6 @@ Chyrp Lite's __[Config](https://github.com/xenocrat/chyrp-lite/blob/master/inclu
 
 ## Using The Config Class
 
-### Access
 You can access a singleton reference to the __Config__ class using `Config::current()`.
 
 ### Get
