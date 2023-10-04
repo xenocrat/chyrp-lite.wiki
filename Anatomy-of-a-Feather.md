@@ -1,4 +1,4 @@
-Feathers enable Chyrp Lite to render different types of content in blog posts. Feathers are simply a class that extends the `Feathers` class and implements the __Feather__ interface, named after the file and its containing directory (using [camelization](Introduction-to-Helpers#string-manipulation) rules).
+Feathers enable Chyrp Lite to render different types of content in blog posts. Feathers are simply a class that extends the __Feathers__ class and implements the __Feather__ interface, named after the file and its containing directory (using [camelization](Introduction-to-Helpers#string-manipulation) rules).
 
     class CamelizedFolderName extends Feathers implements Feather {
         public function submit() {
