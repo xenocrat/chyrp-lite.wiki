@@ -2,29 +2,37 @@ Chyrp Lite offers developers a few ways to handle and report errors. The level o
 
 ## Reporting Errors
 
+Whenever possible, errors should be reported using the provided functions and methods; this ensures consistent presentation to visitors and minimum disruption if the error is recoverable. For unanticipated errors, Chyrp Lite's environment also provides default [Error](https://www.php.net/manual/en/function.set-error-handler.php) and [Exception](https://www.php.net/manual/en/function.restore-exception-handler.php) handlers.
+
+### Functions and Methods
+
+The following [helper functions](Introduction-to-Helpers#routing) and methods are available for reporting errors:
+
 #### error()
 
-The [`error()`](https://github.com/xenocrat/chyrp-lite/blob/master/includes/error.php#L64) function is the backbone of error handling in Chyrp Lite. It will be called automatically if an error or exception is encountered, but it can also be called directly and supplied a HTTP error status code to be sent to the user-agent. This function will report the error on a pretty error page and then end execution immediately, so it’s best avoided for recoverable errors.
+The [`error()`](https://github.com/xenocrat/chyrp-lite/blob/master/includes/error.php) function is the backbone of error handling in Chyrp Lite. It will be called automatically if an error or exception is encountered, but it can also be called directly and supplied a HTTP error status code to be sent to the user-agent. This function will report the error on a pretty error page and then end execution immediately, so it’s best avoided for recoverable errors.
 
 #### Flash::warning()
 
-For recoverable errors you can use the [__Flash__](https://github.com/xenocrat/chyrp-lite/blob/master/includes/class/Flash.php#L97) class to display a warning to the user. Chyrp Lite generally tries to use flashes to report errors encountered on the visitor-facing blog pages. You’ll see Flash being used a lot in [__MainController__](https://github.com/xenocrat/chyrp-lite/blob/master/includes/controller/Main.php), for example.
+For recoverable errors you can use the [__Flash__](https://github.com/xenocrat/chyrp-lite/blob/master/includes/class/Flash.php) class to display a warning to the user. Chyrp Lite generally tries to use flashes to report errors encountered on the visitor-facing blog pages. You’ll see Flash being used a lot in [__MainController__](https://github.com/xenocrat/chyrp-lite/blob/master/includes/controller/Main.php), for example.
 
 #### show_403()
 
-This [helper function](Introduction-to-Helpers#routing) is a shortcut to return error 403: Forbidden. If the visitor is accessing a blog page, this function will attempt to display the error message in a template provided by the current theme.
+This helper function is a shortcut to return error 403: Forbidden. If the visitor is accessing a blog page, this function will attempt to display the error message in a template provided by the current theme.
 
 #### show_404()
 
-This [helper function](Introduction-to-Helpers#routing) is a shortcut to return error 404: Not Found. If the visitor is accessing a blog page, this function will attempt to display the error message in a template provided by the current theme.
+This helper function is a shortcut to return error 404: Not Found. If the visitor is accessing a blog page, this function will attempt to display the error message in a template provided by the current theme.
 
-## Analysing Errors in debug mode
+## Analysing Errors
 
-#### Backtraces
+In debug mode, the following behaviours support analysis of errors:
+
+### Backtraces
 
 A backtrace will be captured and enumerated on the pretty error page displayed by `error()`.
 
-#### Logging
+### Logging
 
 Failure states will be logged to the file _error\_log.txt_ in the install directory.
 
