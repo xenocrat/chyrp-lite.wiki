@@ -21,15 +21,15 @@ Modules do not have any required functions, but they can optionally implement se
 ### Utility Functions
 
 ##### public function __init()
-This function is called after all of the modules and feathers are instantiated. It exists because calling other triggers in your module's `__construct()` function would be problematic because not every extension is ready to react.
+This function is called after all of the modules and feathers are instantiated. This function is preferable to `__construct()` for interacting with the Chyrp Lite environment, because it will be called once every extension is ready to react to [triggers](https://github.com/xenocrat/chyrp-lite/wiki/Introduction-to-Triggers).
 
 ##### public static function __install()
 This function is called when the module is enabled. Use this for setting up configuration settings, creating database tables, adding group permissions, etc.
 
 ##### public static function __uninstall($confirm)
-This function is called when the module is disabled. There is one possible argument, and that's if your module has a `confirm` [metadata item](Anatomy-of-info.php-Files#modules); the argument will be a boolean of whether or not the user confirmed the dialogue.
+This function is called when the module is disabled. If your module has a `confirm` [metadata item](Anatomy-of-info.php-Files#modules) then the `$confirm` argument will be `true` if the user responded affirmatively.
 
-In typical usage, `__uninstall()` drops any database tables (if `$confirm` is `true` – but that's up to you), removes configuration settings, and removes group permissions that the module added.
+In typical usage, `__uninstall()` drops any database tables (only if `$confirm` is `true` – but that's up to you), removes configuration settings, and removes group permissions that the module added.
 
 ### Construct Functions
 
