@@ -2,7 +2,7 @@ Chyrp Lite offers developers a few ways to handle and report errors. The level o
 
 ## Reporting Errors
 
-Whenever possible, errors should be reported using the provided functions; this ensures consistent presentation to visitors and minimum disruption if the error is recoverable. For unanticipated errors, Chyrp Lite's environment also provides default [Error](https://www.php.net/manual/en/function.set-error-handler.php) and [Exception](https://www.php.net/manual/en/function.restore-exception-handler.php) handlers.
+Whenever possible, errors should be reported using the functions provided by Chyrp Lite; this ensures consistent presentation to visitors and minimum disruption if the error is recoverable. For unanticipated errors, Chyrp Lite's environment also provides default [Error](https://www.php.net/manual/en/function.set-error-handler.php) and [Exception](https://www.php.net/manual/en/function.restore-exception-handler.php) handlers.
 
 ### Error Functions
 
