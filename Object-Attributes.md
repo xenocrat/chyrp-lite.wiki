@@ -108,7 +108,7 @@ Attribute|Requires| Description
 `id` |Likes| The numeric ID of this like.
 `post_id` |Likes| The ID of the post that was liked.
 `user_id` |Likes| The ID of the user who liked the post - zero if not logged in.
-`timestamp` |Likes| Timestamp for the viewing.
+`timestamp` |Likes| Timestamp when the post was liked.
 `session_hash` |Likes| A hash identifying this user and session combination.
 
 ## Pingback
