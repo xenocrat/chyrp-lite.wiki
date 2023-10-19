@@ -50,7 +50,7 @@ This file contains attribution and version information that Chyrp Lite will disp
 The _layouts_ directory contains _default.twig_ that provides the container for every blog page rendered by Chyrp Lite.
 
 ### Pages
-The _pages_ directory contains template twigs that extend _default.twig_ in different contexts. If you add new pages to your blog, they can be given a unique appearance by adding a twig for them in this directory, using the naming convention _&lt;&lt;page\_url&gt;&gt;.twig_.
+The _pages_ directory contains template twigs that extend _default.twig_ in different contexts. If you add new pages to your blog, they can be given a unique appearance by adding a twig for them in this directory, using the naming convention _page\_&lt;&lt;page URL &gt;&gt;.twig_.
 
 ##### 403.twig
 extends: _layouts/default.twig_
