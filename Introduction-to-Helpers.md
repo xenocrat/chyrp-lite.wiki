@@ -106,10 +106,11 @@ Name | Description
 
 Name | Description
 -------- | -----------
-`password_strength()` | Award a numeric score for the strength of a password. `passwordStrength()` is the client-side equivalent.
-`is_url()` | Does the string look like a web URL? `isURL()` is the client-side equivalent.
-`add_scheme()` | Prefixes a URL with a scheme if none was detected. `addScheme()` is the client-side equivalent.
-`is_email()` | Does the string look like an email address? `isEmail()` is the client-side equivalent.
+`password_strength()` | Award a numeric score for the strength of a password. `passwordStrength()` is the JavaScript equivalent.
+`is_url()` | Does the string look like a web URL? `isURL()` is the JavaScript equivalent.
+`add_scheme()` | Prefixes a URL with a scheme if none was detected. `addScheme()` is the JavaScript equivalent.
+`is_ip_address()` | Does the string look like an IP address? `isIpAddress()` is the JavaScript equivalent.
+`is_email()` | Does the string look like an email address? `isEmail()` is the JavaScript equivalent.
 `generate_captcha()` | Generates a captcha form element.
 `check_captcha` | Checks the response to a captcha.
 `get_gravatar()` | Get either a Gravatar URL or complete image tag for a specified email address.
