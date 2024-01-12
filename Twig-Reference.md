@@ -22,9 +22,10 @@ Name | Description
 `paginate()` | Paginate the supplied array.
 `posted()` | Returns a `$_POST` value if set, otherwise returns the supplied fallback value.
 `mailto()` | Returns an obfuscated mailto: URL.
+`icon_img()` | Returns a URL to the requested icon resource.
+`uploaded_search()` | Returns an array of matches, if the visitor has the "edit_post" and "edit_page" privileges.
 `javascripts_nonce()` | Returns a nonce value to enable inline JavaScript with a Content Security Policy.
 `stylesheets_nonce()` | Returns a nonce value to enable inline stylesheets with a Content Security Policy.
-`uploaded_search()` | Returns an array of matches, if the visitor has the "edit_post" and "edit_page" privileges.
 
 Modules may provide functions as callable methods in the form `twig_function_<<name>>()`.
 
