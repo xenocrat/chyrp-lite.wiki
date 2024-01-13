@@ -113,7 +113,6 @@ Name | Description
 `is_email()` | Does the string look like an email address? `isEmail()` is the JavaScript equivalent.
 `generate_captcha()` | Generates a captcha form element.
 `check_captcha` | Checks the response to a captcha.
-`get_gravatar()` | Get either a Gravatar URL or complete image tag for a specified email address.
 
 ## Responding to Requests
 
