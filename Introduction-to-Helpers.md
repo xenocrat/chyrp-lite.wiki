@@ -5,7 +5,7 @@ The file _[helpers.php](https://github.com/xenocrat/chyrp-lite/blob/master/inclu
 Name | Description
 -------- | -----------
 `logged_in()` | Returns whether or not the visitor is logged in.
-`authenticate()` | Generates or validates an authentication token for the session.
+`authenticate()` | Generates an authentication token for the session.
 
 ## Routing
 
