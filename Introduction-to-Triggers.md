@@ -7,7 +7,7 @@ Here is an example of a call:
 
     Trigger::current()->call("runtime");
 
-The return from the call is:
+The return value from the call is:
 1. A concatenated string if all calls return a string, or;
 2. `false` if none of the triggers exist, or;
 3. the most substantial returned value decided by [`oneof()`](Introduction-to-Helpers#variable-manipulation).
