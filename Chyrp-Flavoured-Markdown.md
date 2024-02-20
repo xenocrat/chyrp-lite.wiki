@@ -1,4 +1,4 @@
-Chyrp Lite has its own flavour of [Markdown](https://commonmark.org/help/), the syntax for writing structured documents in plain text. Chyrp-Flavoured Markdown mostly implements Github-Flavored Markdown and extends it with some extra features that make it easier to write blog-style articles.
+Chyrp Lite has its own flavour of [Markdown](https://commonmark.org/help/), the syntax for writing structured documents in plain text. Chyrp-Flavoured Markdown implements most of Github-Flavored Markdown and extends it with some extra features that make it easier to write blog-style articles.
 
 ## Syntax
 
