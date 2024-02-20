@@ -1,4 +1,4 @@
-Chyrp Lite has its own flavour of [Markdown](https://commonmark.org/help/), the syntax for writing structured documents in plain text. Chyrp-Flavoured Markdown extends Github-Flavored Markdown with some extra features that make it easier to write blog-style articles.
+Chyrp Lite has its own flavour of [Markdown](https://commonmark.org/help/), the syntax for writing structured documents in plain text. Chyrp-Flavoured Markdown mostly implements Github-Flavored Markdown and extends it with some extra features that make it easier to write blog-style articles.
 
 ## Syntax
 
@@ -237,7 +237,7 @@ HTML output:
 
 #### Horizontal Rules
 
-A horizontal rule is defined by a line containing 3 or more of the characters `*`, `-`, or `_`.
+A horizontal rule is defined by a line containing 3 or more of the characters `*`, `-`, or `_`. Up to three spaces may precede the characters, and spaces can be intermingled with the characters.
 
 Markdown formatting:
 
@@ -257,7 +257,7 @@ HTML output:
 
 #### Pre-formatted Code Blocks
 
-A pre-formatted code block is defined by a series of lines beginning with 4 or more spaces and surrounded by blank lines, or a series of lines delimited by 4 or more `` ` `` or `~` characters.
+A pre-formatted code block is defined by a series of lines beginning with 4 or more spaces and surrounded by blank lines, or a series of lines delimited by 4 or more `` ` `` or `~` characters. Indented code blocks can contain breaks of multiple blank lines; a line that is not blank and not indented will end the code block.
 
 Markdown formatting:
 
@@ -322,7 +322,7 @@ HTML output:
 
 #### Blockquotes
 
-Blockquotes are defined by a series of lines beginning with the character `>`, followed by at least one space.
+Blockquotes are defined by a series of lines beginning with the character `>`, followed by at least one space. A line not beginning with `> ` will end the blockquote.
 
 Markdown formatting:
 
@@ -340,7 +340,7 @@ HTML output:
 
 #### Asides
 
-Asides are defined by a series of lines beginning with the character `<`, followed by at least one space.
+Asides are defined by a series of lines beginning with the character `<`, followed by at least one space. A line not beginning with `< ` will end the aside.
 
 Markdown formatting:
 
@@ -358,7 +358,7 @@ HTML output:
 
 #### Figures and Captions
 
-Figures are defined by a series of lines beginning with the character `:`, followed by at least one space. Figures can optionally include a caption, which is defined by a series of lines beginning with the characters `::`, followed by at least one space. Captions must be defined at the beginning or end of a figure, otherwise they will be ignored.
+Figures are defined by a series of lines beginning with the character `:`, followed by at least one space. Figures can optionally include a caption, which is defined by a series of lines beginning with the characters `::`, followed by at least one space. Captions must be defined at the beginning or end of a figure, otherwise they will be ignored. A line not beginning with `: ` or `:: ` will end the figure.
 
 Markdown formatting:
 
