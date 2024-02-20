@@ -257,7 +257,7 @@ HTML output:
 
 #### Pre-formatted Code Blocks
 
-A pre-formatted code block is defined by a series of lines beginning with 4 or more spaces and surrounded by blank lines, or a series of lines delimited by 4 or more `` ` `` or `~` characters. Indented code blocks can contain breaks of multiple blank lines; a line that is not blank and not indented will end the code block.
+A pre-formatted code block can be _indented_ or _fenced_. An indented code block is defined by a series of lines beginning with 4 or more spaces and surrounded by blank lines. Indented code blocks can contain breaks of multiple blank lines; a line that is not blank and not indented will end the code block. A fenced code block is defined by a series of lines delimited by 4 or more `` ` `` or `~` characters; the same characters must be used to start and end the block.
 
 Markdown formatting:
 
@@ -265,6 +265,8 @@ Markdown formatting:
 
     This is a code block
     Every line must be indented
+
+    but breaks are allowed
 
 ````
 This is a code block
@@ -279,7 +281,9 @@ HTML output:
 
 ````
 <pre><code>This is a code block
-Every line must be indented</code></pre>
+Every line must be indented
+
+but breaks are allowed</code></pre>
 
 <pre><code>This is a code block</code></pre>
 
