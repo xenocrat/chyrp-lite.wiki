@@ -2,7 +2,7 @@ Chyrp Lite has its own flavour of [Markdown](https://commonmark.org/help/), the 
 
 ## Syntax
 
-The syntax of [Github-Flavored Markdown](https://github.github.com/gfm/) is described in extensive detail. Below is an overview of that specification as implemented by Chyrp-Flavoured Markdown, and a description of the features added to it. The formatting applied to a text document by a Markdown parser can be divided into two broad categories, which are described below: "inline" and "block".
+The syntax of [Github-Flavored Markdown](https://github.github.com/gfm/) is described in extensive detail. Below is an overview of that specification as implemented by Chyrp-Flavoured Markdown, and a description of the features added to it. The formatting applied to a text document by a Markdown parser can be divided into two broad categories, which are described below: __inline__ and __block__.
 
 ### Inline formatting
 
@@ -257,7 +257,7 @@ HTML output:
 
 #### Pre-formatted Code Blocks
 
-A pre-formatted code block can be _indented_ or _fenced_. An indented code block is defined by a series of lines beginning with 4 or more spaces and surrounded by blank lines. Indented code blocks can contain breaks of multiple blank lines; a line that is not blank and not indented will end the code block. A fenced code block is defined by a series of lines delimited by 4 or more `` ` `` or `~` characters; the same characters must be used to start and end the block.
+A pre-formatted code block can be __indented__ or __fenced__. An indented code block is defined by a series of lines beginning with 4 or more spaces and surrounded by blank lines. Indented code blocks can contain breaks of multiple blank lines; a line that is not blank and not indented will end the code block. A fenced code block is defined by a series of lines delimited by 4 or more `` ` `` or `~` characters; the same characters must be used to start and end the block.
 
 Markdown formatting:
 
@@ -292,7 +292,7 @@ but breaks are allowed</code></pre>
 
 #### Unordered and Ordered Lists
 
-A list can be _unordered_ or _ordered_. Unordered lists are defined by a series of lines beginning with the characters `-`, `+`, or `*`, followed by at least one space. Ordered lists are defined by a series of lines beginning with a number followed by `)` or `.`, followed by at least one space. Lists can be _loose_ or _tight_: items in a loose list are separated by blank lines and will be rendered as paragraphs; items in a tight list are not separated by blank lines.
+A list can be __unordered__ or __ordered__. Unordered lists are defined by a series of lines beginning with the characters `-`, `+`, or `*`, followed by at least one space. Ordered lists are defined by a series of lines beginning with a number followed by `)` or `.`, followed by at least one space. Lists can be __loose__ or __tight__: items in a loose list are separated by blank lines and will be rendered as paragraphs; items in a tight list are not separated by blank lines.
 
 Markdown formatting:
 
