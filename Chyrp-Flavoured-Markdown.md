@@ -4,6 +4,14 @@ Chyrp Lite has its own flavour of [Markdown](https://commonmark.org/help/), the 
 
 The syntax of [Github-Flavored Markdown](https://github.github.com/gfm/) is described in extensive detail. Below is an overview of that specification as implemented by Chyrp-Flavoured Markdown, and a description of the features added to it. The formatting applied to a text document by a Markdown parser can be divided into two broad categories, which are described below: __inline__ and __block__.
 
+### Limitations
+
+To be as fast and efficient as possible, Chyrp-Flavoured Markdown is more limited than Github-Flavored Markdown in a few ways:
+1. CFM does not allow leading spaces for most block markers. For example, you cannot specify a block quote with a line beginning `   > `.
+2. CFM allows tabs to be used instead of spaces, but you cannot combine tabs and spaces to achieve a required level of indentation.
+3. CFM does not support "lazy" blockquotes.
+4. CFM does not support link and image definitions that span multiple lines.
+
 ### Inline formatting
 
 Inline elements do not disrupt the flow of text and can be used in almost any location within a Markdown document. Most inline elements can contain other inline elements.
