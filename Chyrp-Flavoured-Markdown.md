@@ -362,7 +362,7 @@ HTML output:
 
 #### HTML
 
-HTML blocks are groups of lines that are treated as raw HTML and rendered without modification. HTML blocks are defined by a line beginning with the character `<`, followed by an opening or closing tag, `!--`, `?`, `!`, or `![CDATA[`. Most but not all HTML block types can interrupt a paragraph with requiring a blank line.
+HTML blocks are groups of lines that are treated as raw HTML and rendered without modification. HTML blocks are defined by a line beginning with the character `<`, followed by an opening or closing tag, `!--`, `?`, `!`, or `![CDATA[`. Most but not all HTML block types can interrupt a paragraph without requiring a blank line.
 
 Markdown formatting:
 
