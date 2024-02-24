@@ -112,7 +112,7 @@ Name | Description
 `is_ip_address()` | Does the string look like an IP address? `isIpAddress()` is the JavaScript equivalent.
 `is_email()` | Does the string look like an email address? `isEmail()` is the JavaScript equivalent.
 `generate_captcha()` | Generates a captcha form element.
-`check_captcha` | Checks the response to a captcha.
+`check_captcha()` | Checks the response to a captcha.
 
 ## Responding to Requests
 
