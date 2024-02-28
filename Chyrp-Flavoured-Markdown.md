@@ -7,9 +7,9 @@ The syntax of [Github-Flavored Markdown](https://github.github.com/gfm/) is desc
 ### Limitations
 
 To be as fast and efficient as possible, Chyrp-Flavoured Markdown is more limited than Github-Flavored Markdown in a few notable ways:
-1. CFM does not allow leading spaces for most block markers.
-2. CFM does not allow you to combine tabs and spaces when indenting text.
-3. CFM does not support "lazy" blockquotes.
+1. It does not allow lines to contain leading spaces before most block markers.
+2. It does not allow you to combine tabs and spaces when indenting text.
+3. It requires blockquotes to begin with `> ` and does not support "lazy" blockquotes.
 
 ### Inline formatting
 
