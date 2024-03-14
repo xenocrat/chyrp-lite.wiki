@@ -111,6 +111,7 @@ Name | Description
 `add_scheme()` | Prefixes a URL with a scheme if none was detected. `addScheme()` is the JavaScript equivalent.
 `is_ip_address()` | Does the string look like an IP address? `isIpAddress()` is the JavaScript equivalent.
 `is_email()` | Does the string look like an email address? `isEmail()` is the JavaScript equivalent.
+`is_datetime_zero()` | Is the string a SQL datetime "zero" variant?
 `generate_captcha()` | Generates a captcha form element.
 `check_captcha()` | Checks the response to a captcha.
 
