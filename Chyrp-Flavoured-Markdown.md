@@ -459,7 +459,7 @@ It tolls for thee.<br>
 </figure>
 
 <figure>
-<img src="URL" alt="description">
+<p><img src="URL" alt="description"></p>
 <figcaption>
 <p>This caption is for a figure containing an image</p>
 </figcaption>
