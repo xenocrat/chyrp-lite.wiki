@@ -418,7 +418,7 @@ Markdown formatting:
 
 : > Therefore, send not to know\
 : > For whom the bell tolls,\
-: > It tolls for thee.\
+: > It tolls for thee.
 :: Figures and captions can contain block and __inline__ formatting
 
 : ![description](URL)
