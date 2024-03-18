@@ -6,10 +6,14 @@ The syntax of [Github-Flavored Markdown](https://github.github.com/gfm/) is desc
 
 ### Limitations
 
-To be as fast and efficient as possible, Chyrp-Flavoured Markdown is more limited than Github-Flavored Markdown in a few notable ways:
+To be as fast and efficient as possible, Chyrp-Flavoured Markdown is more limited than Github-Flavored Markdown.
+
+The most notable limitations are:
 1. It does not allow lines to contain leading spaces before most block markers.
-2. It does not allow you to combine tabs and spaces when indenting text.
-3. It requires blockquotes to begin with `> ` and does not support "lazy" blockquotes.
+2. It does not support text indentation with intermingled tabs and spaces.
+3. It does not allow "lazy" continuation lines in blockquotes or lists.
+4. It does not recognize setext headings that span multiple lines.
+5. It requires blockquote lines to begin with `> ` (with a space character).
 
 ### Inline formatting
 
