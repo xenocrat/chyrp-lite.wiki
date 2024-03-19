@@ -387,6 +387,58 @@ bar
 <p>A new paragraph</p>
 ````
 
+#### Tables
+
+Tables are defined by a single header row with column header cells separated by the character `|`, a delimiter row, and zero or more data rows with data cells separated by `|`. A delimiter row is a row of cells separated by `|`, having as their content only the characters `-` and optionally a leading and/or trailing character `:` to indicate alignment.
+
+Markdown formatting:
+
+````
+| foo | bar |
+| --- | --- |
+| baz | bim |
+
+| abc | def | xyz |
+|:---:|----:|:----|
+| foo | bar | baz |
+
+````
+
+HTML output:
+
+````
+<table>
+<thead>
+<tr>
+<th>foo</th>
+<th>bar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>baz</td>
+<td>bim</td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<thead>
+<tr>
+<th align="center">abc</th>
+<th align="right">def</th>
+<th align="left">xyz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">foo</td>
+<td align="right">bar</td>
+<td align="left">baz</td>
+</tr>
+</tbody>
+</table>
+````
 #### Asides
 
 Asides are defined by a series of lines beginning with the character `<`, followed by at least one space. A line not beginning with `< ` will end the aside.
