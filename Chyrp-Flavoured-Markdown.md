@@ -439,7 +439,7 @@ HTML output:
 ````
 #### Asides
 
-Asides are defined by a series of lines beginning with the character `<`, followed by a space. The space is essential to differentiate between asides and HTML blocks. A line not beginning with `< ` will end the aside.
+Asides are defined by a series of lines beginning with the character `<`, followed by a space. The space following the marker is essential to differentiate between asides and [HTML blocks](#HTML). A line not beginning with `< ` will end the aside.
 
 Markdown formatting:
 
