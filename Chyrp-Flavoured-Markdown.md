@@ -9,11 +9,9 @@ The syntax of [Github-Flavored Markdown](https://github.github.com/gfm/) is desc
 To be as fast and efficient as possible, Chyrp-Flavoured Markdown is more limited than Github-Flavored Markdown.
 
 The most notable limitations are:
-1. It does not allow lines to contain leading spaces before most block markers.
-2. It does not support text indentation with intermingled tabs and spaces.
-3. It does not allow "lazy" continuation lines in blockquotes or lists.
-4. It does not recognize setext headings that span multiple lines.
-5. It requires blockquote lines to begin with `> ` (with a space after the marker).
+1. It does not support indentation with intermingled tabs and spaces.
+2. It does not allow "lazy" continuation lines in blockquotes or lists.
+3. It does not recognize setext headings that span multiple lines.
 
 ### Inline formatting
 
@@ -347,7 +345,7 @@ HTML output:
 
 #### Blockquotes
 
-Blockquotes are defined by a series of lines beginning with the character `>`, followed by at least one space. A line not beginning with `> ` will end the blockquote.
+Blockquotes are defined by a series of lines beginning with the character `>`. A line not beginning with `>` will end the blockquote.
 
 Markdown formatting:
 
@@ -441,7 +439,7 @@ HTML output:
 ````
 #### Asides
 
-Asides are defined by a series of lines beginning with the character `<`, followed by at least one space. A line not beginning with `< ` will end the aside.
+Asides are defined by a series of lines beginning with the character `<`, followed by a space character. The space is essential to differentiate between asides and HTML blocks. A line not beginning with `< ` will end the aside.
 
 Markdown formatting:
 
@@ -459,7 +457,7 @@ HTML output:
 
 #### Figures and Captions
 
-Figures are defined by a series of lines beginning with the character `:`, followed by at least one space. Figures can optionally include a caption, which is defined by a series of lines beginning with the characters `::`, followed by at least one space. Captions must be defined at the beginning or end of a figure, otherwise they will be ignored. A line not beginning with `: ` or `:: ` will end the figure.
+Figures are defined by a series of lines beginning with the character `:`. Figures can optionally include a caption, which is defined by a series of lines beginning with the characters `::`. Captions must be defined at the beginning or end of a figure, otherwise they will be ignored. A line not beginning with `:` or `::` will end the figure.
 
 Markdown formatting:
 
@@ -524,7 +522,7 @@ It tolls for thee.<br>
 
 #### Footnotes
 
-Footnotes are defined by a line beginning with the characters `[^`, followed by an author-defined label, followed by the characters `]:`, followed by a series of non-blank lines of footnote content.
+Footnotes are defined by a line beginning with the characters `[^`, followed by an author-defined label, followed by the characters `]:`, followed by a series of lines defining one or more blocks of footnote content.
 
 Footnote references are defined by the characters `[^`, followed by the footnote label, followed by the character `]`.
 
