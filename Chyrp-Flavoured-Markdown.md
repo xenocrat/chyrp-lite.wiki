@@ -9,9 +9,9 @@ The syntax of [Github-Flavored Markdown](https://github.github.com/gfm/) is desc
 To be as fast and efficient as possible, Chyrp-Flavoured Markdown is more limited than Github-Flavored Markdown.
 
 The most notable limitations are:
-1. It does not support indentation with intermingled tabs and spaces.
-2. It does not allow "lazy" continuation lines in blockquotes or lists.
-3. It does not recognize setext headings that span multiple lines.
+1. It does not support indentation with intermingled tabs and spaces;
+2. It does not recognize setext headings that span multiple lines;
+3. It does not allow "lazy" continuation lines in blockquotes or lists.
 
 ### Inline formatting
 
