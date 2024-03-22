@@ -81,6 +81,7 @@ Language | Translates all bundled components?
 -------- | -----------
 Arabic | No
 Dutch | Yes
+French | No
 German | Yes
 Italian | Yes
 Korean | No
