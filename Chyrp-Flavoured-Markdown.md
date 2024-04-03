@@ -522,7 +522,7 @@ It tolls for thee.<br>
 
 #### Footnotes
 
-Footnotes are defined by a line beginning with the characters `[^`, followed by an author-defined label, followed by the characters `]:`, followed by a series of lines defining one or more blocks of footnote content.
+Footnotes are defined by a line beginning with the characters `[^`, followed by an author-defined label, followed by the characters `]:`, followed by a series of lines defining one or more blocks of footnote content. Footnote content can optionally be indented up to the same width as the footnote marker. Two blank lines will end the current list of footnote definitions; this rule allows footnotes to contain multiple paragraphs.
 
 Footnote references are defined by the characters `[^`, followed by the footnote label, followed by the character `]`.
 
@@ -535,6 +535,7 @@ A *simple* footnote[^1] reference, and one with a label.[^label] Labels can be a
 with multiple lines.
 [^1]: The *first* footnote, with [inline](https://example.org/) formatting.
 [^✳&|^"]: Any characters are allowed.
+
 
 Footnotes can be defined out of order (both where they're called and defined).
 Block elements such as headers, lists, and quotes can contain footnotes,
