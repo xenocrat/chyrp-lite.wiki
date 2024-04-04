@@ -109,7 +109,6 @@ Name | Description
 `password_strength()` | Award a numeric score for the strength of a password. `passwordStrength()` is the JavaScript equivalent.
 `is_url()` | Does the string look like a web URL? `isURL()` is the JavaScript equivalent.
 `add_scheme()` | Prefixes a URL with a scheme if none was detected. `addScheme()` is the JavaScript equivalent.
-`is_ip_address()` | Does the string look like an IP address? `isIpAddress()` is the JavaScript equivalent.
 `is_email()` | Does the string look like an email address? `isEmail()` is the JavaScript equivalent.
 `is_datetime_zero()` | Is the string a SQL datetime "zero" variant?
 `generate_captcha()` | Generates a captcha form element.
