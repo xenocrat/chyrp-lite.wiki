@@ -110,6 +110,7 @@ Name | Description
 `is_url()` | Does the string look like a web URL? `isURL()` is the JavaScript equivalent.
 `add_scheme()` | Prefixes a URL with a scheme if none was detected. `addScheme()` is the JavaScript equivalent.
 `is_email()` | Does the string look like an email address? `isEmail()` is the JavaScript equivalent.
+`is_unsafe_ip()` | Is the string a private or reserved IP address?
 `is_datetime_zero()` | Is the string a SQL datetime "zero" variant?
 `generate_captcha()` | Generates a captcha form element.
 `check_captcha()` | Checks the response to a captcha.
