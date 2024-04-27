@@ -38,7 +38,7 @@ Now we have everything in place, it's time to install Chyrp Lite.
 If all goes well, you have a blog! Next we'll visit your site and log in to the administration console.
 
 ## Using Your Blog
-Click the button __Take me to my site!__ and your blog's index will load in the web browser. It's looking a little sparse right now. The default theme, [_Blossom_](Theme-Gallery#blossom), provides a sidebar on the page with a __Log in__ option.
+Click the button __Take me to my site!__ and your blog's index will load in the web browser. It's looking a little sparse right now. The default theme, Blossom, provides a sidebar on the page with a __Log in__ option.
 
 1. Click the __Log in__ hyperlink to be taken to a log-in page.
 2. Enter the admin username and password you set up on the install page.
