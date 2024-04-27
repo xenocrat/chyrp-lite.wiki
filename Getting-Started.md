@@ -1,8 +1,9 @@
 ## Requirements
 
-* [PHP 8.0+](https://www.php.net/supported-versions.php) with default extensions ([Session](https://www.php.net/manual/en/book.session.php), [JSON](https://www.php.net/manual/en/book.json.php), [Ctype](https://www.php.net/manual/en/book.ctype.php), [libxml](https://www.php.net/manual/en/book.libxml.php), [SimpleXML](https://www.php.net/manual/en/book.simplexml.php))
+* [PHP 8.0+](https://www.php.net/supported-versions.php) with default extensions (Session, JSON, Ctype, Filter, libxml, SimpleXML)
 * [Multibyte String](https://www.php.net/manual/en/book.mbstring.php)
 * [PDO](https://www.php.net/manual/en/book.pdo.php)
+* [cURL](https://www.php.net/manual/en/book.curl.php)
 * MySQL 5.7+
 * SQLite 3+
 * PostgreSQL 10+
