@@ -277,13 +277,13 @@ Markdown formatting:
 
     but breaks are allowed
 
-````
+```
 This is a code block
-````
+```
 
-~~~~
+~~~
 This is a code block
-~~~~
+~~~
 `````
 
 HTML output:
