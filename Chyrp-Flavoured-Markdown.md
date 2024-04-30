@@ -266,7 +266,7 @@ HTML output:
 
 #### Pre-formatted Code Blocks
 
-A pre-formatted code block can be __indented__ or __fenced__. An indented code block is defined by a series of lines beginning with 4 or more spaces and surrounded by blank lines. Indented code blocks can contain breaks of multiple blank lines; a line that is not blank and not indented will end the code block. A fenced code block is defined by a series of lines delimited by 4 or more `` ` `` or `~` characters; the same characters must be used to start and end the block.
+A pre-formatted code block can be __indented__ or __fenced__. An indented code block is defined by a series of lines beginning with 4 or more spaces and surrounded by blank lines. Indented code blocks can contain breaks of multiple blank lines; a line that is not blank and not indented will end the code block. A fenced code block is defined by a series of lines delimited by 3 or more `` ` `` or `~` characters; the same characters must be used to start and end the block.
 
 Markdown formatting:
 
