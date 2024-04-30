@@ -345,12 +345,16 @@ HTML output:
 
 #### Blockquotes
 
-Blockquotes are defined by a series of lines beginning with the character `>`. A line not beginning with `>` will end the blockquote.
+A blockquote can be __indented__ or __fenced__. An indented blockquote is defined by a series of lines beginning with the character `>`. A line not beginning with `>` will end the blockquote. A fenced blockquote is defined by a series of lines delimited by 3 or more `>` characters; at least as many characters must be used to end the block as were used to start it.
 
 Markdown formatting:
 
 ````
 > This is a blockquote
+
+>>>
+This is a fenced blockquote
+>>>
 ````
 
 HTML output:
@@ -358,6 +362,10 @@ HTML output:
 ````
 <blockquote>
 <p>This is a blockquote</p>
+</blockquote>
+
+<blockquote>
+<p>This is a fenced blockquote</p>
 </blockquote>
 ````
 
@@ -439,12 +447,16 @@ HTML output:
 ````
 #### Asides
 
-Asides are defined by a series of lines beginning with the character `<`, followed by a space. The space following the marker is essential to differentiate between asides and [HTML blocks](#html). A line not beginning with `< ` will end the aside.
+An aside can be __indented__ or __fenced__. An indented aside is defined by a series of lines beginning with the character `<`, followed by a space. The space following the marker is essential to differentiate between asides and [HTML blocks](#html). A line not beginning with `< ` will end the aside. A fenced aside is defined by a series of lines delimited by 3 or more `<` characters; at least as many characters must be used to end the block as were used to start it.
 
 Markdown formatting:
 
 ````
 < This is an aside, otherwise known as a call-out
+
+<<<
+This is a fenced aside
+<<<
 ````
 
 HTML output:
@@ -452,6 +464,10 @@ HTML output:
 ````
 <aside>
 <p>This is an aside, otherwise known as a call-out</p>
+</aside>
+
+<aside>
+<p>This is a fenced aside</p>
 </aside>
 ````
 
