@@ -29,7 +29,7 @@ If you are creating a blog theme, you do not need to supply a domain name to the
 This filter passes your text string through the translation engine and based on the value of `number` decides if a singular or plural variation of the string is appropriate. The return value is one of: translated singular string or translated plural string (if a translation file has been loaded for your domain), original singular string, original plural string.
 
 ##### {{ "string" | format(value) }}
-This filter does `sprintf()`formatting using a single supplied `value`. Twig does not have a direct counterpart to the [`_f()`](#_fstring-args-domain) helper function but equivalent functionality is possible by stacking filters together, for example:
+This filter does `sprintf()`formatting using the supplied `value` or multiple comma-separated values. Twig does not have a direct counterpart to the [`_f()`](#_fstring-args-domain) helper function but equivalent functionality is possible by stacking filters together, for example:
 
     {{ "foo %s baz" | translate | format("bar") }}
 
