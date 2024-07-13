@@ -49,4 +49,4 @@ Variable | Description
 `POST` | POST parameters sent by the web browser when the page was requested.
 `sql_queries`| Total number of SQL database queries to complete this page request.
 `sql_debug`| Array of the SQL database queries made during this page request.
-`reason` | Often defined and contains an error message if an expected variable is missing.
+`reason` | Defined and contains an error message if a 404 or 403 is encountered.
