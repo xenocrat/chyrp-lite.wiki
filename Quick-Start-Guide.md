@@ -25,6 +25,8 @@ Open your favourite desktop or mobile web browser. In your browser's address bar
 
 [![A screenshot of Chyrp Lite's super simple installer](images/install.png)](images/install.png)
 
+The _Chyrp URL_ is the base URL for your site. The installer will attempt to guess and pre-fill the correct base URL from the current server details and the path you are using to access it, but you can edit this. Make sure your site is actually accessible at the Chyrp URL you enter, or your installation will be broken.
+
 If Chyrp Lite discovers problems that will prevent installation, they will be reported at the top of this page. For each problem, Chyrp Lite might suggest a remedy; perform the actions and then reload this web page in your browser until Chyrp Lite has no more complaints. For example, if you are asked to [`CHMOD`](http://en.wikipedia.org/wiki/Chmod) a directory, this means you must adjust the permissions for that directory.
 
 Now we have everything in place, it's time to install Chyrp Lite.
