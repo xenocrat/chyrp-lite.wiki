@@ -11,7 +11,7 @@ The the configuration snippet named _include.conf_ contains the directives neces
 
     server {
         #...
-        include filesystem/path/to/chyrp/include.conf;
+        include filesystem/path/to/include.conf;
         #...
     }
 
@@ -20,7 +20,7 @@ The the configuration snippet named _caddyfile_ contains the directives necessar
 
     example.com {
         #...
-        import filesystem/path/to/chyrp/caddyfile
+        import filesystem/path/to/caddyfile
         #...
     }
 
