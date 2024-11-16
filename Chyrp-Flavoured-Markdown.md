@@ -165,6 +165,22 @@ HTML output:
 <img src="URL" alt="description">
 ````
 
+Optionally, the intrinsic image dimensions can also be specified as integers between 1 and 999999999.
+
+Markdown formatting:
+
+````
+![description](URL){320}
+![description](URL){320:240}
+````
+
+HTML output:
+
+````
+<img src="URL" width="320" alt="description">
+<img src="URL" width="320" height="240" alt="description">
+````
+
 ### Block formatting
 
 Block elements are the containers for the flow of text in a Markdown document. Only some block elements can contain other block elements, but almost all block elements can contain inline elements.
