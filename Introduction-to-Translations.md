@@ -1,4 +1,4 @@
-Chyrp Lite uses PHP's [gettext](http://php.net/manual/en/book.gettext.php) extension (where available, and its own gettext shim on Windows servers) to translate all the text it displays to visitors. If you would like to create a translation for Chyrp Lite, you can use the template files provided with each release to do a translation using any gettext-compatible software such as [Poedit](http://poedit.net).
+Chyrp Lite uses its own shim for PHP's [gettext](http://php.net/manual/en/book.gettext.php) extension to translate the text it displays to visitors. If you would like to create a translation for Chyrp Lite, you can use the template files provided with each release to do a translation using any gettext-compatible software such as [Poedit](http://poedit.net).
 
 Two things are needed for translations to work:
 1. Your server must have support files installed for your choice of locale.
