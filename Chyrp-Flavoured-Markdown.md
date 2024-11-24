@@ -149,9 +149,9 @@ HTML output:
 This is a hyperlink <a href="URL">title</a> in the text
 ````
 
-#### Images
+#### Images, Video and Audio
 
-Images are defined by the `!` character, followed by a description contained within `[]`, followed by a URL contained within `()`.
+Embedded images, video and audio are defined by the `!` character, followed by a description contained within `[]`, followed by a URL contained within `()`.
 
 Markdown formatting:
 
@@ -165,7 +165,7 @@ HTML output:
 <img src="URL" alt="description">
 ````
 
-Optionally, the intrinsic image dimensions can also be specified as integers between 1 and 999999999.
+Optionally, the intrinsic media dimensions can also be specified as integers between 1 and 999999999.
 
 Markdown formatting:
 
