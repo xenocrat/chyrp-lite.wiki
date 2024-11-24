@@ -46,7 +46,6 @@ Name | Description
 -------- | -----------
 `fallback()` | Sets the supplied variable if it is not already set.
 `oneof()` | Returns a value from the supplied set of arguments.
-`derezz()` | Strips tags from the supplied variable and tests it for emptiness.
 `token()` | Salt and hash a unique token using the supplied data.
 `crc24()` | Performs a 24-bit cyclic redundancy check.
 `slug()` | Generates a random slug value for posts and pages.
@@ -70,6 +69,7 @@ Name | Description
 `fix()` | Neutralizes HTML and quotes in strings for display.
 `unfix()` | Undoes neutralization of HTML and quotes in strings.
 `sanitize()` | Sanitizes a string of troublesome characters, typically for use in URLs.
+`sanitize_db_string()` | Purifies and trims a string for a database column.
 `sanitize_html()` | Sanitize HTML to disable scripts and obnoxious attributes.
 
 ## Remote Fetches
