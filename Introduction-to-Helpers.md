@@ -70,7 +70,7 @@ Name | Description
 `unfix()` | Undoes neutralization of HTML and quotes in strings.
 `sanitize()` | Sanitizes a string of troublesome characters, typically for use in URLs.
 `sanitize_db_string()` | Purifies and trims a string for a database column.
-`sanitize_html()` | Sanitize HTML to disable scripts and obnoxious attributes.
+`sanitize_html()` | Sanitizes HTML to disable styles, scripts, and most attributes.
 
 ## Remote Fetches
 
