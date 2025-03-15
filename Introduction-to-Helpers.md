@@ -6,6 +6,7 @@ Name | Description
 -------- | -----------
 `logged_in()` | Returns whether or not the visitor is logged in.
 `authenticate()` | Generates an authentication token for the session.
+`generate_UUIDv4()` | Returns a Universally Unique Identifier (UUID) v4 string.
 
 ## Routing
 
@@ -63,6 +64,7 @@ Name | Description
 `normalize()` | Attempts to normalize all newlines and whitespace into single spaces.
 `camelize()` | Converts a string to camel-case.
 `decamelize()` | Undoes camel-case conversion.
+`explode_clean()` | Explodes a string and cleans the resulting array.
 `truncate()` | Truncates a string to the requested number of characters or less.
 `markdown()` | Implements the Markdown content parsing filter.
 `emote()` | Converts emoticons to Unicode emoji HTML entities.
