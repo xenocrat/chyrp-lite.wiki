@@ -5,7 +5,8 @@ The bare minimum required to make a functioning module is this: a sub-directory 
 
     <?php
         class MyAwesomeModule extends Modules {
-            public function user_logged_in() {
+            public function user_logged_in(
+            ) {
                 Flash::notice(__("Hello!", "my_awesome_module"));
             }
         }
