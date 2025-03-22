@@ -51,3 +51,7 @@ Here is the default set of permissions.
 - Delete Groups
 - Import Content
 - Export Content
+- View Uploads
+- Add Uploads
+- Edit Uploads
+- Delete Uploads
