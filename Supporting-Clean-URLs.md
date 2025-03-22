@@ -1,4 +1,4 @@
-If you want to give your blog prettier URLs, you can enable "Clean URLs" on the Route Settings page of the administration console. Chyrp Lite supports clean URLs on the Apache, Caddy 2, Lighttpd, and Nginx web servers.
+If you want to give your blog prettier URLs, you can enable "Clean URLs" in the the administration console. Chyrp Lite supports clean URLs on the Apache, Caddy 2, Lighttpd, and Nginx web servers.
 
 ## Enabling Clean URLs
 Before enabling clean URLs, download a Zip archive containing the necessary rewrite files using the link on the __Route Settings__ page of the administration console. Unzip the files and then install the relevant rewrite support for your web server before you enable clean URLs:
