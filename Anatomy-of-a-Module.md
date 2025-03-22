@@ -5,11 +5,16 @@ Modules primarily interact with the Chyrp Lite environment by providing methods 
     class CamelizedFolderName extends Modules {
         # Camelization accepts hyphens and underscores: foo-bar and foo_bar
     
-        public function this_is_a_callback($arg) {
+        public function this_is_a_callback(
+            $arg
+        ) {
             # Do your thing
         }
     
-        public function this_is_a_filter($target, $arg) {
+        public function this_is_a_filter(
+            $target,
+            $arg
+        ) {
             # Do your thing to $target
             return $target;
             # You may also take $target by reference and not have to return it.
@@ -42,13 +47,15 @@ This function is used for registering a [trigger](Introduction-to-Triggers) resp
 
 A typical use of this function is ensuring your module's trigger responder is called before another:
 
-    function __init() {
+    function __init(
+    ) {
         $this->setPriority("markup_post_text", 8);
     }
 
 ##### $this->addAlias()
 This function is used for registering a [trigger](Introduction-to-Triggers) responder using a different function name in your module. The optional third parameter is the numeric priority for your trigger responder; the default is 10.
 
-    function __init() {
+    function __init(
+    ) {
         $this->addAlias("markup_post_text", "foo_bar", 10);
     }
