@@ -1,23 +1,32 @@
 Feathers enable Chyrp Lite to render different types of content in blog posts. Feathers are simply a class that extends the __Feathers__ class and implements the __Feather__ interface, named after the file and its containing directory (using [camelization](Introduction-to-Helpers#string-manipulation) rules).
 
     class CamelizedFolderName extends Feathers implements Feather {
-        public function submit() {
+        public function submit(
+        ) {
             # Handles post submitting.
         }
 
-        public function update($post) {
+        public function update(
+            $post
+        ) {
             # Handles updating a post.
         }
 
-        public function title($post) {
+        public function title(
+            $post
+        ) {
             # Returns the appropriate source to be treated as a "title" of a post.
         }
 
-        public function excerpt($post) {
+        public function excerpt(
+            $post
+        ) {
             # Returns the appropriate source, unmodified, to be used as an excerpt of a post.
         }
 
-        public function feed_content($post) {
+        public function feed_content(
+            $post
+        ) {
             # Returns the appropriate content for a feed.
         }
     }
@@ -61,7 +70,8 @@ The __Feathers__ class provides a few functions intended to be used in `__constr
 This sets a field for your feather, for use on Write/Edit pages.
 
     function __init() {
-            $this->setField(array(
+        $this->setField(
+            array(
                 # The name of the post attribute.
                 "attr" => "body",
     
@@ -94,7 +104,8 @@ This sets a field for your feather, for use on Write/Edit pages.
                          "selected" => true
                      )
                 )
-            ));
+            )
+        );
     }
 
 ##### $this->setFilter()
