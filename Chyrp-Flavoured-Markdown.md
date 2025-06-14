@@ -1,17 +1,16 @@
-Chyrp Lite has its own flavour of [Markdown](https://commonmark.org/help/), the syntax for writing structured documents in plain text. Chyrp-Flavoured Markdown implements most of Github-Flavored Markdown and extends it with some extra features that make it easier to write blog-style articles.
+Chyrp Lite has its own flavour of [Markdown](https://commonmark.org/help/), the syntax for writing structured documents in plain text. Chyrp-Flavoured Markdown (CFM) implements most of Github-Flavored Markdown and extends it with some extra features that make it easier to write blog-style articles.
 
 ## Syntax
 
-The syntax of [Github-Flavored Markdown](https://github.github.com/gfm/) is described in extensive detail. Below is an overview of that specification as implemented by Chyrp-Flavoured Markdown, and a description of the features added to it. The formatting applied to a text document by a Markdown parser can be divided into two broad categories, which are described below: __inline__ and __block__.
+The syntax of [Github-Flavored Markdown](https://github.github.com/gfm/) (GFM) is described in extensive detail. Below is an overview of that specification as implemented by CFM, and a description of the features added to it. The formatting applied to a text document by a Markdown parser can be divided into two broad categories, which are described below: __inline__ and __block__.
 
 ### Limitations
 
-To be as fast and efficient as possible, Chyrp-Flavoured Markdown is more limited than Github-Flavored Markdown.
+To be as fast and efficient as possible, CFM is more limited than GFM.
 
 The most notable limitations are:
 1. It does not support indentation with intermingled tabs and spaces;
-2. It does not recognize setext headings that span multiple lines;
-3. It does not allow "lazy" continuation lines in blockquotes or lists.
+2. It does not allow "lazy" continuation lines in blockquotes or lists.
 
 ### Inline formatting
 
