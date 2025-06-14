@@ -2,7 +2,7 @@ Chyrp Lite has its own flavour of [Markdown](https://commonmark.org/help/), the 
 
 ## Syntax
 
-The syntax of [Github-Flavored Markdown](https://github.github.com/gfm/) (GFM) is described in extensive detail. Below is an overview of that specification as implemented by CFM, and a description of the features added to it. The formatting applied to a text document by a Markdown parser can be divided into two broad categories, which are described below: __inline__ and __block__.
+The syntax of [Github-Flavored Markdown](https://github.github.com/gfm/) (GFM) is described in extensive detail. Below is an overview of GFM as implemented by CFM, and a description of the features added to it. The formatting applied to a text document by a Markdown parser can be divided into two broad categories, which are described below: __inline__ and __block__.
 
 ### Limitations
 
