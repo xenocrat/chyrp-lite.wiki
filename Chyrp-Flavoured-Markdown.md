@@ -9,7 +9,7 @@ The syntax of [Github-Flavored Markdown](https://github.github.com/gfm/) (GFM) i
 To be as fast and efficient as possible, CFM is more limited than GFM.
 
 The most notable limitations are:
-1. It does not support indentation with intermingled tabs and spaces;
+1. It has limited support for indentation with mixed spaces and tabs;
 2. It does not allow "lazy" continuation lines in blockquotes or lists.
 
 ### Inline formatting
