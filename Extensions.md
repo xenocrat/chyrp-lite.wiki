@@ -69,6 +69,7 @@ Mentionable | Register webmentions from blogs that link to yours.
 
 Name | Description
 -------- | -----------
+Akarui | A cheerful theme for Chyrp Lite.
 Blossom | The default theme provided with Chyrp Lite.
 Sparrow | An unobtrusive tumbleblog theme.
 Topaz | A minimalist responsive theme.
