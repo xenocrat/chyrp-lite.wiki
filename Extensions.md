@@ -85,4 +85,5 @@ French | No
 German | Yes
 Italian | Yes
 Korean | No
+Polish | Yes
 Simplified Chinese | Yes
