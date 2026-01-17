@@ -18,7 +18,7 @@ Chyrp Lite does not track the ownership of uploaded files. A file uploaded by a 
 
 Uploaded files are not protected from unauthorized visitor access; this allows Chyrp Lite to cache these files very aggressively, thus reducing the amount of data that has to be transmitted for each visitor request. In a default installation of Chyrp Lite, the only protection that prevents unauthorized access of uploaded files is "security by obscurity", which means that a visitor would have to guess the name of a file to be able to access it.
 
-If you do want to secure uploaded files, Chyrp Lite provides the following [trigger](Introduction-to-Triggers) call and filter to enable this:
+If you do want to secure uploaded files, Chyrp Lite provides the following [triggers](Introduction-to-Triggers) to enable this:
 
 Trigger Name      | Type   | Description
 ----------------- | ------ | -----------
@@ -34,38 +34,40 @@ If you enable a module and don't see the additional features you expected, the f
 
 ## Default permissions set
 
-Here is the default set of permissions.
+Here is the default set of permissions for user groups.
 
-- Change Settings
-- Toggle Extensions
-- View Site
-- View Private Posts
-- View Scheduled Posts
-- View Drafts
-- View Own Drafts
-- Add Posts
-- Add Drafts
-- Edit Posts
-- Edit Drafts
-- Edit Own Posts
-- Edit Own Drafts
-- Delete Posts
-- Delete Drafts
-- Delete Own Posts
-- Delete Own Drafts
-- View Pages
-- Add Pages
-- Edit Pages
-- Delete Pages
-- Add Users
-- Edit Users
-- Delete Users
-- Add Groups
-- Edit Groups
-- Delete Groups
-- Import Content
-- Export Content
-- View Uploads
-- Add Uploads
-- Edit Uploads
-- Delete Uploads
+Permission            | Description
+--------------------- | -----------
+ Change Settings      | Can the user change settings in the administration console?
+ Toggle Extensions    | Can the user enable and disable modules, feathers, and themes?
+ View Site            | Can the user view the blog?
+ View Private Posts   | Can the user view private posts created by any user?
+ View Scheduled Posts | Can the user view scheduled posts created by any user?
+ View Drafts          | Can the user view draft posts created by any user?
+ View Own Drafts      | Can the user view their own draft blog posts?
+ Add Posts            | Can the user create posts and publish them?
+ Add Drafts           | Can the user create posts and save them as drafts?
+ Edit Posts           | Can the user edit posts created by any user?
+ Edit Drafts          | Can the user edit drafts created by any user?
+ Edit Own Posts       | Can the user edit their own posts?
+ Edit Own Drafts      | Can the user edit the own drafts?
+ Delete Posts         | Can the user delete posts created by any user?
+ Delete Drafts        | Can the user delete drafts created by any user?
+ Delete Own Posts     | Can the user delete their own posts?
+ Delete Own Drafts    | Can the user delete their own drafts?
+ View Pages           | Can the user view pages?
+ Add Pages            | Can the user add pages?
+ Edit Pages           | Can the user edit pages created by any user?
+ Delete Pages         | Can the user delete pages created by any user?
+ Add Users            | Can the user add new users?
+ Edit Users           | Can the user edit user details?
+ Delete Users         | Can the user delete users?
+ Add Groups           | Can the user add groups?
+ Edit Groups          | Can the user edit group details and permissions?
+ Delete Groups        | Can the user delete groups?
+ Import Content       | Can the user import posts, pages, users, groups, and upload files in bulk?
+ Export Content       | Can the user export posts, pages, users, groups, and a manifest of uploaded files?
+ View Uploads         | Can the user view files uploaded by any user?
+ Add Uploads          | Can the user upload files? This permission is __not__ needed to use file inputs in Feathers. 
+ Edit Uploads         | Can the user replace uploaded files?
+ Delete Uploads       | Can the user delete uploaded files?
