@@ -12,6 +12,20 @@ All visitors to your blog who have not logged in are assigned to the guest group
 
 As well as the status options of draft, public, private, and scheduled, a post can be set to a status that makes it visible only to a specific group of users. When writing or editing a post, the status selector will list all your currently configured user groups as options for your target audience.
 
+## Uploads
+
+Chyrp Lite does not track the ownership of uploaded files. A file uploaded by a user can be viewed in the administration console and added to blog posts and pages by all users with the __View Uploads__ permission.
+
+Uploaded files are not protected from unauthorized visitor access; this allows Chyrp Lite to cache these files very aggressively, thus reducing the amount of data that has to be transmitted for each visitor request. In a default installation of Chyrp Lite, the only protection that prevents unauthorized access of uploaded files is "security by obscurity", which means that a visitor would have to guess the name of a file to be able to access it.
+
+If you do want to secure uploaded files, Chyrp Lite provides the following [trigger](Introduction-to-Triggers) call and filter to enable this:
+
+Trigger Name      | Type   | Description
+----------------- | ------ | -----------
+`uploaded`        | Filter | Allows the access URL for an uploaded file to be modified at runtime.
+`serve_thumbnail` | Call   | Called before an image file is served in _thumbnail.php_.
+`serve_download`  | Call   | Called before a file download is served in _download.php_.
+
 ## What about modules?
 
 Modules have no way to tell which groups of users you've created that you want to be treated as administrators, so when a module adds some new permissions you must grant those permissions manually to the groups that need them. A module that adds permissions will usually remind you to update the permission settings for each group when it is enabled.
