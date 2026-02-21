@@ -30,7 +30,7 @@ Trigger Name      | Type   | Description
 
 Modules have no way to tell which groups of users you've created that you want to be treated as administrators, so when a module adds some new permissions you must grant those permissions manually to the groups that need them. A module that adds permissions will usually remind you to update the permission settings for each group when it is enabled.
 
-If you enable a module and don't see the additional features you expected, the first troubleshooting step is to check if there are new permissions to be granted to your groups. For example, enabling the Comments module adds several new permissions, some of which you probably want many of your visitors to have ("Add Comment", "Edit Own Comments") and some you want only a trusted few to have ("Edit Comments", "Delete Comments").
+If you enable a module and don't see the additional features you expected, the first troubleshooting step is to check if there are new permissions to be granted to your groups. For example, enabling the Comments module adds several new permissions, some of which you probably want many of your visitors to have (__Add Comment__, __Edit Own Comments__) and some you want only a trusted few to have (__Edit Comments__, __Delete Comments__).
 
 ## Default permissions set
 
@@ -68,6 +68,6 @@ Permission            | Description
  Import Content       | Can the user import posts, pages, users, groups, and upload files in bulk?
  Export Content       | Can the user export posts, pages, users, groups, and a manifest of uploaded files?
  View Uploads         | Can the user view files uploaded by any user? This permission is __not__ needed to access uploaded files when viewing posts or pages.
- Add Uploads          | Can the user upload files? This permission is __not__ needed to use file inputs in Feathers. 
+ Add Uploads          | Can the user upload files? This permission is __not__ needed to use the basic HTML file inputs provided by Feathers. 
  Edit Uploads         | Can the user replace uploaded files?
  Delete Uploads       | Can the user delete uploaded files?
