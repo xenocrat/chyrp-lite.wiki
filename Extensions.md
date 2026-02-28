@@ -51,6 +51,7 @@ Cacher | Caches pages, drastically reducing server load.
 Cascade | Adds ajax-powered infinite scrolling to your blog.
 Categorize | Categorize your posts.
 Comments | Adds commenting functionality to your posts, with webmention support.
+Content Security Policy | Adds a strict `Content-Security-Policy` header to the blog.
 Easy Embed | Embed a video in your blog content by pasting its URL surrounded by `<!--` and `-->`.
 Syntax Highlighting | Adds syntax highlighting to nested `<pre><code>` blocks.
 Lightbox | A lightbox for your images.
