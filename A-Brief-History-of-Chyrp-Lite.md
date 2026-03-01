@@ -4,4 +4,4 @@ The project attracted an enthusiastic community of users over the next several y
 
 In November 2010 Arian became the lead developer of Chyrp with Alex's blessing and he restarted development. However by 2014 development progress had faltered once more. A contributor to Chyrp, Daniel Pimley (that's me!) decided to fork and continue the project.
 
-My intention was to emphasise the efficiency and leanness at the heart of Chyrp, and so I named my project Chyrp Lite. The project is focused on maintaining a simple, reliable, extensible blogging platform that respects web standards and is well suited to a typical shared hosting environment.
+My intention was to emphasise the efficiency and leanness at the heart of Chyrp, and so I named my project Chyrp Lite. The project is focused on maintaining a simple, reliable, extensible blogging engine that respects web standards and is well suited to a typical shared hosting environment.
