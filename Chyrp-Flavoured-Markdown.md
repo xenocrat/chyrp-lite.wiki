@@ -9,8 +9,9 @@ The syntax of [Github-Flavored Markdown](https://github.github.com/gfm/) (GFM) i
 To be as fast and efficient as possible, CFM is more limited than GFM.
 
 The most notable limitations are:
-1. It does not fully implement delimeter flanking rules for em/strong;
-2. It does not allow "lazy" continuation lines in blockquotes or lists.
+1. It does not fully implement delimeter flanking rules for emphasis and strong;
+2. It does not fully implement lazy continuation rules for blockquotes and lists;
+3. It implements a modified loose list rule that renders loose lists more often.
 
 ### Inline formatting
 
