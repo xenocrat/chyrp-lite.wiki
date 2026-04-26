@@ -9,9 +9,9 @@ The syntax of [Github-Flavored Markdown](https://github.github.com/gfm/) (GFM) i
 To be as fast and efficient as possible, CFM is more limited than GFM.
 
 The most notable limitations are:
-1. It does not fully implement delimeter flanking rules for emphasis and strong;
+1. It does not fully implement nesting and flanking rules for emphasis and strong;
 2. It does not fully implement lazy continuation rules for blockquotes and lists;
-3. It implements a modified loose list rule that renders loose lists more often.
+3. It implements a modified loose list rule that renders loose lists in more cases.
 
 ### Inline formatting
 
@@ -55,34 +55,34 @@ This text has <em>emphasis</em>
 
 #### Citations
 
-A citation is delimited by the opening characters `*_` and the closing characters `_*`.
+A citation is delimited by the opening character `*` followed `_` one or more times, and the closing character `_` one or more times, followed by `*`.
 
 Markdown formatting:
 
 ````
-This is a *_citation_*
+This is a *_citation_* and so *__is this__*
 ````
 
 HTML output:
 
 ````
-This is a <cite>citation</cite>
+This is a <cite>citation</cite> and so <cite>is this</cite>
 ````
 
 #### Strikethrough
 
-Struck through text is delimited by the characters `~~`.
+Struck through text is delimited by two or more `~` characters.
 
 Markdown formatting:
 
 ````
-This text has a ~~strikethrough~~
+This text has a ~~strikethrough~~ and so ~~~is this~~~
 ````
 
 HTML output:
 
 ````
-This text has a <del>strikethrough</del>
+This text has a <del>strikethrough</del> and so <del>is this</del>
 ````
 
 #### Inline Code
@@ -103,23 +103,23 @@ This is <code>inline code</code> and so is <code>this</code>
 
 #### Highlighting
 
-Highlighted text is delimited by the characters `==`.
+Highlighted text is delimited by two or more `=` characters.
 
 Markdown formatting:
 
 ````
-This text has a ==highlight==
+This text has a ==highlight== and so ===has this===
 ````
 
 HTML output:
 
 ````
-This text has a <mark>highlight</mark>
+This text has a <mark>highlight</mark> and so <mark>has this</mark>
 ````
 
 #### Superscript and Subscript
 
-Superscript text is delimited by the characters `++`. Subscript text is delimited by the characters `--`.
+Superscript text is delimited by two or more `+` characters.. Subscript text is delimited by two or more `-` characters.
 
 Markdown formatting:
 
