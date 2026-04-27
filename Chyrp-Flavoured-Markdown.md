@@ -76,13 +76,13 @@ Struck through text is delimited by one or two `~` characters.
 Markdown formatting:
 
 ````
-This text has a ~~strikethrough~~ and so ~does this~
+This text has a ~~strikethrough~~ and so ~has this~
 ````
 
 HTML output:
 
 ````
-This text has a <del>strikethrough</del> and so <del>does this</del>
+This text has a <del>strikethrough</del> and so <del>has this</del>
 ````
 
 #### Inline Code
