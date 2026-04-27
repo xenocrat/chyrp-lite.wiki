@@ -71,18 +71,18 @@ This is a <cite>citation</cite> and so <cite>is this</cite>
 
 #### Strikethrough
 
-Struck through text is delimited by two or more `~` characters.
+Struck through text is delimited by one or two `~` characters.
 
 Markdown formatting:
 
 ````
-This text has a ~~strikethrough~~ and so ~~~is this~~~
+This text has a ~~strikethrough~~ and so ~does this~
 ````
 
 HTML output:
 
 ````
-This text has a <del>strikethrough</del> and so <del>is this</del>
+This text has a <del>strikethrough</del> and so <del>does this</del>
 ````
 
 #### Inline Code
