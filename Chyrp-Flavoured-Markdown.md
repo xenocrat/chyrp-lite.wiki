@@ -119,7 +119,7 @@ This text has a <mark>highlight</mark> and so <mark>has this</mark>
 
 #### Superscript and Subscript
 
-Superscript text is delimited by two or more `+` characters.. Subscript text is delimited by two or more `-` characters.
+Superscript text is delimited by two or more `+` characters. Subscript text is delimited by two or more `-` characters.
 
 Markdown formatting:
 
