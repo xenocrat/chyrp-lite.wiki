@@ -78,7 +78,7 @@ Name | Description
 
 Name | Description
 -------- | -----------
-`get_remote()` | Retrieves the contents of a URL.
+`get_remote()` | Retrieves the contents of a URL or sends a POST request.
 `grab_urls()` | Crawls a string and grabs hyperlinks from it.
 `merge_urls()` | Combines a base URL and relative path into a target URL.
 
