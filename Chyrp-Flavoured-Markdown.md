@@ -10,8 +10,7 @@ To be as fast and efficient as possible, CFM is more limited than GFM.
 
 The most notable limitations are:
 1. It does not fully implement nesting and flanking rules for emphasis and strong;
-2. It does not fully implement lazy continuation rules for blockquotes and lists;
-3. It implements a modified loose list rule that renders loose lists in more cases.
+2. It does not fully implement lazy continuation rules for blockquotes and lists.
 
 ### Inline formatting
 
