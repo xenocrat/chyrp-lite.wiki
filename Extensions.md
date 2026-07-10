@@ -58,13 +58,14 @@ Lightbox | A lightbox for your images.
 Likes | Allow users to "like" a post.
 MAPTCHA | Ask users to solve simple mathematics problems to prevent spam.
 MathJax | A JavaScript display engine for mathematics.
+Mentionable | Register webmentions from blogs that link to yours.
 Migration Assistant | Enables import from Wordpress, MovableType, TextPattern, and Tumblr.
+Notify | Send notifications after events.
 Post Views | Counts the number of times your posts have been viewed.
 Read More | Add "…more" links to your blog index by typing `<!--more-->` or `<!--more custom text-->` in your posts.
 Rights | Adds post options for attribution and assigning intellectual property rights.
 Sitemap Generator | Creates a _sitemap.xml_ file on your server to help search engines index your blog.
 Tagginator | Adds tagging functionality to posts.
-Mentionable | Register webmentions from blogs that link to yours.
 
 ### Bundled Themes
 
