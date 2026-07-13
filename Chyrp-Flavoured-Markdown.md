@@ -4,14 +4,6 @@ Chyrp Lite has its own flavour of [Markdown](https://commonmark.org/help/), the 
 
 The syntax of [Github-Flavored Markdown](https://github.github.com/gfm/) (GFM) is described in extensive detail. Below is an overview of GFM as implemented by CFM, and a description of the features added to it. The formatting applied to a text document by a Markdown parser can be divided into two broad categories, which are described below: __inline__ and __block__.
 
-### Limitations
-
-To be as fast and efficient as possible, CFM is more limited than GFM.
-
-The most notable limitations are:
-1. It does not fully implement nesting and flanking rules for emphasis and strong;
-2. It does not fully implement lazy continuation rules for blockquotes and lists.
-
 ### Inline formatting
 
 Inline elements do not disrupt the flow of text and can be used in almost any location within a Markdown document. Most inline elements can contain other inline elements.
