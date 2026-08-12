@@ -85,7 +85,7 @@ This twig is the template for a page that displays the blog index.
 ##### page.twig
 extends: _layouts/default.twig_
 
-This twig is the template for displaying pages (articles published separate from your blog content).
+This twig is the template for displaying [pages](Glossary-of-Terms#page) (articles published separate from your blog content).
 
 ##### search.twig
 extends: _layouts/default.twig_
@@ -111,47 +111,47 @@ This twig renders blog posts. It is extended by whichever [Feather](Glossary-of-
 This twig renders previews in an iframe on the __Write__ pages. The twig should display an approximation of how the text will appear in a published post or page.
 
 ### Feathers
-The _feathers_ directory contains twigs dedicated to rendering various [Feathers](Glossary-of-Terms#feather).
+The _feathers_ directory contains twigs dedicated to rendering various [feathers](Glossary-of-Terms#feather).
 
 ##### text.twig
 extends: _content/post.twig_
 
-This twig allows Chyrp Lite to render plain text blog posts handled by the text Feather.
+This twig allows Chyrp Lite to render plain text blog posts handled by the text feather.
 
 ##### audio.twig
 extends: _content/post.twig_
 
-This twig allows Chyrp Lite to render audio posts handled by the audio Feather.
+This twig allows Chyrp Lite to render audio posts handled by the audio feather.
 
 ##### video.twig
 extends: _content/post.twig_
 
-This twig allows Chyrp Lite to render video posts handled by the video Feather.
+This twig allows Chyrp Lite to render video posts handled by the video feather.
 
 ##### link.twig
 extends: _content/post.twig_
 
-This twig allows Chyrp Lite to render link posts handled by the link Feather.
+This twig allows Chyrp Lite to render link posts handled by the link feather.
 
 ##### photo.twig
 extends: _content/post.twig_
 
-This twig allows Chyrp Lite to render photo posts handled by the photo Feather.
+This twig allows Chyrp Lite to render photo posts handled by the photo feather.
 
 ##### quote.twig
 extends: _content/post.twig_
 
-This twig allows Chyrp Lite to render quoted text blog posts handled by the quote Feather.
+This twig allows Chyrp Lite to render quoted text blog posts handled by the quote feather.
 
 ##### uploader.twig
 extends: _content/post.twig_
 
-This twig allows Chyrp Lite to render blog posts with attached files handled by the uploader Feather.
+This twig allows Chyrp Lite to render blog posts with attached files handled by the uploader feather.
 
 ##### missing.twig
 extends: _content/post.twig_
 
-This twig is displayed as a fallback if the theme does not have a template to support a Feather type.
+This twig is displayed as a fallback if the theme does not have a template to support a feather type.
 
 ### Forms
 The _forms_ directory contains twigs that contain HTML forms for various purposes.
