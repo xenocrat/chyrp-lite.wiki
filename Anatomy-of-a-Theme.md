@@ -16,6 +16,8 @@ A Chyrp Lite theme is structured as follows:
         * _uploader.twig_
         * _video.twig_
         * _missing.twig_
+    * _[filters](#filters)_
+        * _bazbarfoo.php_
     * _[forms](#forms)_
         * user
             * _register.twig_
@@ -23,6 +25,8 @@ A Chyrp Lite theme is structured as follows:
             * _controls.twig_
             * _lost\_password.twig_
             * _reset\_password.twig_
+    * _[functions](#functions)_
+        * _foobarbaz.php_
     * _[info.php](#infophp)_
     * _[javascripts](#javascripts)_
         * JavaScript files.
@@ -176,8 +180,14 @@ extends: _layouts/default.twig_
 
 This twig displays a password reset form that can only be accessed within 1 hour of request.
 
+### Filters
+The _filters_ directory can contain custom Twig filters to be used by the theme. Custom filters must have a filename matching the filter name, with the extension _.php_. The PHP should return an anonymous function that implements the desired behaviour. An example custom filter, _bazbarfoo.php_ is included in all bundled themes.
+
+### Functions
+The _functions_ directory can contain custom Twig functions to be used by the theme. Custom functions must have a filename matching the function name, with the extension _.php_. The PHP should return an anonymous function that implements the desired behaviour. An example custom function, _foobarbaz.php_ is included in all bundled themes.
+
 ### JavaScripts
 The _javascripts_ and _js_ directories contain JavaScript files that will be loaded by the theme's pages. Files with names containing _.inc.js_ will not be served to the visitor.
 
 ### Stylesheets
-The _stylesheets_ and _css_ directories contain CSS files that will be loaded by the theme's pages. Files with names containing _.inc.css_ will not be served to the visitor, allowing you to `@import` them in one of your other stylesheets.
+The _stylesheets_ and _css_ directories contain CSS files that will be loaded by the theme's pages. Files with names containing _.inc.css_ will not be served to the visitor, allowing you to `@import` them in one of your other stylesheets. The sytlesheet _custom.inc.css_ is empty and pre-configured as [cascade layer](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Cascade_layers), providing a simple way to do basic theme customisation.
