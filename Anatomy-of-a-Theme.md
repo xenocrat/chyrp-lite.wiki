@@ -105,7 +105,7 @@ This twig is the template for a page that displays a single blog post in isolati
 ### Content
 
 ##### post.twig
-This twig renders blog posts. It is extended by whichever [Feather](Glossary-of-Terms#feather) was used to create the post.
+This twig renders blog posts. It is extended by whichever [feather](Glossary-of-Terms#feather) was used to create the post.
 
 ##### preview.twig
 This twig renders previews in an iframe on the __Write__ pages. The twig should display an approximation of how the text will appear in a published post or page.
