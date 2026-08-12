@@ -85,7 +85,7 @@ This twig is the template for a page that displays the blog index.
 ##### page.twig
 extends: _layouts/default.twig_
 
-This twig is the template for a page that displays a paginated blog post, if the pagination module is enabled.
+This twig is the template for displaying pages (articles published separate from your blog content).
 
 ##### search.twig
 extends: _layouts/default.twig_
@@ -111,7 +111,7 @@ This twig renders blog posts. It is extended by whichever [Feather](Glossary-of-
 This twig renders previews in an iframe on the __Write__ pages. The twig should display an approximation of how the text will appear in a published post or page.
 
 ### Feathers
-The _feathers_ directory contains twigs dedicated to various [Feathers](Glossary-of-Terms#feather).
+The _feathers_ directory contains twigs dedicated to rendering various [Feathers](Glossary-of-Terms#feather).
 
 ##### text.twig
 extends: _content/post.twig_
