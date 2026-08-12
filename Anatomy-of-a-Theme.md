@@ -181,10 +181,10 @@ extends: _layouts/default.twig_
 This twig displays a password reset form that can only be accessed within 1 hour of request.
 
 ### Filters
-The _filters_ directory can contain custom Twig filters to be used by the theme. Custom filters must have a filename matching the filter name, with the extension _.php_. The PHP should return an anonymous function that implements the desired behaviour. An example custom filter, _bazbarfoo.php_ is included in all bundled themes.
+The _filters_ directory can contain custom Twig filters to be used in theme templates. Custom filters must have a filename matching the filter name, with the extension _.php_. The PHP script in the file should return an anonymous function that implements the desired behaviour. An example custom filter, _bazbarfoo.php_ is included in all bundled themes.
 
 ### Functions
-The _functions_ directory can contain custom Twig functions to be used by the theme. Custom functions must have a filename matching the function name, with the extension _.php_. The PHP should return an anonymous function that implements the desired behaviour. An example custom function, _foobarbaz.php_ is included in all bundled themes.
+The _functions_ directory can contain custom Twig functions to be used in theme templates. Custom functions must have a filename matching the function name, with the extension _.php_. The PHP script in the file should return an anonymous function that implements the desired behaviour. An example custom function, _foobarbaz.php_ is included in all bundled themes.
 
 ### JavaScripts
 The _javascripts_ and _js_ directories contain JavaScript files that will be loaded by the theme's pages. Files with names containing _.inc.js_ will not be served to the visitor.
