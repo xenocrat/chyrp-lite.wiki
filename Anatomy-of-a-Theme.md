@@ -43,7 +43,8 @@ A Chyrp Lite theme is structured as follows:
         * _updated.twig_
         * _view.twig_
     * _[stylesheets](#stylesheets)_
-        * CSS files.
+        * _all.css_
+        * _custom.inc.css_
 
 ### Metadata
 
