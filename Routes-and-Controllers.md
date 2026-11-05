@@ -13,46 +13,31 @@ The ultimate aim of routing is to determine an action. The route action correspo
 Once a potential action responds with a return value that is `!== false` the Route class will stop trying alternatives. The responding function can use the controller's `display()` method to render the page for the visitor. If Route tries all the possibilities and all return `false` without displaying anything, it will direct the visitor to the 404 (not found) error page as a last resort.
 
 ## Custom Routes
-A custom route tells MainController to interpret a given URL as a particular combination of action and parameters. Custom routes are defined in the file _config.json.php_ in the _includes_ folder of your Chyrp Lite installation.
+A custom route tells MainController to interpret a given URL as a particular combination of action and parameters. Custom routes are defined by modules that respond to the [trigger call](Introduction-to-Triggers) `main_determine_action`.
 
 ### When is a custom route necessary?
 Custom routes are necessary only for actions that accept arguments via clean URLs, or actions that do not map directly to a responder function.
 
-### Adding Custom Routes Manually
-To define a custom route manually, open the file _config.json.php_ in a text editor and add your routes to the "routes" object in the file. For example, the following would tell Chyrp Lite to interpret  \[your domain\]/blog as the blog's __index__ action:
-
-    "routes": {
-        "blog": "index"
-    },
-
-Another example – interpret \[your domain\]/stuff as the __tag__ action and tell the Tags module to show posts tagged with “foo”:
-
-    "routes": {
-        "stuff": "tag;name=foo"
-    },
-
-Multiple comma-separated routes can be added to the object:
-
-    "routes": {
-        "blog": "index",
-        "stuff": "tag;name=foo"
-    },
-
-
 ### Adding Custom Routes Programatically
-Modules can add a custom route by calling the `add()` method of the Route class. When a route is added programatically, it will be saved permanently to _config.json.php_ therefore routes should be added one time only in your module's [`__install()`](Anatomy-of-a-Module#public-static-function-__install) function and removed in the [`__uninstall()`](Anatomy-of-a-Module#public-static-function-__uninstall) function.
+Modules can add a custom route by responding to the trigger call `main_determine_action`. This trigger fires during the routing process if MainController is not able to determine the action itself. The call provides the Route object, allowing trigger responders to inspect the route's arguments and modify the route action if appropriate. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php) module for an example:
 
-    Route::current()->add("blog", "index");
+    public function main_determine_action(
+        $route
+    ): void {
+        if ($route->arg[0] == "tag") {
+            if (isset($route->arg[1]))
+                $_GET['name'] = $route->arg[1];
 
-Your custom route can also specify named `$_GET` parameters using parentheses, and if your route matches the URL requested by the visitor, those parameters will be populated by the controller and will be ready for use by your responder function. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php) module for an example:
-
-    Route::current()->add("tag/(name)/", "tag");
-
-As part of the routing process, the Route class will search for trigger functions with names that match the current controller and action. The Tags module implements a `main_tag()` trigger function to enable it to respond when the main controller is initiated with the __tag__ action.
+            $route->action = "tag";
+        }
+    }
 
 If your module adds custom routes it should also implement the `parse_urls($urls)` function. This function provides the controller with a regular expression it can use to translate a prettified "clean" URL into a "dirty" argument set when the [`url()`](Introduction-to-Helpers#routing) helper is called. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php) module for an example:
 
-    public function parse_urls($urls) {
+    public function parse_urls(
+        $urls,
+        $controller
+    ) {
         $urls["|/tag/([^/]+)/|"] = "/?action=tag&name=$1";
         return $urls;
     }
