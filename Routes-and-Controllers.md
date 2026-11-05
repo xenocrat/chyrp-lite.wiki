@@ -19,7 +19,7 @@ A custom route tells MainController to interpret a given URL as a particular com
 Custom routes are necessary only for actions that accept arguments via clean URLs, or actions that do not map directly to a responder function.
 
 ### Adding Custom Routes Programatically
-Modules can add a custom route by responding to the trigger call `main_determine_action`. This trigger fires during the routing process if MainController is not able to determine the action itself. The call provides the current Route object as a parameter, allowing trigger responders to inspect the route's arguments and modify the route action if appropriate. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php) module for an example:
+Modules can add a custom route by responding to the trigger call `main_determine_action`. This trigger fires during the routing process if MainController is not able to determine the action itself. The call provides the current Route object as a parameter, allowing trigger responders to inspect the route's arguments, modifying the route action and populating `$_GET` parameters as appropriate. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php) module for an example:
 
     public function main_determine_action(
         $route
