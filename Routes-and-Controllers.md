@@ -33,7 +33,7 @@ Modules can add a custom route by responding to the trigger calls `parse_route_m
         }
     }
 
-If your module adds custom routes it should also implement the `parse_urls` trigger responder. This responder provides the controller with a regular expression it can use to translate a prettified "clean" URL into a "dirty" argument set when the [`url()`](Introduction-to-Helpers#routing) helper is called. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php) module for an example:
+If your module adds custom routes it should also implement a responder for the `parse_urls` trigger filter. This responder provides the controller with a regular expression it can use to translate a prettified "clean" URL into a "dirty" argument set when the [`url()`](Introduction-to-Helpers#routing) helper is called. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php) module for an example:
 
     public function parse_urls(
         $urls,
