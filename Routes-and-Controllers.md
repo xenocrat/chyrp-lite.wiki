@@ -1,27 +1,28 @@
-A route is the logic that matches the URL requested by a visitor with the web page they want to visit. The [__Route__](https://github.com/xenocrat/chyrp-lite/blob/master/includes/class/Route.php) class handles the routing process, delegating authority to a designated controller. In a standard Chyrp Lite installation, there are three controllers: [__Main__](https://github.com/xenocrat/chyrp-lite/blob/master/includes/controller/Main.php), [__Admin__](https://github.com/xenocrat/chyrp-lite/blob/master/includes/controller/Admin.php), and [__Ajax__](https://github.com/xenocrat/chyrp-lite/blob/master/includes/controller/Ajax.php). The main controller can determine all the actions a visitor to your blog might want to take, such as viewing pages and doing searches, whilst the admin controller determines the actions a logged-in administrator might want to take.
+A route is the logic that matches the URL requested by a visitor with the web page they want to visit. The [__Route__](https://github.com/xenocrat/chyrp-lite/blob/master/includes/class/Route.php) class handles the routing process, delegating authority to a designated controller. In a standard Chyrp Lite installation, there are three controllers: [__Main__](https://github.com/xenocrat/chyrp-lite/blob/master/includes/controller/Main.php), [__Admin__](https://github.com/xenocrat/chyrp-lite/blob/master/includes/controller/Admin.php), and [__Ajax__](https://github.com/xenocrat/chyrp-lite/blob/master/includes/controller/Ajax.php). MainController determines the actions a visitor to your blog might want to take, such as viewing pages and doing searches, whilst the AdminController determines the actions a logged-in administrator might want to take.
 
 ## How Do Routes Work?
-The ultimate aim of routing is to determine an action. The route action corresponds to a PHP function that will be called and expected to serve a page to the visitor; that function might reside in the controller (a "native" responder) or it might be a [trigger](Introduction-to-Triggers) function existing in an extension, matching the pattern `route_<<action>>()` or `<<controller>>_<<action>>()`. Firstly the Route class will decompose the requested URL and make an initial attempt to determine the action. Next the Route class will hand over to the controller. It's the job of the controller to parse the URL and build a list of actions that "look like" the URL should go to them. The controller then hands back to the Route class to try each action in turn. Here is the workflow Chyrp Lite uses when you request a URL:
+The ultimate aim of routing is to determine an action. The route action corresponds to a PHP function that will be called and expected to serve a page to the visitor; that function might reside in the controller (a "native" responder) or it might be a [trigger](Introduction-to-Triggers) function existing in an extension, matching the pattern `route_<<action>>()` or `<<controller>>_<<action>>()`. Firstly the Route class will decompose the requested URL and make an initial attempt to determine the action. Next the Route class will hand over to the controller. It's the job of the controller to parse the URL and build a list of actions that "look like" the URL should go to them. If the controller is unable to determine the action, it can delegate to modules using a trigger function. The controller then hands back to the Route class to try each action in turn. Here is the workflow Chyrp Lite uses when you request a URL:
 
 1. Receive URL request.
 2. Controller is prepared.
 3. Route is initiated with the prepared controller.
 4. Route makes an initial attempt at determining the action.
 5. Route gives the controller the opportunity to determine the action.
-6. Route loops through all potential actions until one returns `!== false`.
+6. If the controller is unable to determine the action, it may delegate to modules.
+7. Route loops through all potential actions until one returns `!== false`.
 
 Once a potential action responds with a return value that is `!== false` the Route class will stop trying alternatives. The responding function can use the controller's `display()` method to render the page for the visitor. If Route tries all the possibilities and all return `false` without displaying anything, it will direct the visitor to the 404 (not found) error page as a last resort.
 
 ## Custom Routes
-A custom route tells MainController to interpret a given URL as a particular combination of action and parameters. Custom routes are defined by modules that respond to the [trigger call](Introduction-to-Triggers) `main_determine_action`.
+A custom route tells the controller to interpret a URL as a particular combination of action and parameters. Custom routes are defined by modules that respond to the [trigger call](Introduction-to-Triggers) `parse_route_main` for MainController, and `parse_route_admin` for AdminController.
 
 ### When is a custom route necessary?
 Custom routes are necessary only for actions that accept arguments via clean URLs, or actions that do not map directly to a responder function.
 
 ### Adding Custom Routes Programatically
-Modules can add a custom route by responding to the trigger call `main_determine_action`. This trigger fires during the routing process if MainController is not able to determine the action itself. The call provides the current Route object as a parameter, allowing trigger responders to inspect the route's arguments, modifying the route action and populating `$_GET` parameters as appropriate. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php) module for an example:
+Modules can add a custom route by responding to the trigger calls `parse_route_main` and `parse_route_admin`. These triggers fire during the routing process if the controller is not able to determine the action itself. The calls provide the current __Route__ object as a parameter, allowing trigger responders to inspect the route's arguments, modifying the route action and populating `$_GET` parameters as appropriate. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php) module for an example of a responder that adds a custom route to MainController:
 
-    public function main_determine_action(
+    public function parse_route_main(
         $route
     ): void {
         if ($route->arg[0] == "tag") {
@@ -32,13 +33,15 @@ Modules can add a custom route by responding to the trigger call `main_determine
         }
     }
 
-If your module adds custom routes it should also implement the `parse_urls($urls)` function. This function provides the controller with a regular expression it can use to translate a prettified "clean" URL into a "dirty" argument set when the [`url()`](Introduction-to-Helpers#routing) helper is called. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php) module for an example:
+If your module adds custom routes it should also implement the `parse_urls` trigger responder. This responder provides the controller with a regular expression it can use to translate a prettified "clean" URL into a "dirty" argument set when the [`url()`](Introduction-to-Helpers#routing) helper is called. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php) module for an example:
 
     public function parse_urls(
         $urls,
         $controller
     ) {
-        $urls["|/tag/([^/]+)/|"] = "/?action=tag&name=$1";
+        if ($controller instanceof MainController)
+            $urls['|/tag/([^/]+)/|'] = '/?action=tag&amp;name=$1';
+
         return $urls;
     }
 
