@@ -14,7 +14,7 @@ The ultimate aim of routing is to determine an action. The route action correspo
 Once a potential action responds with a return value that is `!== false` the Route class will stop trying alternatives. The responding function can use the controller's `display()` method to render the page for the visitor. If Route tries all the possibilities and all return `false` without displaying anything, it will direct the visitor to the 404 (not found) error page as a last resort.
 
 ## Custom Routes
-A custom route tells the controller to interpret a URL as a particular combination of action and parameters. Custom routes are defined by modules that respond to the [trigger call](Introduction-to-Triggers) `parse_route_main` for MainController, and `parse_route_admin` for AdminController.
+A custom route tells the controller to interpret a URL as a particular combination of action and parameters. Custom routes are defined by modules that respond to the [trigger call](Introduction-to-Triggers#calls) `parse_route_main` for MainController, and `parse_route_admin` for AdminController.
 
 ### When is a custom route necessary?
 Custom routes are necessary only for actions that accept arguments via clean URLs, or actions that do not map directly to a responder function.
@@ -33,7 +33,7 @@ Modules can add a custom route by responding to the trigger calls `parse_route_m
         }
     }
 
-If your module adds custom routes it should also implement a responder for the `parse_urls` trigger filter. This responder provides the controller with a regular expression it can use to translate a prettified "clean" URL into a "dirty" argument set when the [`url()`](Introduction-to-Helpers#routing) helper is called. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php) module for an example:
+If your module adds custom routes it should also implement a responder for the `parse_urls` [trigger filter](Introduction-to-Triggers#filters). This responder provides the controller with a regular expression it can use to translate a prettified "clean" URL into a "dirty" argument set when the [`url()`](Introduction-to-Helpers#routing) helper is called. See the [Tags](https://github.com/xenocrat/chyrp-lite/blob/master/modules/tags/tags.php) module for an example:
 
     public function parse_urls(
         $urls,
