@@ -9,6 +9,3 @@ Make your blog your own. If you want to modify or create a [theme](Glossary-of-T
 ## Ciao!
 
 Chyrp Lite is fully localized. If you would like to modify or create a translation, read the [Introduction to Translations](Introduction-to-Translations). If you are developing a [theme](Glossary-of-Terms#theme), [feather](Glossary-of-Terms#feather) or [module](Glossary-of-Terms#module), find out more about the process of [Localizing Extensions](Localizing-Extensions).
-
-## Did You Know?
-Chyrp Lite's releases are all named after our favourite little birds.
