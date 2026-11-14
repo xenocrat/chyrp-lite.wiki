@@ -11,4 +11,4 @@ Make your blog your own. If you want to modify or create a [theme](Glossary-of-T
 Chyrp Lite is fully localized. If you would like to modify or create a translation, read the [Introduction to Translations](Introduction-to-Translations). If you are developing a [theme](Glossary-of-Terms#theme), [feather](Glossary-of-Terms#feather) or [module](Glossary-of-Terms#module), find out more about the process of [Localizing Extensions](Localizing-Extensions).
 
 ## Did You Know?
-Chyrp Lite's releases are all named after species of [Sparrow](https://en.wikipedia.org/wiki/Old_World_sparrow) and [Tit](https://en.wikipedia.org/wiki/Tit_%28bird%29), very active and social little birds.
+Chyrp Lite's releases are all named after our favourite little birds.
