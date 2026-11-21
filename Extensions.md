@@ -61,6 +61,7 @@ MathJax | A JavaScript display engine for mathematics.
 Mentionable | Register webmentions from blogs that link to yours.
 Migration Assistant | Enables import from Wordpress, MovableType, TextPattern, and Tumblr.
 Notify | Send notifications after events.
+Password Protection | Impedes password attacks on user accounts.
 Post Views | Counts the number of times your posts have been viewed.
 Read More | Add "…more" links to your blog index by typing `<!--more-->` or `<!--more custom text-->` in your posts.
 Rights | Adds post options for attribution and assigning intellectual property rights.
