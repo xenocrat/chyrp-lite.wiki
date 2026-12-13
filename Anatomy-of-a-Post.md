@@ -100,11 +100,11 @@ A post is constructed by amalgamating data from two database tables: `posts` and
 
 ## Permissions
 
-By looking at `queryString`, we can see that a post's permission system is applied by its [model](Working-with-Model). When a post is instantiated, the visitor's ID and [group permissions](About-Permissions) will determine whether or not the post can be returned for this visitor. This is in contrast to the permission system for [pages](Glossary-of-Terms#page), which is much simpler and handled by [MainController](Routes-and-Controllers). If you are instantiating a post and you want to skip the permissions check, you can supply the option  `'skip_where' => true` to the constructor.
+By looking at `queryString`, we can see that a post's permission system is applied by its [model](Working-with-Model). When a post is instantiated, the visitor's ID and [group permissions](About-Permissions) will determine whether or not the post can be returned for this visitor. This is in contrast to the permission system for [pages](Glossary-of-Terms#page), which is much simpler and handled by [MainController](Routes-and-Controllers). If you are instantiating a post and you do not want these redactions applied, you can supply the option `"redact" => false` to the constructor.
 
 ## Attributes and Filters
 
-The object property `attributes` stores the post attributes as they were fetched from the database; these post attributes are then set as direct properties of the post object, for example `$post->attributes['title']` becomes `$post->title`. Unless you supply the constructor option `'filter' => false` the attributes will be run through applicable [Trigger filters](Introduction-to-Triggers#filters) and custom [feather filters](Anatomy-of-a-Feather#this-setfilter). The original unfiltered attribute will be retained in e.g. `$post->title_unfiltered`. Filtering may result in additional attributes being added to the object.
+The object property `attributes` stores the post attributes as they were fetched from the database; these post attributes are then set as direct properties of the post object, for example `$post->attributes['title']` becomes `$post->title`. Unless you supply the constructor option `"filter" => false` the attributes will be run through applicable [Trigger filters](Introduction-to-Triggers#filters) and custom [feather filters](Anatomy-of-a-Feather#this-setfilter). The original unfiltered attribute will be retained in e.g. `$post->title_unfiltered`. Filtering may result in additional attributes being added to the object.
 
 ## Object Interrelations
 
