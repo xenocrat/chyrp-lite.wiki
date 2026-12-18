@@ -43,7 +43,7 @@ Permission            | Description
  View Site            | Can the user view the blog?
  View Private Posts   | Can the user view private posts created by any user?
  View Scheduled Posts | Can the user view scheduled posts created by any user?
- View Group Posts     | Can the user view posts targeted to all user groups?
+ View Group Posts     | Can the user view posts intended for a user group?
  View Drafts          | Can the user view draft posts created by any user?
  View Own Drafts      | Can the user view their own draft blog posts?
  Add Posts            | Can the user create posts and publish them?
