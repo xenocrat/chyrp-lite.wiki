@@ -69,6 +69,6 @@ Permission            | Description
  Import Content       | Can the user import posts, pages, users, groups, and upload files in bulk __without restriction__?
  Export Content       | Can the user export posts, pages, users, groups, and a manifest of uploaded files __without restriction__?
  View Uploads         | Can the user view files uploaded by any user? This permission is __not__ needed to access uploaded files when viewing posts or pages.
- Add Uploads          | Can the user upload files? This permission is __not__ needed to use the basic HTML file inputs provided by Feathers. 
- Edit Uploads         | Can the user replace uploaded files?
- Delete Uploads       | Can the user delete uploaded files?
+ Add Uploads          | Can the user upload files?
+ Edit Uploads         | Can the user replace files uploaded by any user?
+ Delete Uploads       | Can the user delete files uploaded by any user?
