@@ -2,7 +2,7 @@ Chyrp Lite has a very fine-grained permissions system that allows you to assign 
 
 ## Administration
 
-A fresh install of Chyrp Lite comes with a group named "Admin". This group is created with some permissions that other groups don't have, but you can create many groups that have some or all of the permissions you might think of as belonging to an administrator. The "Admin" group is also designated as the "Administrator User Group" in the administration console, which protects the accounts of users in this group from being modified by any user outside the group.
+A fresh install of Chyrp Lite comes with a group named "Admin". This group is created with some permissions that other groups don't have, but you can create many groups that have some or all of the permissions you might think of as belonging to an administrator. The "Admin" group is also designated as the "Administrator User Group" in the administration console, which gives the users in this group expanded privileges and protects their accounts from being modified by any user outside the group.
 
 ## Visitors
 
