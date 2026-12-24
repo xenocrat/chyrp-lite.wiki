@@ -68,7 +68,7 @@ Permission            | Description
  Delete Groups        | Can the user delete groups?
  Import Content       | Can the user import posts, pages, users, groups, and upload files in bulk?
  Export Content       | Can the user export posts, pages, users, groups, and a manifest of uploaded files?
- View Uploads         | Can the user view files uploaded by any user? This permission is __not__ needed to access uploaded files when viewing posts or pages.
+ View Uploads         | Can the user view files uploaded by any user in the administration console?
  Add Uploads          | Can the user upload files?
  Edit Uploads         | Can the user replace files uploaded by any user?
  Delete Uploads       | Can the user delete files uploaded by any user?
