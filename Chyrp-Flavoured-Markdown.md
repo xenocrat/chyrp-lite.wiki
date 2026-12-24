@@ -46,7 +46,7 @@ This text has <em>emphasis</em>
 
 #### Citations
 
-A citation is delimited by the opening character `*` followed `_` one or more times, and the closing character `_` one or more times, followed by `*`.
+A citation is delimited by the opening character `*` followed by `_` one or more times, and the closing character `_` one or more times, followed by `*`.
 
 Markdown formatting:
 
